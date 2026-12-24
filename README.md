@@ -9,7 +9,7 @@
 
 > A rated, auto-refreshed list of **decompiled, recompiled and reverse-engineered games**: matching decompilations, static recompilations, source ports, engine remakes, disassemblies and browser ports.
 
-**4274 projects** covering **4072 games** · updated 2026-12-23 · browse and filter on the **[website](https://gamingnews5.github.io/awesome-decomp-games/)** · data in [`data/games.json`](data/games.json)
+**4272 projects** covering **4067 games** · updated 2026-12-24 · browse and filter on the **[website](https://gamingnews5.github.io/awesome-decomp-games/)** · data in [`data/games.json`](data/games.json)
 
 > [!IMPORTANT]
 > This list only links to source code and project pages. It does **not** host or link to ROMs, ISOs, game assets or other copyrighted material. Most projects need files from a copy of the game you own. See the [disclaimer](#disclaimer).
@@ -18,15 +18,15 @@
 
 - [Play in your browser](#play-in-your-browser) (69)
 - [Top playable picks](#top-playable-picks)
-- [Static recompilations](#static-recompilations) (1724)
-- [Source ports](#source-ports) (498)
-- [Engine remakes & reimplementations](#engine-remakes--reimplementations) (451)
+- [Static recompilations](#static-recompilations) (1725)
+- [Source ports](#source-ports) (497)
+- [Engine remakes & reimplementations](#engine-remakes--reimplementations) (449)
 - [Browser ports](#browser-ports) (71)
-- [Decompilations](#decompilations) (915)
+- [Decompilations](#decompilations) (919)
 - [Disassemblies](#disassemblies) (126)
-- [Tools & launchers](#tools--launchers) (25)
+- [Tools & launchers](#tools--launchers) (22)
 - [Mods & mashups](#mods--mashups) (17)
-- [Inactive / unmaintained](#inactive--unmaintained) (464)
+- [Inactive / unmaintained](#inactive--unmaintained) (463)
 - [How entries are rated](#how-entries-are-rated)
 - [Sources](#sources)
 - [Contributing](#contributing)
@@ -58,9 +58,9 @@
 <tr><td align="center" valign="top" width="33%"><a href="https://olivers.tools/play/"><img src="screenshots/browser-super-mario-64-multiplayer.jpg" width="240" alt="Super Mario 64 Multiplayer"></a><br><b>Super Mario 64 Multiplayer</b><br><a href="https://olivers.tools/play/"><b>▶ Play in browser</b></a><br><sub>N64 · multiplayer</sub></td><td align="center" valign="top" width="33%"><a href="https://smz.fun/"><img src="screenshots/browser-super-mario-zombies.jpg" width="240" alt="Super Mario Zombies"></a><br><b>Super Mario Zombies</b><br><a href="https://smz.fun/"><b>▶ Play in browser</b></a><br><sub>PC · plays instantly</sub></td><td align="center" valign="top" width="33%"><a href="https://smash.fun/"><img src="screenshots/browser-super-smash-bros-smash-fun.jpg" width="240" alt="Super Smash Bros. (Smash.fun)"></a><br><b>Super Smash Bros. (Smash.fun)</b><br><a href="https://smash.fun/"><b>▶ Play in browser</b></a><br><sub>N64 · needs your game files</sub></td></tr>
 <tr><td align="center" valign="top" width="33%"><a href="https://tf2.riddy.workers.dev/"><img src="screenshots/browser-team-fortress-2-web-build.jpg" width="240" alt="Team Fortress 2 (web build)"></a><br><b>Team Fortress 2 (web build)</b><br><a href="https://tf2.riddy.workers.dev/"><b>▶ Play in browser</b></a><br><sub>PC · plays instantly</sub></td><td align="center" valign="top" width="33%"><a href="https://tekken5.online/"><img src="screenshots/browser-tekken-5.jpg" width="240" alt="Tekken 5"></a><br><b>Tekken 5</b><br><a href="https://tekken5.online/"><b>▶ Play in browser</b></a><br><sub>PS2 · plays instantly · multiplayer</sub></td><td align="center" valign="top" width="33%"><a href="https://tkdr-recomp.pages.dev/"><img src="screenshots/browser-tekken-5-dark-resurrection-tkdr-recomp.jpg" width="240" alt="Tekken 5: Dark Resurrection (tkdr recomp)"></a><br><b>Tekken 5: Dark Resurrection (tkdr recomp)</b><br><a href="https://tkdr-recomp.pages.dev/"><b>▶ Play in browser</b></a><br><sub>PSP · plays instantly</sub></td></tr>
 <tr><td align="center" valign="top" width="33%"><a href="https://playnolf.com/"><img src="screenshots/browser-the-operative-no-one-lives-forever-playnolf-com.jpg" width="240" alt="The Operative: No One Lives Forever (playnolf.com)"></a><br><b>The Operative: No One Lives Forever (playnolf.com)</b><br><a href="https://playnolf.com/"><b>▶ Play in browser</b></a><br><sub>PC · plays instantly</sub></td><td align="center" valign="top" width="33%"><a href="http://shar-wasm.cjoseph.workers.dev/?skipmovie"><img src="screenshots/browser-the-simpsons-hit-run.jpg" width="240" alt="The Simpsons: Hit & Run"></a><br><b>The Simpsons: Hit & Run</b><br><a href="http://shar-wasm.cjoseph.workers.dev/?skipmovie"><b>▶ Play in browser</b></a><br><sub>PC</sub></td><td align="center" valign="top" width="33%"><a href="http://ut.pieter.com"><img src="screenshots/browser-urban-terror-listed-as-unreal-tournament.jpg" width="240" alt="Urban Terror (ut.pieter.com)"></a><br><b>Urban Terror (ut.pieter.com)</b><br><a href="http://ut.pieter.com"><b>▶ Play in browser</b></a><br><sub>PC</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="https://froydinger.github.io/claude-of-duty/"><img src="screenshots/browser-claude-of-duty-vibe-slops-ii-froydinger-mirror.jpg" width="240" alt="Claude of Duty: Vibe Slops II (froydinger mirror)"></a><br><b>Claude of Duty: Vibe Slops II (froydinger mirror)</b><br><a href="https://froydinger.github.io/claude-of-duty/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td><td align="center" valign="top" width="33%"><a href="https://goofyahhbro69420.github.io/Black-Ops-2/"><img src="screenshots/browser-claude-of-duty-vibe-slops-ii-goofyahhbro69420-mirr.jpg" width="240" alt="Claude of Duty: Vibe Slops II (GoofyAhhBro69420 mirror)"></a><br><b>Claude of Duty: Vibe Slops II (GoofyAhhBro69420 mirror)</b><br><a href="https://goofyahhbro69420.github.io/Black-Ops-2/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td><td align="center" valign="top" width="33%"><a href="https://d07riv.github.io/diabloweb/"><img src="screenshots/browser-d07riv-diabloweb.jpg" width="240" alt="Diablo (diabloweb)"></a><br><b>Diablo (diabloweb)</b><br><a href="https://d07riv.github.io/diabloweb/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="https://goofyahhbro69420.github.io/COD-ZOMBIES/"><img src="screenshots/browser-kino-der-toten-goofyahhbro69420-mirror.jpg" width="240" alt="Kino der Toten (GoofyAhhBro69420 mirror)"></a><br><b>Kino der Toten (GoofyAhhBro69420 mirror)</b><br><a href="https://goofyahhbro69420.github.io/COD-ZOMBIES/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td><td align="center" valign="top" width="33%"><a href="https://solid7s.github.io/Virtual-On-Web/"><img src="screenshots/browser-solid7s-virtual-on-web.jpg" width="240" alt="Cyber Troopers Virtual-On (Virtual-On-Web)"></a><br><b>Cyber Troopers Virtual-On (Virtual-On-Web)</b><br><a href="https://solid7s.github.io/Virtual-On-Web/"><b>▶ Play in browser</b></a><br><sub>Arcade · needs your game files</sub></td><td align="center" valign="top" width="33%"><a href="https://terraria.mercurywork.shop/"><img src="screenshots/browser-mercuryworkshop-terraria-wasm.jpg" width="240" alt="Terraria (terraria-wasm / Terrarium)"></a><br><b>Terraria (terraria-wasm / Terrarium)</b><br><a href="https://terraria.mercurywork.shop/"><b>▶ Play in browser</b></a><br><sub>PC · needs your game files</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><a href="https://akratch.github.io/golden-balloon/"><img src="screenshots/browser-akratch-goldenballoon.jpg" width="240" alt="Diddy Kong Racing (Golden Balloon)"></a><br><b>Diddy Kong Racing (Golden Balloon)</b><br><a href="https://akratch.github.io/golden-balloon/"><b>▶ Play in browser</b></a><br><sub>N64 · needs your game files</sub></td><td align="center" valign="top" width="33%"><a href="https://dragonballbt3.online/"><img src="screenshots/browser-stufno102-tenkaichi3decomp.jpg" width="240" alt="Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp, BT3 Online)"></a><br><b>Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp, BT3 Online)</b><br><a href="https://dragonballbt3.online/"><b>▶ Play in browser</b></a><br><sub>PS2 · plays instantly</sub></td><td align="center" valign="top" width="33%"><a href="https://monkeyball-online.pages.dev/"><img src="screenshots/browser-camthesaxman-smb-decomp.jpg" width="240" alt="Super Monkey Ball"></a><br><b>Super Monkey Ball</b><br><a href="https://monkeyball-online.pages.dev/"><b>▶ Play in browser</b></a><br><sub>GameCube · plays instantly</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://akratch.github.io/golden-balloon/"><img src="screenshots/browser-akratch-goldenballoon.jpg" width="240" alt="Diddy Kong Racing (Golden Balloon)"></a><br><b>Diddy Kong Racing (Golden Balloon)</b><br><a href="https://akratch.github.io/golden-balloon/"><b>▶ Play in browser</b></a><br><sub>N64 · needs your game files</sub></td><td align="center" valign="top" width="33%"><a href="https://froydinger.github.io/claude-of-duty/"><img src="screenshots/browser-claude-of-duty-vibe-slops-ii-froydinger-mirror.jpg" width="240" alt="Claude of Duty: Vibe Slops II (froydinger mirror)"></a><br><b>Claude of Duty: Vibe Slops II (froydinger mirror)</b><br><a href="https://froydinger.github.io/claude-of-duty/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td><td align="center" valign="top" width="33%"><a href="https://goofyahhbro69420.github.io/Black-Ops-2/"><img src="screenshots/browser-claude-of-duty-vibe-slops-ii-goofyahhbro69420-mirr.jpg" width="240" alt="Claude of Duty: Vibe Slops II (GoofyAhhBro69420 mirror)"></a><br><b>Claude of Duty: Vibe Slops II (GoofyAhhBro69420 mirror)</b><br><a href="https://goofyahhbro69420.github.io/Black-Ops-2/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://d07riv.github.io/diabloweb/"><img src="screenshots/browser-d07riv-diabloweb.jpg" width="240" alt="Diablo (diabloweb)"></a><br><b>Diablo (diabloweb)</b><br><a href="https://d07riv.github.io/diabloweb/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td><td align="center" valign="top" width="33%"><a href="https://goofyahhbro69420.github.io/COD-ZOMBIES/"><img src="screenshots/browser-kino-der-toten-goofyahhbro69420-mirror.jpg" width="240" alt="Kino der Toten (GoofyAhhBro69420 mirror)"></a><br><b>Kino der Toten (GoofyAhhBro69420 mirror)</b><br><a href="https://goofyahhbro69420.github.io/COD-ZOMBIES/"><b>▶ Play in browser</b></a><br><sub>PC</sub></td><td align="center" valign="top" width="33%"><a href="https://solid7s.github.io/Virtual-On-Web/"><img src="screenshots/browser-solid7s-virtual-on-web.jpg" width="240" alt="Cyber Troopers Virtual-On (Virtual-On-Web)"></a><br><b>Cyber Troopers Virtual-On (Virtual-On-Web)</b><br><a href="https://solid7s.github.io/Virtual-On-Web/"><b>▶ Play in browser</b></a><br><sub>Arcade · needs your game files</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://terraria.mercurywork.shop/"><img src="screenshots/browser-mercuryworkshop-terraria-wasm.jpg" width="240" alt="Terraria (terraria-wasm / Terrarium)"></a><br><b>Terraria (terraria-wasm / Terrarium)</b><br><a href="https://terraria.mercurywork.shop/"><b>▶ Play in browser</b></a><br><sub>PC · needs your game files</sub></td><td align="center" valign="top" width="33%"><a href="https://dragonballbt3.online/"><img src="screenshots/browser-stufno102-tenkaichi3decomp.jpg" width="240" alt="Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp, BT3 Online)"></a><br><b>Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp, BT3 Online)</b><br><a href="https://dragonballbt3.online/"><b>▶ Play in browser</b></a><br><sub>PS2 · plays instantly</sub></td><td align="center" valign="top" width="33%"><a href="https://monkeyball-online.pages.dev/"><img src="screenshots/browser-camthesaxman-smb-decomp.jpg" width="240" alt="Super Monkey Ball"></a><br><b>Super Monkey Ball</b><br><a href="https://monkeyball-online.pages.dev/"><b>▶ Play in browser</b></a><br><sub>GameCube · plays instantly</sub></td></tr>
 </table>
 
 ## Top playable picks
@@ -152,7 +152,7 @@ Open-source Morrowind engine: better performance, Lua modding, runs on Linux/mac
 <a href="https://github.com/OpenMW/openmw"><img src="screenshots/openmw-openmw.jpg" width="480" alt="The Elder Scrolls III: Morrowind (OpenMW) screenshot"></a>
 
 ### 13. Sonic Mania
-**Decompilation** · PC · ⭐ 859 · score **4.2/5**  
+**Decompilation** · PC · ⭐ 860 · score **4.2/5**  
 Complete decompilation of Sonic Mania that builds native ports for PC, Switch, Android and more.  
 [project](https://github.com/RSDKModding/Sonic-Mania-Decompilation) · [release](https://github.com/RSDKModding/Sonic-Mania-Decompilation/releases/tag/v1.1.1) · [video](https://www.youtube.com/watch?v=CSPhyjHt79Y)
 
@@ -194,7 +194,7 @@ Reverse-engineered Carmageddon that runs natively on modern Windows, Linux and m
 <a href="https://github.com/dethrace-labs/dethrace"><img src="screenshots/dethrace-labs-dethrace.jpg" width="480" alt="Carmageddon (dethrace) screenshot"></a>
 
 ### 19. 3D Pinball Space Cadet
-**Decompilation** · PC · ⭐ 4.8k · score **3.6/5**  
+**Decompilation** · PC · ⭐ 4.9k · score **3.6/5**  
 Decompilation of Windows' 3D Pinball Space Cadet, ported to modern platforms.  
 [project](https://github.com/k4zmu2a/SpaceCadetPinball) · [release](https://github.com/k4zmu2a/SpaceCadetPinball/releases/tag/Release_2.1.0) · [video](https://www.youtube.com/watch?v=smiCSU2sje8)
 
@@ -230,7 +230,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Sonic Unleashed (Unleashed Recompiled)](https://github.com/hedge-dev/UnleashedRecomp) | Xbox 360 | 4.8 | 5.5k | 2026-11-28 |  | [release](https://github.com/hedge-dev/UnleashedRecomp/releases/tag/v1.0.3) · [video](https://www.youtube.com/watch?v=yDlVr1Jv-WU) |
 | [The Legend of Zelda: Majora's Mask (Zelda64Recomp)](https://github.com/Zelda64Recomp/Zelda64Recomp) | N64 | 4.8 | 7.8k | 2026-09-25 |  | [release](https://github.com/Zelda64Recomp/Zelda64Recomp/releases/tag/v1.2.2) · [video](https://www.youtube.com/watch?v=GIp7C2ro2T8) |
 | [Banjo-Kazooie (BanjoRecomp)](https://github.com/BanjoRecomp/BanjoRecomp) | N64 | 4.5 | 2.2k | 2026-09-25 |  | [release](https://github.com/BanjoRecomp/BanjoRecomp/releases/tag/v1.0.2) · [video](https://www.youtube.com/watch?v=0906Cz-59eU) |
-| [Black](https://github.com/TGP482/BLACK-XBERecomp) | og xbox | 4.5 | 1.1k | 2026-12-22 |  | [release](https://github.com/TGP482/BLACK-XBERecomp/releases/tag/V3) |
+| [Black](https://github.com/TGP482/BLACK-XBERecomp) | og xbox | 4.5 | 1.1k | 2026-12-24 |  | [release](https://github.com/TGP482/BLACK-XBERecomp/releases/tag/V3) |
 | [bsnes](https://github.com/bsnes-emu/bsnes) | SNES | 4.5 | 2.0k | 2026-12-09 |  | [release](https://github.com/bsnes-emu/bsnes/releases/tag/v115) |
 | [Castlevania: Symphony of the Night (SymphonyRecomp)](https://github.com/BlackLabelHQ/SymphonyRecomp) | PS1 | 4.5 | 1.3k | 2026-12-17 |  | [release](https://github.com/BlackLabelHQ/SymphonyRecomp/releases/tag/v1.3.0p) |
 | [Forza Horizon (pinyon-shift)](https://github.com/arcanite24/pinyon-shift) | Xbox 360 | 4.5 | 1.1k | 2026-11-20 |  | [release](https://github.com/arcanite24/pinyon-shift/releases/tag/v0.9.5) |
@@ -238,323 +238,324 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Pokémon Pokopia (Recompia)](https://github.com/Dittobyte/Recompia) | Switch 2 | 4.5 | 1.4k | 2026-12-23 |  | [release](https://github.com/Dittobyte/Recompia/releases/tag/v0.25.11) |
 | [Skate 3 (skate3recomp)](https://github.com/mchughalex/skate3recomp) | Xbox 360 | 4.5 | 1.9k | 2026-12-08 |  | [release](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.1) · [video](https://youtu.be/ETXCOsip1Uo) |
 | [Sonic the Hedgehog 2006 (Marathon Recompiled)](https://github.com/sonicnext-dev/MarathonRecomp) | Xbox 360 | 4.5 | 1.1k | 2026-12-22 |  | [release](https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.1) · [video](https://www.youtube.com/watch?v=kQVbKhjSBmk) |
-| [The Legend of Zelda: Breath of the Wild (Savage Wind Recomp)](https://github.com/Revivedx/SavageWindRecomp) ⚠️ | Switch | 4.5 | 6.2k | 2026-12-21 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xc9xtg/ "u/ReviveDx · 1730 upvotes · 359 comments") |
-| [The Legend of Zelda: Tears of the Kingdom (TotK Recomp)](https://github.com/valentderah/totk-pc-recomp) ⚠️ | Switch | 4.5 | 9.4k | 2026-12-14 |  | [release](https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.3) |
-| [Jet Force Gemini](https://github.com/VibinToast/JetForceGemini-Recompiled) | N64 | 4.4 | 56 | 2026-10-30 |  | [release](https://github.com/VibinToast/JetForceGemini-Recompiled/releases/tag/v1.3.2) |
-| [Star Wars: Rogue Squadron (RogueSquadron64Recomp)](https://github.com/MikeSemicolonD/RogueSquadron64Recomp) | N64 | 4.4 | 143 | 2026-12-22 |  | [release](https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.5) |
-| [Yoshi and the Mysterious Book (SteelTemple YATMB)](https://github.com/STS78721/YATMB) | Switch 2 | 4.4 | 103 | 2026-12-21 |  | [release](https://github.com/STS78721/YATMB/releases/tag/0.6.7) |
-| [3DS games for Linux handhelds (pocket-native)](https://github.com/whovian64/pocket-native) | 3DS | 4.3 | 475 | 2026-12-19 |  | [release](https://github.com/whovian64/pocket-native/releases/tag/v0.7.1) |
-| [Banjo-Kazooie Nuts and Bolts](https://github.com/masterspike52/reNut) | Xbox 360 | 4.3 | 267 | 2026-11-27 |  | [release](https://github.com/masterspike52/reNut/releases/tag/gonnatakeasmallbreak) |
+| [The Legend of Zelda: Breath of the Wild (Savage Wind Recomp)](https://github.com/Revivedx/SavageWindRecomp) ⚠️ | Switch | 4.5 | 6.2k | 2026-12-24 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xc9xtg/ "u/ReviveDx · 1730 upvotes · 359 comments") |
+| [The Legend of Zelda: Ocarina of Time (Switch 2, Ocarina Recomp)](https://github.com/sostenesfreitas/ocarina-recomp) | Switch | 4.5 | 1.3k | 2026-11-11 |  | [release](https://github.com/sostenesfreitas/ocarina-recomp/releases/tag/v0.3.0) |
+| [The Legend of Zelda: Tears of the Kingdom (TotK Recomp)](https://github.com/valentderah/totk-pc-recomp) ⚠️ | Switch | 4.5 | 9.4k | 2026-12-23 |  | [release](https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.4) |
+| [Jet Force Gemini](https://github.com/VibinToast/JetForceGemini-Recompiled) | N64 | 4.4 | 57 | 2026-10-30 |  | [release](https://github.com/VibinToast/JetForceGemini-Recompiled/releases/tag/v1.3.2) |
+| [Star Wars: Rogue Squadron (RogueSquadron64Recomp)](https://github.com/MikeSemicolonD/RogueSquadron64Recomp) | N64 | 4.4 | 145 | 2026-12-22 |  | [release](https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.5) |
+| [Yoshi and the Mysterious Book (SteelTemple YATMB)](https://github.com/STS78721/YATMB) | Switch 2 | 4.4 | 104 | 2026-12-21 |  | [release](https://github.com/STS78721/YATMB/releases/tag/0.6.7) |
+| [3DS games for Linux handhelds (pocket-native)](https://github.com/whovian64/pocket-native) | 3DS | 4.3 | 482 | 2026-12-24 |  | [release](https://github.com/whovian64/pocket-native/releases/tag/v0.7.2) |
+| [Banjo-Kazooie Nuts and Bolts](https://github.com/masterspike52/reNut) | Xbox 360 | 4.3 | 268 | 2026-11-27 |  | [release](https://github.com/masterspike52/reNut/releases/tag/gonnatakeasmallbreak) |
 | [Blue Dragon](https://github.com/zolaware/reblue) | Xbox 360 | 4.3 | 972 | 2026-12-15 |  | [release](https://github.com/zolaware/reblue/releases/tag/v1.6.0) |
-| [Burnout 3: Takedown (Takedawn)](https://github.com/xenophobentx/takedawn) | PS2 | 4.3 | 720 | 2026-11-06 |  | [release](https://github.com/xenophobentx/takedawn/releases/tag/v0.3.1) |
+| [Burnout 3: Takedown (Takedawn)](https://github.com/xenophobentx/takedawn) | PS2 | 4.3 | 722 | 2026-11-06 |  | [release](https://github.com/xenophobentx/takedawn/releases/tag/v0.3.1) |
 | [Condemned 2: Bloodshot (Condemned2Recomp)](https://github.com/psxrestore/Condemned2Recomp) | Xbox 360 | 4.3 | 326 | 2026-11-16 |  | [release](https://github.com/psxrestore/Condemned2Recomp/releases/tag/0.6.1) |
-| [Dante's Inferno (Dante's Inferno Recompiled)](https://github.com/florinp93/hells-gate-recomp) ⚠️ | Xbox 360 | 4.3 | 1.0k | 2026-12-07 |  | [release](https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.8-beta) |
-| [Dark Souls Remastered (Android)](https://github.com/kvse/dsr-native) | Switch | 4.3 | 318 | 2026-12-23 |  | [release](https://github.com/kvse/dsr-native/releases/tag/v0.8.0) |
+| [Dante's Inferno (Dante's Inferno Recompiled)](https://github.com/florinp93/hells-gate-recomp) ⚠️ | Xbox 360 | 4.3 | 1.1k | 2026-12-07 |  | [release](https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.8-beta) |
+| [Dark Souls Remastered (Android)](https://github.com/kvse/dsr-native) | Switch | 4.3 | 319 | 2026-12-23 |  | [release](https://github.com/kvse/dsr-native/releases/tag/v0.8.1) |
 | [Demon's Souls](https://github.com/JonathanDC64/Soulbrandt) | PS3 | 4.3 | 713 | 2026-12-16 |  | [release](https://github.com/JonathanDC64/Soulbrandt/releases/tag/v0.2.2) |
 | [Dinosaur Planet](https://github.com/DinosaurPlanetRecomp/dino-recomp) | N64 | 4.3 | 345 | 2026-12-06 |  | [release](https://github.com/DinosaurPlanetRecomp/dino-recomp/releases/tag/v0.3.0) |
-| [DoDonPachi SaiDaiOuJou (SDOJ-Recomp)](https://github.com/eandis/SDOJ-Recomp) | Arcade | 4.3 | 201 | 2026-10-31 |  | [release](https://github.com/eandis/SDOJ-Recomp/releases/tag/v1.51.4) |
-| [Donkey Kong 64](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) | N64 | 4.3 | 617 | 2026-11-08 |  | [release](https://github.com/Rainchus/Donkey-Kong-64-Recompiled/releases/tag/v1.0.3) |
+| [DoDonPachi SaiDaiOuJou (SDOJ-Recomp)](https://github.com/eandis/SDOJ-Recomp) | Arcade | 4.3 | 200 | 2026-10-31 |  | [release](https://github.com/eandis/SDOJ-Recomp/releases/tag/v1.51.4) |
+| [Donkey Kong 64](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) | N64 | 4.3 | 619 | 2026-11-08 |  | [release](https://github.com/Rainchus/Donkey-Kong-64-Recompiled/releases/tag/v1.0.3) |
 | [Donkey Kong Bananza (DKB Recomp)](https://github.com/Lucas-blip-png/dkb-pc-recomp) ⚠️ | switch2 | 4.3 | 1.8k | 2026-12-23 |  | [release](https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3) |
-| [DriveClub (DriveClub Recomp)](https://github.com/OverkillLabs3/driveclub-recomp) ⚠️ | PS4 | 4.3 | 1.2k | 2026-12-23 |  | [release](https://github.com/OverkillLabs3/driveclub-recomp/releases/tag/v0.5.0) |
+| [DriveClub (DriveClub Recomp)](https://github.com/OverkillLabs3/driveclub-recomp) ⚠️ | PS4 | 4.3 | 1.2k | 2026-12-23 |  | [release](https://github.com/OverkillLabs3/driveclub-recomp/releases/tag/v0.5.1) |
 | [Eternal Sonata (EternalSonataReprise)](https://github.com/birabittoh/EternalSonataReprise) | Xbox 360 | 4.3 | 254 | 2026-12-03 |  | [release](https://github.com/birabittoh/EternalSonataReprise/releases/tag/v1.4.0) |
-| [Final Fantasy XIII (WhiteRecomp)](https://github.com/ps4star/WhiteRecomp) | PS3 | 4.3 | 283 | 2026-12-21 |  | [release](https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.43) |
-| [Flycast](https://github.com/flyinghead/flycast) ⚠️ | Dreamcast | 4.3 | 2.7k | 2026-12-22 |  | [release](https://github.com/flyinghead/flycast/releases/tag/v2.7) |
-| [Forza Horizon 2 (FH2 Recompiled)](https://github.com/Gabrick75/fh2-recompiled) | Xbox 360 | 4.3 | 258 | 2026-11-15 |  |  |
-| [GB Enhanced+ (GBE Plus)](https://github.com/shonumi/gbe-plus) | Game Boy | 4.3 | 604 | 2026-11-25 |  | [release](https://github.com/shonumi/gbe-plus/releases/tag/1.10) |
-| [God of War: Ascension (rigaz29)](https://github.com/rigaz29/Ascension-R) | PS3 | 4.3 | 265 | 2026-12-23 |  | [release](https://github.com/rigaz29/Ascension-R/releases/tag/v0.5.0) |
+| [Final Fantasy XIII (WhiteRecomp)](https://github.com/ps4star/WhiteRecomp) | PS3 | 4.3 | 285 | 2026-12-21 |  | [release](https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.43) |
+| [Flycast](https://github.com/flyinghead/flycast) ⚠️ | Dreamcast | 4.3 | 2.7k | 2026-12-24 |  | [release](https://github.com/flyinghead/flycast/releases/tag/v2.7) |
+| [Forza Horizon 2 (FH2 Recompiled)](https://github.com/Gabrick75/fh2-recompiled) | Xbox 360 | 4.3 | 260 | 2026-11-15 |  |  |
+| [GB Enhanced+ (GBE Plus)](https://github.com/shonumi/gbe-plus) | Game Boy | 4.3 | 605 | 2026-11-25 |  | [release](https://github.com/shonumi/gbe-plus/releases/tag/1.10) |
+| [God of War: Ascension (rigaz29)](https://github.com/rigaz29/Ascension-R) | PS3 | 4.3 | 268 | 2026-12-24 |  | [release](https://github.com/rigaz29/Ascension-R/releases/tag/v0.5.0) |
 | [Grand Theft Auto IV (Liberty Recompiled, OZORDI)](https://github.com/OZORDI/LibertyRecomp) | Xbox 360 | 4.3 | 564 | 2026-11-29 |  | [release](https://github.com/OZORDI/LibertyRecomp/releases/tag/v1.0.1) |
-| [Hyrule Warriors: Age of Calamity (AgeOfCalamityRecomp)](https://github.com/eliasm4r/AgeOfCalamityRecomp) | Switch | 4.3 | 205 | 2026-12-23 |  | [release](https://github.com/eliasm4r/AgeOfCalamityRecomp/releases/tag/v0.6.1-alpha) |
+| [Hyrule Warriors: Age of Calamity (AgeOfCalamityRecomp)](https://github.com/eliasm4r/AgeOfCalamityRecomp) | Switch | 4.3 | 206 | 2026-12-23 |  | [release](https://github.com/eliasm4r/AgeOfCalamityRecomp/releases/tag/v0.7.1-alpha) |
 | [Lantern Engine](https://github.com/Awakenchan/LanternEngine) ⚠️ | PS4 | 4.3 | 2.3k | 2026-12-07 |  | [release](https://github.com/Awakenchan/LanternEngine/releases/tag/v0.9.43) |
 | [LCS Recomp](https://github.com/elmasas/lcs-recomp) | PSP | 4.3 | 325 | 2026-12-06 |  | [release](https://github.com/elmasas/lcs-recomp/releases/tag/v0.1.6) |
 | [Lost Odyssey (Lost Odyssey Recompiled)](https://github.com/freefrank/LostOdysseyRecomp) ⚠️ | Xbox 360 | 4.3 | 1.1k | 2026-12-20 |  | [release](https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.2.3) |
+| [Mario Kart 64 (MarioKart64Recomp)](https://github.com/sonicdcer/MarioKart64Recomp) | N64 | 4.3 | 657 | 2026-12-24 |  | [release](https://github.com/sonicdcer/MarioKart64Recomp/releases/tag/1.0.0) |
 | [Mario Kart Wii (Mario Kart WiiCompiled)](https://github.com/patchzyy/Wiicompiled) ⚠️ | Wii | 4.3 | 1.5k | 2026-12-22 |  | [release](https://github.com/patchzyy/Wiicompiled/releases/tag/v0.9.14) |
 | [Mario Kart World (Mario Kart World Recomp)](https://github.com/adriadam10/mkw-recomp) ⚠️ | switch2 | 4.3 | 2.3k | 2026-12-23 |  | [release](https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27) |
 | [MediEvil (MediEvilRecomp)](https://github.com/BlackLabelHQ/MediEvilRecomp) | PS1 | 4.3 | 322 | 2026-11-16 |  | [release](https://github.com/BlackLabelHQ/MediEvilRecomp/releases/tag/v1.0.4) |
-| [Metal Gear Solid: The Twin Snakes (Twin Snakes Recomp)](https://github.com/gminustwo/mgs-snakes) | GameCube | 4.3 | 400 | 2026-12-19 |  | [release](https://github.com/gminustwo/mgs-snakes/releases/tag/v1.1.4) |
-| [Midnight Club: Los Angeles (mcla-recomp)](https://github.com/holdmysocks/mcla-recomp) | Xbox 360 | 4.3 | 258 | 2026-11-23 |  | [release](https://github.com/holdmysocks/mcla-recomp/releases/tag/v1.0.14) |
-| [Midnight Club: Los Angeles Complete Edition (mcla-recomp)](https://github.com/RenanQueiroz/mcla-recomp) | Xbox 360 | 4.3 | 303 | 2026-12-01 |  | [release](https://github.com/RenanQueiroz/mcla-recomp/releases/tag/v0.3.18) |
-| [Monster Hunter 4 Ultimate (4u-native)](https://github.com/khorne-hub/4u-native) | 3DS | 4.3 | 209 | 2026-12-13 |  | [release](https://github.com/khorne-hub/4u-native/releases/tag/v1.2.1) |
+| [Metal Gear Solid: The Twin Snakes (Twin Snakes Recomp)](https://github.com/gminustwo/mgs-snakes) | GameCube | 4.3 | 402 | 2026-12-19 |  | [release](https://github.com/gminustwo/mgs-snakes/releases/tag/v1.1.4) |
+| [Midnight Club: Los Angeles (mcla-recomp)](https://github.com/holdmysocks/mcla-recomp) | Xbox 360 | 4.3 | 257 | 2026-11-23 |  | [release](https://github.com/holdmysocks/mcla-recomp/releases/tag/v1.0.14) |
+| [Midnight Club: Los Angeles Complete Edition (mcla-recomp)](https://github.com/RenanQueiroz/mcla-recomp) | Xbox 360 | 4.3 | 302 | 2026-12-24 |  | [release](https://github.com/RenanQueiroz/mcla-recomp/releases/tag/v0.4.0) |
+| [Monster Hunter 4 Ultimate (4u-native)](https://github.com/khorne-hub/4u-native) | 3DS | 4.3 | 212 | 2026-12-13 |  | [release](https://github.com/khorne-hub/4u-native/releases/tag/v1.2.1) |
 | [Mortal Kombat: Shaolin Monks](https://github.com/OAleex/OpenShao) | Xbox | 4.3 | 421 | 2026-11-24 |  | [release](https://github.com/OAleex/OpenShao/releases/tag/v0.6.0) |
 | [Mystical Ninja Starring Goemon](https://github.com/klorfmorf/Goemon64Recomp) | N64 | 4.3 | 351 | 2026-11-22 |  | [release](https://github.com/klorfmorf/Goemon64Recomp/releases/tag/v0.2.0-dev) |
-| [Need for Speed: Underground 2 (NFSU2Recomp)](https://github.com/TalhaMudo/NFSU2Recomp) | PC | 4.3 | 404 | 2026-12-02 |  | [release](https://github.com/TalhaMudo/NFSU2Recomp/releases/tag/v2.8-2026.12.02) |
-| [OpenXWA](https://github.com/elyosh/OpenXWA) | PC | 4.3 | 220 | 2026-12-21 |  | [release](https://github.com/elyosh/OpenXWA/releases/tag/v0.0.17) |
+| [Need for Speed: Underground 2 (NFSU2Recomp)](https://github.com/TalhaMudo/NFSU2Recomp) | PC | 4.3 | 405 | 2026-12-02 |  | [release](https://github.com/TalhaMudo/NFSU2Recomp/releases/tag/v2.8-2026.12.02) |
+| [New Super Mario Bros. Wii (NSMB Wii Multiplayer Decompilation)](https://github.com/WitherBlitz/NSMB-Wii-Recompilation) | Wii | 4.3 | 285 | 2026-11-29 |  | [release](https://github.com/WitherBlitz/NSMB-Wii-Recompilation/releases/tag/v0.5.0) |
+| [OpenXWA](https://github.com/elyosh/OpenXWA) | PC | 4.3 | 221 | 2026-12-23 |  | [release](https://github.com/elyosh/OpenXWA/releases/tag/v0.0.17) |
 | [Perfect Dark (Dab's Mod)](https://github.com/DabDavis/perfect-dark-dabs-mod) | N64 | 4.3 | 254 | 2026-12-21 |  | [release](https://github.com/DabDavis/perfect-dark-dabs-mod/releases/tag/v3.15.3) |
 | [Pokemon RBY / GSC / FRLF / RSE (G1R Deluxe)](https://github.com/bryanthaboi/gen1recomp) ⚠️ | Game Boy | 4.3 | 4.3k | 2026-12-21 |  | [release](https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.20) |
 | [Pokémon Fulldex](https://github.com/mamesj/fulldex) ⚠️ | DS | 4.3 | 1.8k | 2026-12-09 |  | [release](https://github.com/mamesj/fulldex/releases/tag/v1.9.3) |
-| [Project Gotham Racing 4](https://github.com/beatrixzy/PGR4-Recomp) | Xbox 360 | 4.3 | 300 | 2026-12-19 |  | [release](https://github.com/beatrixzy/PGR4-Recomp/releases/tag/v2.0.2) |
+| [Project Gotham Racing 4](https://github.com/beatrixzy/PGR4-Recomp) | Xbox 360 | 4.3 | 301 | 2026-12-19 |  | [release](https://github.com/beatrixzy/PGR4-Recomp/releases/tag/v2.0.2) |
 | [Ratchet & Clank Future: A Crack in Time (RACiT)](https://github.com/HighDrexler/RACiT) | PS3 | 4.3 | 244 | 2026-12-23 |  | [release](https://github.com/HighDrexler/RACiT/releases/tag/v1.6) |
 | [Ratchet & Clank Future: Tools of Destruction (Ratchet & Clank: Tools of Destruction Recompiled)](https://github.com/Re-TeRo17/ratchet-tod-recomp) | PS3 | 4.3 | 203 | 2026-11-16 |  | [release](https://github.com/Re-TeRo17/ratchet-tod-recomp/releases/tag/v1.3.0) |
 | [Resident Evil: The Umbrella Chronicles (reuc-recomp)](https://github.com/solleo95/reuc-recomp) | Wii | 4.3 | 219 | 2026-11-15 |  | [release](https://github.com/solleo95/reuc-recomp/releases/tag/0.4.1) |
-| [Saints Row (Saints Reborn (formerly SaintsRowPC))](https://github.com/whompay/SaintsReborn) | Xbox 360 | 4.3 | 298 | 2026-12-22 |  | [release](https://github.com/whompay/SaintsReborn/releases/tag/V1.3) |
+| [Saints Row (Saints Reborn (formerly SaintsRowPC))](https://github.com/whompay/SaintsReborn) | Xbox 360 | 4.3 | 297 | 2026-12-22 |  | [release](https://github.com/whompay/SaintsReborn/releases/tag/V1.3) |
 | [Sonic Unleashed (Unleashed Recompiled for Android)](https://github.com/SansNope/UnleashedRecomp-Android) | Xbox 360 | 4.3 | 265 | 2026-10-10 |  | [release](https://github.com/SansNope/UnleashedRecomp-Android/releases/tag/v0.6.1) |
-| [Super Mario 3D World + Bowser's Fury (Super3D)](https://github.com/vfjoo888/Super3D) | Switch | 4.3 | 280 | 2026-12-21 |  | [release](https://github.com/vfjoo888/Super3D/releases/tag/v0.8.0) |
-| [Super Smash Bros. Ultimate (ssbu-recomp)](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | Switch | 4.3 | 659 | 2026-11-13 |  |  |
-| [The Legend of Zelda: Breath of the Wild (BOTWRecompAndroid)](https://github.com/mamcjr/BOTWRecompAndroid) ⚠️ | Switch | 4.3 | 1.4k | 2026-12-22 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xe9on9/ "u/Mamcjr · 239 upvotes · 52 comments") |
+| [Super Mario 3D World + Bowser's Fury (Super3D)](https://github.com/vfjoo888/Super3D) | Switch | 4.3 | 285 | 2026-12-21 |  | [release](https://github.com/vfjoo888/Super3D/releases/tag/v0.8.0) |
+| [Super Mario Odyssey (Super Odyssey PC Recomp)](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp) ⚠️ | Switch | 4.3 | 1.0k | 2026-12-23 |  | [release](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.6.0) |
+| [Super Smash Bros. Ultimate (ssbu-recomp)](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | Switch | 4.3 | 661 | 2026-11-13 |  |  |
+| [The Legend of Zelda: Breath of the Wild (BOTWRecompAndroid)](https://github.com/mamcjr/BOTWRecompAndroid) ⚠️ | Switch | 4.3 | 1.4k | 2026-12-24 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xe9on9/ "u/Mamcjr · 239 upvotes · 52 comments") |
 | [The Legend of Zelda: Link's Awakening (LAS Recomp)](https://github.com/peiikai/LASRecomp) ⚠️ | Switch | 4.3 | 2.8k | 2026-12-23 |  | [release](https://github.com/peiikai/LASRecomp/releases/tag/v0.6.4) |
-| [The Legend of Zelda: Ocarina of Time (Ocarina Recomp)](https://github.com/sostenesfreitas/ocarina-recomp) ⚠️ | switch2 | 4.3 | 1.3k | 2026-11-11 |  | [release](https://github.com/sostenesfreitas/ocarina-recomp/releases/tag/v0.3.0) |
-| [The Legend of Zelda: Ocarina of Time (Switch 2) (Longshot Oberon)](https://github.com/rimidalv333/longshot-oberon) | Switch 2 | 4.3 | 235 | 2026-12-21 |  | [release](https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.0.2) |
-| [The Legend of Zelda: Ocarina of Time (Switch 2) (PS5_Longshot (Longshot for the PlayStation 5))](https://github.com/heydemoura/PS5_Longshot) | Switch 2 | 4.3 | 286 | 2026-12-04 |  | [release](https://github.com/heydemoura/PS5_Longshot/releases/tag/v0.1.3) |
-| [The Legend of Zelda: Tears of the Kingdom (TOTKDroid)](https://github.com/mamcjr/TOTKDroid) | Switch | 4.3 | 463 | 2026-12-22 |  |  |
+| [The Legend of Zelda: Ocarina of Time (Switch 2) (Longshot Oberon)](https://github.com/rimidalv333/longshot-oberon) | Switch 2 | 4.3 | 254 | 2026-12-21 |  | [release](https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.0.2) |
+| [The Legend of Zelda: Ocarina of Time (Switch 2) (PS5_Longshot (Longshot for the PlayStation 5))](https://github.com/heydemoura/PS5_Longshot) | Switch 2 | 4.3 | 288 | 2026-12-04 |  | [release](https://github.com/heydemoura/PS5_Longshot/releases/tag/v0.1.3) |
+| [The Legend of Zelda: Tears of the Kingdom (TOTKDroid)](https://github.com/mamcjr/TOTKDroid) | Switch | 4.3 | 463 | 2026-12-24 |  |  |
 | [The Legend of Zelda: Tears of the Kingdom (UltraTears)](https://github.com/kuraeow/ultratears) ⚠️ | Switch | 4.3 | 1.0k | 2026-11-17 |  | [release](https://github.com/kuraeow/ultratears/releases/tag/v0.4.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xfa3n1/ "u/kuraeow · 898 upvotes · 127 comments") |
-| [Tom Clancy's Splinter Cell: Double Agent (Xbox recomp)](https://github.com/TGP482/SCDA-XBERecomp) | Xbox | 4.3 | 561 | 2026-12-22 |  | [release](https://github.com/TGP482/SCDA-XBERecomp/releases/tag/V4) |
-| [Viva Pinata: Trouble In Paradise](https://github.com/SolarCookies/TiP-Recomp) | Xbox 360 | 4.3 | 287 | 2026-12-21 |  | [release](https://github.com/SolarCookies/TiP-Recomp/releases/tag/1.15.0) |
-| [Xenoblade Chronicles 2 (XC2 NS2 Recomp)](https://github.com/weile10000/xc2-ns2-recomp) | Switch | 4.3 | 417 | 2026-12-22 |  | [release](https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.1) |
-| [Xenoblade Chronicles 2 (XC2 Recomp)](https://github.com/AksharDP/xc2-recomp) | Switch | 4.3 | 465 | 2026-12-23 |  | [release](https://github.com/AksharDP/xc2-recomp/releases/tag/v0.1.17) |
+| [Tom Clancy's Splinter Cell: Double Agent (Xbox recomp)](https://github.com/TGP482/SCDA-XBERecomp) | Xbox | 4.3 | 562 | 2026-12-24 |  | [release](https://github.com/TGP482/SCDA-XBERecomp/releases/tag/V4) |
+| [Viva Pinata: Trouble In Paradise](https://github.com/SolarCookies/TiP-Recomp) | Xbox 360 | 4.3 | 288 | 2026-12-21 |  | [release](https://github.com/SolarCookies/TiP-Recomp/releases/tag/1.15.0) |
+| [Xenoblade Chronicles 2 (XC2 NS2 Recomp)](https://github.com/weile10000/xc2-ns2-recomp) | Switch | 4.3 | 424 | 2026-12-22 |  | [release](https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.1) |
+| [Xenoblade Chronicles 2 (XC2 Recomp)](https://github.com/AksharDP/xc2-recomp) | Switch | 4.3 | 467 | 2026-12-23 |  | [release](https://github.com/AksharDP/xc2-recomp/releases/tag/v0.1.17) |
 | [Xenoblade Chronicles 3 (XC3 Recomp)](https://github.com/jmars125/xc3-recomp) | Switch | 4.3 | 316 | 2026-12-22 |  | [release](https://github.com/jmars125/xc3-recomp/releases/tag/v0.2.23) |
-| [Xenoblade Chronicles X: Definitive Edition (XCX Recomp)](https://github.com/jmars125/xcx-recomp) | Switch | 4.3 | 474 | 2026-12-23 |  | [release](https://github.com/jmars125/xcx-recomp/releases/tag/v0.2.1) |
-| [Yu-Gi-Oh! Forbidden Memories (Recomp)](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled) | PS1 | 4.3 | 372 | 2026-12-23 |  | [release](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases/tag/v0.3.0) |
+| [Xenoblade Chronicles X: Definitive Edition (XCX Recomp)](https://github.com/jmars125/xcx-recomp) | Switch | 4.3 | 477 | 2026-12-24 |  | [release](https://github.com/jmars125/xcx-recomp/releases/tag/v0.2.1) |
+| [Yu-Gi-Oh! Forbidden Memories (Recomp)](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled) | PS1 | 4.3 | 372 | 2026-12-24 |  | [release](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases/tag/v0.3.0) |
 | [Zelda Wind Waker HD Recomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) ⚠️ | Wii U | 4.3 | 2.1k | 2026-12-10 |  | [release](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2) |
+| [Midnight Club: Los Angeles (mzzvxm)](https://github.com/mzzvxm/LARecomp) | Xbox 360 | 4.2 | 680 | 2026-12-23 |  | [release](https://github.com/mzzvxm/LARecomp/releases/tag/v1.0.1) |
 | [Gran Turismo 4 / God of War II (PS2 Web Recomp)](https://github.com/snuri00/ps2-web-recomp) | PS2 | 4.2 | 1.5k | 2026-12-08 |  |  |
 | [LEGO Star Wars: The Complete Saga (LSWTCS-NX)](https://github.com/lswtcs-nx/lswtcs-nx) | Xbox 360 | 4.2 | 10 | 2026-12-19 |  | [release](https://github.com/lswtcs-nx/lswtcs-nx/releases/tag/v0.6.0) |
 | [Orbitals (SteelTemple Orbitals)](https://github.com/STS78721/ORBIT) | Switch 2 | 4.2 | 11 | 2026-12-14 |  | [release](https://github.com/STS78721/ORBIT/releases/tag/0.3.0) |
 | [Sonic Adventure](https://github.com/sonicfreak1337/SARecomp) ⚠️ | Dreamcast | 4.2 | 142 | 2026-10-18 |  | [release](https://github.com/sonicfreak1337/SARecomp/releases/tag/v0.52.1) |
 | [Trials HD (Trials HD Recomp)](https://github.com/trev82usa/TrialsHD-Recomp) | Xbox 360 | 4.2 | 19 | 2026-11-17 |  | [release](https://github.com/trev82usa/TrialsHD-Recomp/releases/tag/v0.5.0) |
 | [007: Nightfire (007: NightFire Remastered (PC))](https://github.com/papand7/007-NightFire-Remastered) | PS2 | 4.2 | 49 | 2026-11-25 |  | [release](https://github.com/papand7/007-NightFire-Remastered/releases/tag/v1.6.6) |
-| [007: Quantum of Solace (007: Quantum of Solace Xbox 360 recompilation)](https://github.com/thegh0sts/007-QOS-X360-PORT) | Xbox 360 | 4.2 | 43 | 2026-12-20 |  | [release](https://github.com/thegh0sts/007-QOS-X360-PORT/releases/tag/v0.4.6) |
 | [Ace Combat 3: Electrosphere (ace-combat-3-electrosphere-usa-recomp)](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp) | PS1 | 4.2 | 32 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp/releases/tag/v0.3.9) |
 | [Ace Combat 5: The Unsung War (Ace Combat 5 Recompilation)](https://github.com/sal063/Ace-Combat-5-Static-recompilation) | PS2 | 4.2 | 171 | 2026-10-24 |  | [release](https://github.com/sal063/Ace-Combat-5-Static-recompilation/releases/tag/V3.0) |
-| [Afro Samurai (Afro Samurai Recomp)](https://github.com/LomoXSoft/AfroSamuraiRecomp) | Xbox 360 | 4.2 | 43 | 2026-12-22 |  | [release](https://github.com/LomoXSoft/AfroSamuraiRecomp/releases/tag/v0.4.2) |
-| [Animal Crossing: New Horizons (ACNHRecomp)](https://github.com/Nycolazs/ProjectDodo) ⚠️ | Switch | 4.2 | 540 | 2026-12-15 |  | [release](https://github.com/Nycolazs/ProjectDodo/releases/tag/v0.13.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xbxqan/ "u/Nycolazs · 290 upvotes · 48 comments") |
+| [Afro Samurai (Afro Samurai Recomp)](https://github.com/LomoXSoft/AfroSamuraiRecomp) | Xbox 360 | 4.2 | 43 | 2026-12-23 |  | [release](https://github.com/LomoXSoft/AfroSamuraiRecomp/releases/tag/v0.4.2) |
+| [Animal Crossing: New Horizons (ACNHRecomp)](https://github.com/Nycolazs/ProjectDodo) ⚠️ | Switch | 4.2 | 542 | 2026-12-15 |  | [release](https://github.com/Nycolazs/ProjectDodo/releases/tag/v0.13.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xbxqan/ "u/Nycolazs · 290 upvotes · 48 comments") |
 | [Army of Two (Army Of Two Recomp)](https://github.com/nikolaygorb/ArmyOfTwoRecomp) | Xbox 360 | 4.2 | 120 | 2026-12-23 |  | [release](https://github.com/nikolaygorb/ArmyOfTwoRecomp/releases/tag/2.0) |
-| [Army of Two (Army of Two Recompilation)](https://github.com/OpenPortroid/ArmyOfTwoRecompilation) ⚠️ | Xbox 360 | 4.2 | 204 | 2026-12-17 |  | [release](https://github.com/OpenPortroid/ArmyOfTwoRecompilation/releases/tag/v1.6.2) |
-| [Army of Two: The Devil's Cartel (Army of Two: The Devil's Cartel Recomp)](https://github.com/BrewSparrow/ArmyOfTwoTDC-Recomp) | Xbox 360 | 4.2 | 58 | 2026-12-12 |  | [release](https://github.com/BrewSparrow/ArmyOfTwoTDC-Recomp/releases/tag/1.7) |
-| [Astral Chain (Astral Chain Recomp)](https://github.com/captainj-sparrow/astral-chain-pc-recomp) ⚠️ | Switch | 4.2 | 852 | 2026-12-04 |  | [release](https://github.com/captainj-sparrow/astral-chain-pc-recomp/releases/tag/1.25.1) |
-| [Asura's Wrath (Vajra)](https://github.com/Redgrave961/Vajra) | Xbox 360 | 4.2 | 86 | 2026-12-03 |  | [release](https://github.com/Redgrave961/Vajra/releases/tag/v1.0.7) |
-| [Auto Modellista (Auto Modellista (Xbox Recomp))](https://github.com/apexJCL/automodellista-recomp) | og xbox | 4.2 | 74 | 2026-12-10 |  | [release](https://github.com/apexJCL/automodellista-recomp/releases/tag/v2026.12.3) |
+| [Army of Two (Army of Two Recompilation)](https://github.com/OpenPortroid/ArmyOfTwoRecompilation) ⚠️ | Xbox 360 | 4.2 | 205 | 2026-12-17 |  | [release](https://github.com/OpenPortroid/ArmyOfTwoRecompilation/releases/tag/v1.6.2) |
+| [Army of Two: The Devil's Cartel (Army of Two: The Devil's Cartel Recomp)](https://github.com/BrewSparrow/ArmyOfTwoTDC-Recomp) | Xbox 360 | 4.2 | 59 | 2026-12-12 |  | [release](https://github.com/BrewSparrow/ArmyOfTwoTDC-Recomp/releases/tag/1.7) |
+| [Astral Chain (Astral Chain Recomp)](https://github.com/captainj-sparrow/astral-chain-pc-recomp) ⚠️ | Switch | 4.2 | 854 | 2026-12-04 |  | [release](https://github.com/captainj-sparrow/astral-chain-pc-recomp/releases/tag/1.25.1) |
+| [Asura's Wrath](https://github.com/Redgrave961/Vajra) | PS3 | 4.2 | 86 | 2026-12-24 |  | [release](https://github.com/Redgrave961/Vajra/releases/tag/v1.0.7) |
+| [Auto Modellista (Auto Modellista (Xbox Recomp))](https://github.com/apexJCL/automodellista-recomp) | og xbox | 4.2 | 75 | 2026-12-10 |  | [release](https://github.com/apexJCL/automodellista-recomp/releases/tag/v2026.12.3) |
 | [Battlefield (Recompilation Project)](https://github.com/papand7/Battlefield-1943-BC-Recompilation) | Xbox 360 | 4.2 | 67 | 2026-12-03 |  | [release](https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/tag/v0.4.5) |
-| [Bayonetta 2 (B2recomp)](https://github.com/K0NL/B2recomp) ⚠️ | Switch | 4.2 | 682 | 2026-12-23 |  | [release](https://github.com/K0NL/B2recomp/releases/tag/v0.3.5) |
+| [Bayonetta 2 (B2recomp)](https://github.com/K0NL/B2recomp) ⚠️ | Switch | 4.2 | 683 | 2026-12-23 |  | [release](https://github.com/K0NL/B2recomp/releases/tag/v0.3.5) |
 | [Bayonetta 3 (bayo3-recomp)](https://github.com/aoxzh/bayo3-recomp) | Switch | 4.2 | 74 | 2026-11-30 |  | [release](https://github.com/aoxzh/bayo3-recomp/releases/tag/v0.5.1) |
-| [Bayonetta 3 (Witch Time)](https://github.com/Zexyen/Witch-Time) ⚠️ | Switch | 4.2 | 562 | 2026-12-23 |  | [release](https://github.com/Zexyen/Witch-Time/releases/tag/v1.2.0) |
-| [Bayonetta Origins: Cereza and the Lost Demon (Storybook)](https://github.com/Zexyen/storybook) | Switch | 4.2 | 47 | 2026-12-23 |  | [release](https://github.com/Zexyen/storybook/releases/tag/v0.1.8) |
-| [BioShock (BioShock 1 Native ReComp)](https://github.com/EddyGameDev/bioshock1-native-recomp) | Xbox 360 | 4.2 | 50 | 2026-12-13 |  | [release](https://github.com/EddyGameDev/bioshock1-native-recomp/releases/tag/v0.0.8.3.4-experimental) |
-| [BioShock (BioShock Classic for Android (pc_decomp_bs1))](https://github.com/phys-winner/pc_decomp_bs1) | Xbox 360 | 4.2 | 84 | 2026-12-13 |  | [release](https://github.com/phys-winner/pc_decomp_bs1/releases/tag/v1.0-release) |
+| [Bayonetta 3 (Witch Time)](https://github.com/Zexyen/Witch-Time) ⚠️ | Switch | 4.2 | 565 | 2026-12-23 |  | [release](https://github.com/Zexyen/Witch-Time/releases/tag/v1.4.0) |
+| [Bayonetta Origins: Cereza and the Lost Demon (Storybook)](https://github.com/Zexyen/storybook) | Switch | 4.2 | 50 | 2026-12-23 |  | [release](https://github.com/Zexyen/storybook/releases/tag/v0.1.8) |
+| [BioShock (BioShock 1 Native ReComp)](https://github.com/EddyGameDev/bioshock1-native-recomp) | Xbox 360 | 4.2 | 49 | 2026-12-13 |  | [release](https://github.com/EddyGameDev/bioshock1-native-recomp/releases/tag/v0.0.8.3.4-experimental) |
+| [BioShock (BioShock Classic for Android (pc_decomp_bs1))](https://github.com/phys-winner/pc_decomp_bs1) | Xbox 360 | 4.2 | 86 | 2026-12-13 |  | [release](https://github.com/phys-winner/pc_decomp_bs1/releases/tag/v1.0-release) |
 | [Black (XBE Multiplayer)](https://github.com/Peterson047/BLACK-XBEMultiplayer) | Xbox | 4.2 | 39 | 2026-12-03 |  | [release](https://github.com/Peterson047/BLACK-XBEMultiplayer/releases/tag/v0.6.1) |
 | [Bloody Roar 2](https://github.com/novapowers0/BloodyRoar2Recomp) | PS1 | 4.2 | 107 | 2026-10-13 |  | [release](https://github.com/novapowers0/BloodyRoar2Recomp/releases/tag/v0.7.1) |
 | [BombSquad (Ballistica)](https://github.com/efroemling/ballistica) ⚠️ | PC | 4.2 | 730 | 2026-12-11 |  | [release](https://github.com/efroemling/ballistica/releases/tag/v1.8.10) |
-| [Burnout Revenge (Xerenge)](https://github.com/shipa-2/Xerenge) ⚠️ | PS2 | 4.2 | 413 | 2026-12-19 |  | [release](https://github.com/shipa-2/Xerenge/releases/tag/v0.4.19) |
-| [Call of Duty (1.5, Android)](https://github.com/Dr3amyBerry/callofrecomp) | PC | 4.2 | 34 | 2026-12-23 |  | [release](https://github.com/Dr3amyBerry/callofrecomp/releases/tag/v0.2.7) |
+| [Burnout Revenge (Xerenge)](https://github.com/shipa-2/Xerenge) ⚠️ | PS2 | 4.2 | 414 | 2026-12-19 |  | [release](https://github.com/shipa-2/Xerenge/releases/tag/v0.4.19) |
+| [Call of Duty (1.5, Android)](https://github.com/Dr3amyBerry/callofrecomp) | PC | 4.2 | 35 | 2026-12-24 |  | [release](https://github.com/Dr3amyBerry/callofrecomp/releases/tag/v0.2.7) |
 | [Call of Duty 3](https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon) | Xbox 360 | 4.2 | 69 | 2026-09-25 |  | [release](https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon/releases/tag/AndroidV1.0) |
-| [Call of Duty 3 (CoD3Recomp)](https://github.com/FrankHUN88453/CoD3Recomp) ⚠️ | Xbox 360 | 4.2 | 464 | 2026-10-21 |  |  |
+| [Call of Duty 3 (CoD3Recomp)](https://github.com/FrankHUN88453/CoD3Recomp) ⚠️ | Xbox 360 | 4.2 | 463 | 2026-10-21 |  |  |
 | [Call of Duty 4: Modern Warfare (CoD4 Recompiled)](https://github.com/yassinsolim/cod4-recomp) | PC | 4.2 | 59 | 2026-12-13 |  | [release](https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.17) |
-| [Call of Duty: Advanced Warfare (AW Recompiled)](https://github.com/yassinsolim/aw-recomp) | Xbox 360 | 4.2 | 65 | 2026-12-13 |  | [release](https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.17) |
+| [Call of Duty: Advanced Warfare (AW Recompiled)](https://github.com/yassinsolim/aw-recomp) | Xbox 360 | 4.2 | 66 | 2026-12-13 |  | [release](https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.17) |
 | [Call of Duty: Black Ops (BO1 Recompiled)](https://github.com/yassinsolim/bo1-recomp) | Xbox 360 | 4.2 | 31 | 2026-12-13 |  | [release](https://github.com/yassinsolim/bo1-recomp/releases/tag/v0.1.5) |
-| [Call of Duty: Black Ops (T5Jool (Black Ops Recomp))](https://github.com/Joolace/T5-Jool---Black-Ops-Recomp) | Xbox 360 | 4.2 | 88 | 2026-12-20 |  | [release](https://github.com/Joolace/T5-Jool---Black-Ops-Recomp/releases/tag/alpha-v0.24) |
+| [Call of Duty: Black Ops (T5Jool (Black Ops Recomp))](https://github.com/Joolace/T5-Jool---Black-Ops-Recomp) | Xbox 360 | 4.2 | 89 | 2026-12-20 |  | [release](https://github.com/Joolace/T5-Jool---Black-Ops-Recomp/releases/tag/alpha-v0.24) |
 | [Call of Duty: Black Ops II (BO2 Mac)](https://github.com/adrbn/bo2-mac) ⚠️ | PC | 4.2 | 315 | 2026-12-14 |  | [release](https://github.com/adrbn/bo2-mac/releases/tag/v0.4.2) |
 | [Call of Duty: Black Ops III (BO3 Recompiled)](https://github.com/yassinsolim/bo3-recomp) | Xbox 360 | 4.2 | 37 | 2026-12-13 |  | [release](https://github.com/yassinsolim/bo3-recomp/releases/tag/v0.1.6) |
-| [Call of Duty: Modern Warfare 2 (mw2-recomp)](https://github.com/yassinsolim/mw2-recomp) | Xbox 360 | 4.2 | 64 | 2026-12-13 |  | [release](https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.22) |
-| [Call of Duty: Modern Warfare 2 (mw2-recompiled)](https://github.com/PaulCombal/mw2-recompiled) ⚠️ | Xbox 360 | 4.2 | 249 | 2026-12-19 |  | [release](https://github.com/PaulCombal/mw2-recompiled/releases/tag/v0.10.0) |
+| [Call of Duty: Modern Warfare 2 (mw2-recomp)](https://github.com/yassinsolim/mw2-recomp) | Xbox 360 | 4.2 | 66 | 2026-12-13 |  | [release](https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.22) |
+| [Call of Duty: Modern Warfare 2 (mw2-recompiled)](https://github.com/PaulCombal/mw2-recompiled) ⚠️ | Xbox 360 | 4.2 | 251 | 2026-12-19 |  | [release](https://github.com/PaulCombal/mw2-recompiled/releases/tag/v0.10.0) |
 | [Call of Duty: Modern Warfare 3 (MW3 Recompiled)](https://github.com/yassinsolim/mw3-recomp) | Xbox 360 | 4.2 | 77 | 2026-12-13 |  | [release](https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.22) |
 | [Call of Duty: World at War (WaW Recompiled)](https://github.com/yassinsolim/waw-recomp) | Xbox 360 | 4.2 | 61 | 2026-12-13 |  | [release](https://github.com/yassinsolim/waw-recomp/releases/tag/v0.1.5) |
 | [Castlevania: Dawn of Sorrow (Castlevania: Dawn of Sorrow: Recompiled)](https://github.com/Neguchads/cdos-nintendods-recomp) | DS | 4.2 | 53 | 2026-12-02 |  | [release](https://github.com/Neguchads/cdos-nintendods-recomp/releases/tag/v1.4.1) |
 | [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls - Android)](https://github.com/Tralalerotralala-png/Castlevania-GoS-Android) | Mobile | 4.2 | 43 | 2026-12-20 |  | [release](https://github.com/Tralalerotralala-png/Castlevania-GoS-Android/releases/tag/v1.1.10) |
-| [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) ⚠️ | Mobile | 4.2 | 250 | 2026-12-16 |  | [release](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp/releases/tag/1.2.0) |
+| [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) ⚠️ | Mobile | 4.2 | 251 | 2026-12-16 |  | [release](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp/releases/tag/1.2.0) |
 | [Castlevania: Symphony of the Night (NocturneRecomp)](https://github.com/birabittoh/NocturneRecomp) ⚠️ | Xbox 360 | 4.2 | 452 | 2026-12-03 |  | [release](https://github.com/birabittoh/NocturneRecomp/releases/tag/v1.5.2) |
 | [Civilization Revolution (rerevved)](https://github.com/ReRevvedRecomp/rerevved) | Xbox 360 | 4.2 | 46 | 2026-12-16 |  | [release](https://github.com/ReRevvedRecomp/rerevved/releases/tag/v0.8.3) |
-| [Command & Conquer: Red Alert 2 (redalert2-recomp)](https://github.com/sp00nznet/redalert2-recomp) ⚠️ | PC | 4.2 | 293 | 2026-11-21 |  | [release](https://github.com/sp00nznet/redalert2-recomp/releases/tag/v0.1.4) |
-| [Conker's Bad Fur Day (Conker's Bad Fur Day: Recompiled)](https://github.com/sciaschi/CBFD-Recompiled) ⚠️ | N64 | 4.2 | 373 | 2026-11-19 |  | [release](https://github.com/sciaschi/CBFD-Recompiled/releases/tag/V0.1.7) |
+| [Command & Conquer: Red Alert 2 (redalert2-recomp)](https://github.com/sp00nznet/redalert2-recomp) ⚠️ | PC | 4.2 | 299 | 2026-11-21 |  | [release](https://github.com/sp00nznet/redalert2-recomp/releases/tag/v0.1.4) |
+| [Conker's Bad Fur Day (Conker's Bad Fur Day: Recompiled)](https://github.com/sciaschi/CBFD-Recompiled) ⚠️ | N64 | 4.2 | 374 | 2026-11-19 |  | [release](https://github.com/sciaschi/CBFD-Recompiled/releases/tag/V0.1.7) |
 | [Conker's Bad Fur Day (Conker3DSRecomp)](https://github.com/Raihwy3/Conker3DSRecomp) | N64 | 4.2 | 40 | 2026-12-17 |  | [release](https://github.com/Raihwy3/Conker3DSRecomp/releases/tag/v0.3.2-r3) |
-| [Conker's Bad Fur Day Reloaded](https://github.com/DahSidiAbdallah/ConkerBFDReloaded) ⚠️ | N64 | 4.2 | 228 | 2026-12-03 |  | [release](https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/tag/v1.4.8) |
+| [Conker's Bad Fur Day Reloaded](https://github.com/DahSidiAbdallah/ConkerBFDReloaded) ⚠️ | N64 | 4.2 | 232 | 2026-12-24 |  | [release](https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/tag/v1.4.10) |
 | [Conker: Live & Reloaded (conker-lr-recomp)](https://github.com/rashevskyv/conker-lr-recomp) | Xbox | 4.2 | 48 | 2026-11-23 |  |  |
-| [Conker: Live & Reloaded (Conker: Recomped & Reloaded)](https://github.com/Mabec-games/Conker-Recomped-and-Reloaded) ⚠️ | og xbox | 4.2 | 209 | 2026-11-16 |  | [release](https://github.com/Mabec-games/Conker-Recomped-and-Reloaded/releases/tag/v1.4.3) |
+| [Conker: Live & Reloaded (Conker: Recomped & Reloaded)](https://github.com/Mabec-games/Conker-Recomped-and-Reloaded) ⚠️ | og xbox | 4.2 | 211 | 2026-11-16 |  | [release](https://github.com/Mabec-games/Conker-Recomped-and-Reloaded/releases/tag/v1.4.3) |
 | [Crash Bandicoot 2](https://github.com/Zumbo06/Crash2Recomp) | PS1 | 4.2 | 111 | 2026-10-08 |  | [release](https://github.com/Zumbo06/Crash2Recomp/releases/tag/v0.9.6) |
 | [Dark Souls II: Scholar of the First Sin (ds2-sotfs-recomp)](https://github.com/Lazaer-YZY/ds2-sotfs-recomp) | Xbox 360 | 4.2 | 99 | 2026-12-22 |  | [release](https://github.com/Lazaer-YZY/ds2-sotfs-recomp/releases/tag/v0.6.3) |
 | [Darkwatch (Darkwatch: Darker Edition)](https://github.com/linkssy2/DarkwatchDarkerEdition) ⚠️ | og xbox | 4.2 | 276 | 2026-12-23 |  | [release](https://github.com/linkssy2/DarkwatchDarkerEdition/releases/tag/v0.8.9) |
-| [Dead or Alive 3](https://github.com/NoRain211/Shizzo3) | Xbox | 4.2 | 84 | 2026-12-23 |  | [release](https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.3) |
-| [Dead or Alive 4 Online](https://github.com/dwreckgg/doa4-online) | Xbox 360 | 4.2 | 163 | 2026-12-23 |  |  |
+| [Dead or Alive 3](https://github.com/NoRain211/Shizzo3) | Xbox | 4.2 | 85 | 2026-12-24 |  | [release](https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.5) |
+| [Dead or Alive 4 Online](https://github.com/dwreckgg/doa4-online) | Xbox 360 | 4.2 | 164 | 2026-12-23 |  |  |
 | [Dead or Alive Xtreme Beach Volleyball](https://github.com/NoRain211/ShizzoX) ⚠️ | Xbox | 4.2 | 294 | 2026-12-10 |  | [release](https://github.com/NoRain211/ShizzoX/releases/tag/v0.8.1) |
 | [Dead Space 2 (ds2-nx)](https://github.com/VasilkovND/ds2-nx) | Xbox 360 | 4.2 | 51 | 2026-10-27 |  | [release](https://github.com/VasilkovND/ds2-nx/releases/tag/v1.3.0) |
 | [Deadly Premonition](https://github.com/LittleBitUA/DPRecomp) ⚠️ | Xbox 360 | 4.2 | 205 | 2026-11-18 |  | [release](https://github.com/LittleBitUA/DPRecomp/releases/tag/v2.0.14) |
-| [Def Jam Vendetta (Def Jam Vendetta Recompiled)](https://github.com/jcsix694/def-jam-vendetta-recomp) | PS2 | 4.2 | 70 | 2026-12-13 |  | [release](https://github.com/jcsix694/def-jam-vendetta-recomp/releases/tag/v0.8.2) |
-| [Def Jam: Fight for NY (Def Jam: Fight for NY - Fan Recomp)](https://github.com/vyanhursky/DefJamFFNY-recomp) ⚠️ | og xbox | 4.2 | 324 | 2026-12-22 |  | [release](https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.4) |
-| [Def Jam: Fight for NY (FFNY Online)](https://github.com/sweeax-exe/ffny-online) | PS2 | 4.2 | 41 | 2026-12-21 |  | [release](https://github.com/sweeax-exe/ffny-online/releases/tag/v0.13.0-remaster.125) |
-| [Demon's Souls (Demon's Souls Recomp)](https://github.com/timboat/demons-souls-recomp) ⚠️ | PS3 | 4.2 | 326 | 2026-12-21 |  | [release](https://github.com/timboat/demons-souls-recomp/releases/tag/v2026.12.17) |
+| [Def Jam Vendetta (Def Jam Vendetta Recompiled)](https://github.com/jcsix694/def-jam-vendetta-recomp) | PS2 | 4.2 | 72 | 2026-12-13 |  | [release](https://github.com/jcsix694/def-jam-vendetta-recomp/releases/tag/v0.8.2) |
+| [Def Jam: Fight for NY (Def Jam: Fight for NY - Fan Recomp)](https://github.com/vyanhursky/DefJamFFNY-recomp) ⚠️ | og xbox | 4.2 | 326 | 2026-12-22 |  | [release](https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.4) |
+| [Def Jam: Fight for NY (FFNY Online)](https://github.com/sweeax-exe/ffny-online) | PS2 | 4.2 | 42 | 2026-12-24 |  | [release](https://github.com/sweeax-exe/ffny-online/releases/tag/v0.13.0-remaster.126) |
+| [Demon's Souls (Demon's Souls Recomp)](https://github.com/timboat/demons-souls-recomp) ⚠️ | PS3 | 4.2 | 328 | 2026-12-21 |  | [release](https://github.com/timboat/demons-souls-recomp/releases/tag/v2026.12.17) |
 | [Demon's Souls (KytyPS5)](https://github.com/chenxiao07/KytyPS5) ⚠️ | PS5 | 4.2 | 546 | 2026-11-22 |  | [release](https://github.com/chenxiao07/KytyPS5/releases/tag/v20261121) |
-| [Diablo III (NSD3Recomp)](https://github.com/loremipsum1077/NSD3Recomp) | PC | 4.2 | 125 | 2026-12-23 |  | [release](https://github.com/loremipsum1077/NSD3Recomp/releases/tag/v0.4.76) |
-| [Diddy Kong Racing](https://github.com/ThatGuyMcd/DKR-R) ⚠️ | N64 | 4.2 | 292 | 2026-12-20 |  | [release](https://github.com/ThatGuyMcd/DKR-R/releases/tag/Version1.0.21) |
+| [Diablo III (NSD3Recomp)](https://github.com/loremipsum1077/NSD3Recomp) | PC | 4.2 | 128 | 2026-12-23 |  | [release](https://github.com/loremipsum1077/NSD3Recomp/releases/tag/v0.4.77) |
+| [Diddy Kong Racing](https://github.com/ThatGuyMcd/DKR-R) ⚠️ | N64 | 4.2 | 294 | 2026-12-23 |  | [release](https://github.com/ThatGuyMcd/DKR-R/releases/tag/Version1.0.22) |
 | [Dino Crisis 2 (dino-crisis-2-recomp)](https://github.com/alexbeavs-ps1-ports/dino-crisis-2-recomp) | PS1 | 4.2 | 31 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/dino-crisis-2-recomp/releases/tag/v0.1.5) |
 | [Disruptor (DisruptorRecomp)](https://github.com/RecompTeam/DisruptorRecomp) | PS1 | 4.2 | 43 | 2026-12-18 |  | [release](https://github.com/RecompTeam/DisruptorRecomp/releases/tag/v0.24.0) |
 | [DOS and Windows games (SR)](https://github.com/M-HT/SR) | PC | 4.2 | 451 | 2026-08-27 |  | [release](https://github.com/M-HT/SR/releases/tag/septerra_v1.04.0.13) |
-| [Dragon Ball Z: Budokai 3 HD (Budokai 3 HD Recompiled)](https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection) ⚠️ | Xbox 360 | 4.2 | 267 | 2026-11-30 |  | [release](https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.2) |
+| [Dragon Ball Z: Budokai 3 HD (Budokai 3 HD Recompiled)](https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection) ⚠️ | Xbox 360 | 4.2 | 268 | 2026-11-30 |  | [release](https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.2) |
 | [Dragon Quest IV: Chapters of the Chosen (DQIV-Recompiled)](https://github.com/GoldieLeGenie/DQIV-Recompiled) | DS | 4.2 | 99 | 2026-12-07 |  | [release](https://github.com/GoldieLeGenie/DQIV-Recompiled/releases/tag/1.5) |
-| [Dragon Quest IX: Sentinels of the Starry Skies (DQ9Recompiled)](https://github.com/birabittoh/DQ9Recompiled) | DS | 4.2 | 71 | 2026-12-22 |  | [release](https://github.com/birabittoh/DQ9Recompiled/releases/tag/v1.1.4) |
+| [Dragon Quest IX: Sentinels of the Starry Skies (DQ9Recompiled)](https://github.com/birabittoh/DQ9Recompiled) | DS | 4.2 | 72 | 2026-12-23 |  | [release](https://github.com/birabittoh/DQ9Recompiled/releases/tag/v1.1.4) |
 | [Drakan: The Ancients' Gates (Drakan2PC)](https://github.com/chrisvjrooyen/Drakan2PC) | PS2 | 4.2 | 34 | 2026-12-23 |  | [release](https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.109) |
-| [Drakengard 3 (Drakengard 3 Recompiled)](https://github.com/soyjxck/dod3-recomp) ⚠️ | PS3 | 4.2 | 427 | 2026-12-22 |  |  |
+| [Drakengard 3 (Drakengard 3 Recompiled)](https://github.com/soyjxck/dod3-recomp) ⚠️ | PS3 | 4.2 | 427 | 2026-12-23 |  |  |
 | [Eternal Darkness: Sanity's Requiem (Eternal Darkness Recomp)](https://github.com/griches/EternalDarknessRecomp) ⚠️ | GameCube | 4.2 | 241 | 2026-12-18 |  | [release](https://github.com/griches/EternalDarknessRecomp/releases/tag/v0.10.0) |
 | [F.E.A.R. (F.E.A.R. NX)](https://github.com/infriker/fear-nx) | PC | 4.2 | 31 | 2026-11-06 |  | [release](https://github.com/infriker/fear-nx/releases/tag/v0.2.1) |
 | [F1 CE PS3 Recomp](https://github.com/mauricristiano95-hub/F1_CE_PS3) | PS3 | 4.2 | 128 | 2026-12-23 |  | [release](https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/tag/0.7.3) |
-| [Fable II (Fable II Recompiled)](https://github.com/himdo/Fable-2-Recomp) ⚠️ | Xbox 360 | 4.2 | 790 | 2026-12-21 |  | [release](https://github.com/himdo/Fable-2-Recomp/releases/tag/1.7.0) |
-| [FaceShip](https://github.com/tangerineturtle1/Faceship) ⚠️ | Wii | 4.2 | 627 | 2026-12-22 |  | [release](https://github.com/tangerineturtle1/Faceship/releases/tag/v1.1.4) |
+| [Fable II (Fable II Recompiled)](https://github.com/himdo/Fable-2-Recomp) ⚠️ | Xbox 360 | 4.2 | 793 | 2026-12-23 |  | [release](https://github.com/himdo/Fable-2-Recomp/releases/tag/1.7.0) |
+| [FaceShip](https://github.com/tangerineturtle1/Faceship) ⚠️ | Wii | 4.2 | 638 | 2026-12-22 |  | [release](https://github.com/tangerineturtle1/Faceship/releases/tag/v1.1.4) |
 | [Final Fantasy VIII (final-fantasy-viii-recomp)](https://github.com/alexbeavs-ps1-ports/final-fantasy-viii-recomp) | PS1 | 4.2 | 33 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/final-fantasy-viii-recomp/releases/tag/v0.1.5) |
 | [Fire Emblem Warriors (FEW Recomp)](https://github.com/Azzulin/FEW-Recomp) | Switch | 4.2 | 43 | 2026-12-09 |  | [release](https://github.com/Azzulin/FEW-Recomp/releases/tag/v0.6.1) |
 | [Fire Emblem: Fortune's Weave (EmblemWeave)](https://github.com/XiONDiGiTaL/EmblemWeave) ⚠️ | switch2 | 4.2 | 217 | 2026-12-23 |  | [release](https://github.com/XiONDiGiTaL/EmblemWeave/releases/tag/v0.1.47) |
-| [Fire Emblem: Fortune's Weave (fefw-recomp)](https://github.com/metrist38/fefw-recomp) ⚠️ | switch2 | 4.2 | 747 | 2026-12-13 |  | [release](https://github.com/metrist38/fefw-recomp/releases/tag/v0.6.1) |
-| [Fire Emblem: Fortune's Weave (Obelisk Chamber)](https://github.com/xinthefreefallxai/ObeliskChamber) ⚠️ | switch2 | 4.2 | 234 | 2026-12-23 |  | [release](https://github.com/xinthefreefallxai/ObeliskChamber/releases/tag/v0.5.0) |
-| [Flame](https://github.com/DiaLight/Flame) | PC | 4.2 | 149 | 2026-11-08 |  | [release](https://github.com/DiaLight/Flame/releases/tag/v260206) |
-| [Forza Horizon (Forza Horizon 1: ReImagined)](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined) ⚠️ | Xbox 360 | 4.2 | 611 | 2026-12-23 |  | [release](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.5.0) |
+| [Fire Emblem: Fortune's Weave (fefw-recomp)](https://github.com/metrist38/fefw-recomp) ⚠️ | switch2 | 4.2 | 755 | 2026-12-13 |  | [release](https://github.com/metrist38/fefw-recomp/releases/tag/v0.6.1) |
+| [Flame](https://github.com/DiaLight/Flame) | PC | 4.2 | 152 | 2026-11-08 |  | [release](https://github.com/DiaLight/Flame/releases/tag/v260206) |
+| [Forza Horizon (Forza Horizon 1: ReImagined)](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined) ⚠️ | Xbox 360 | 4.2 | 610 | 2026-12-24 |  | [release](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.5.0) |
 | [Forza Motorsport 4 (fm4-static-recomp)](https://github.com/i2kiselev/fm4-static-recomp) ⚠️ | Xbox 360 | 4.2 | 253 | 2026-12-20 |  | [release](https://github.com/i2kiselev/fm4-static-recomp/releases/tag/v0.4.0) |
-| [Fun Tracks / Ignition (fun-tracks-recomp)](https://github.com/Karlos-fr/fun-tracks-recomp-releases) | PC | 4.2 | 60 | 2026-12-09 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xg5d2x/ "u/Karlos3535 · 18 upvotes · 18 comments") |
+| [Fun Tracks / Ignition (fun-tracks-recomp)](https://github.com/Karlos-fr/fun-tracks-recomp-releases) | PC | 4.2 | 61 | 2026-12-09 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xg5d2x/ "u/Karlos3535 · 18 upvotes · 18 comments") |
 | [Genma Onimusha (Genma Onimusha - PC port)](https://github.com/rafaelkenedy/genma-recomp) | Xbox | 4.2 | 52 | 2026-12-09 |  | [release](https://github.com/rafaelkenedy/genma-recomp/releases/tag/v0.8.0) |
-| [God Hand (God Hand: Rearmed)](https://github.com/God-Hand-Rearmed/God-Hand-Rearmed) ⚠️ | PS2 | 4.2 | 319 | 2026-12-23 |  | [release](https://github.com/God-Hand-Rearmed/God-Hand-Rearmed/releases/tag/v0.6.9.6) |
+| [God Hand (God Hand: Rearmed)](https://github.com/God-Hand-Rearmed/God-Hand-Rearmed) ⚠️ | PS2 | 4.2 | 321 | 2026-12-23 |  | [release](https://github.com/God-Hand-Rearmed/God-Hand-Rearmed/releases/tag/v0.6.9.6) |
 | [God of War (God of War Collection NX)](https://github.com/gerisson1996/gow-collection-nx) | PS2 | 4.2 | 96 | 2026-11-24 |  | [release](https://github.com/gerisson1996/gow-collection-nx/releases/tag/1.4) |
-| [God of War (God of War PSP Recomp)](https://github.com/DrummingBird1/gow-psp-recomp) ⚠️ | PSP | 4.2 | 253 | 2026-12-22 |  | [release](https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.7.0) |
-| [God of War (GOW Native PC)](https://github.com/Vnnc1/gow-native-pc) ⚠️ | PS2 | 4.2 | 312 | 2026-11-14 |  | [release](https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1) |
+| [God of War (God of War PSP Recomp)](https://github.com/DrummingBird1/gow-psp-recomp) ⚠️ | PSP | 4.2 | 255 | 2026-12-23 |  | [release](https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.7.0) |
+| [God of War (GOW Native PC)](https://github.com/Vnnc1/gow-native-pc) ⚠️ | PS2 | 4.2 | 310 | 2026-11-14 |  | [release](https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1) |
 | [God of War: Ascension (God of War: Ascension PC)](https://github.com/otavix010/gow-ascension-pc) | PS3 | 4.2 | 126 | 2026-12-22 |  | [release](https://github.com/otavix010/gow-ascension-pc/releases/tag/v2026.11.25) |
-| [God of War: Ascension (GoW-Ascension-Recomp)](https://github.com/bc160201983/GoW-Ascension-Recomp) ⚠️ | PS3 | 4.2 | 350 | 2026-12-19 |  | [release](https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.2) |
+| [God of War: Ascension (GoW-Ascension-Recomp)](https://github.com/bc160201983/GoW-Ascension-Recomp) ⚠️ | PS3 | 4.2 | 354 | 2026-12-19 |  | [release](https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.2) |
 | [Golden Sun (GSRecomp)](https://github.com/Shmargus/GSRecomp) ⚠️ | GBA | 4.2 | 212 | 2026-12-18 |  |  |
 | [GoldenEye 007 ( goldeneye-vr (Quest))](https://github.com/chrissotraidis/goldenpad) | N64 | 4.2 | 197 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/goldenpad/releases/tag/v0.3.2) |
 | [GoldenEye 007: Reloaded (GoldenEye007ReloadedRecomp)](https://github.com/nikolaygorb/GoldenEye007ReloadedRecomp) | Xbox 360 | 4.2 | 87 | 2026-12-22 |  | [release](https://github.com/nikolaygorb/GoldenEye007ReloadedRecomp/releases/tag/2.3) |
 | [Gran Turismo 4 (GT4Recomp)](https://github.com/moesuito/gt4-staticrecomp) ⚠️ | PS2 | 4.2 | 747 | 2026-12-23 |  | [release](https://github.com/moesuito/gt4-staticrecomp/releases/tag/v1.2.5) |
-| [Gran Turismo 5 (GT5 Recomp)](https://github.com/MormonFTP-hub/gt5-recomp) ⚠️ | PS3 | 4.2 | 200 | 2026-12-23 |  | [release](https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.0.1) |
-| [Gran Turismo 6 (Project Grand Tourer Advanced)](https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced) | PS3 | 4.2 | 124 | 2026-12-23 |  | [release](https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced/releases/tag/v20261223-1540) |
+| [Gran Turismo 5 (GT5 Recomp)](https://github.com/MormonFTP-hub/gt5-recomp) ⚠️ | PS3 | 4.2 | 206 | 2026-12-24 |  | [release](https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v1.0.3) |
+| [Gran Turismo 6 (Project Grand Tourer Advanced)](https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced) | PS3 | 4.2 | 126 | 2026-12-24 |  | [release](https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced/releases/tag/v20261224-1212) |
 | [Grand Theft Auto IV (GTA IV for PS5)](https://github.com/elripalda/gta4-ps5) | Xbox 360 | 4.2 | 123 | 2026-11-09 |  | [release](https://github.com/elripalda/gta4-ps5/releases/tag/v1.5) |
-| [Grand Theft Auto IV (Liberty Pro Max)](https://github.com/Awis13/liberty-pro-max) ⚠️ | PC | 4.2 | 420 | 2026-12-21 |  |  |
-| [Grand Theft Auto IV (LibertyRecompAndroid)](https://github.com/vaduur/LibertyRecompAndroid) ⚠️ | Mobile | 4.2 | 828 | 2026-10-27 |  | [release](https://github.com/vaduur/LibertyRecompAndroid/releases/tag/v0.5.9.3) |
+| [Grand Theft Auto IV (Liberty Pro Max)](https://github.com/Awis13/liberty-pro-max) ⚠️ | PC | 4.2 | 423 | 2026-12-21 |  |  |
+| [Grand Theft Auto IV (LibertyRecompAndroid)](https://github.com/vaduur/LibertyRecompAndroid) ⚠️ | Mobile | 4.2 | 830 | 2026-10-27 |  | [release](https://github.com/vaduur/LibertyRecompAndroid/releases/tag/v0.5.9.3) |
 | [Grand Theft Auto IV (Theft4)](https://github.com/KoreanSeats1/Theft4) | Xbox 360 | 4.2 | 163 | 2026-10-15 |  | [release](https://github.com/KoreanSeats1/Theft4/releases/tag/v0.3.2) |
-| [Grand Theft Auto V (gtav-recomp)](https://github.com/andrewnakas/gtav-recomp) ⚠️ | Xbox 360 | 4.2 | 488 | 2026-11-03 |  | [release](https://github.com/andrewnakas/gtav-recomp/releases/tag/v0.5.0) |
+| [Grand Theft Auto V (gtav-recomp)](https://github.com/andrewnakas/gtav-recomp) ⚠️ | Xbox 360 | 4.2 | 492 | 2026-11-03 |  | [release](https://github.com/andrewnakas/gtav-recomp/releases/tag/v0.5.0) |
 | [Grand Theft Auto: Liberty City Stories (GTA: Liberty City Stories PC port)](https://github.com/emptystill/gta-lcs-recomp) | PSP | 4.2 | 37 | 2026-12-14 |  | [release](https://github.com/emptystill/gta-lcs-recomp/releases/tag/v0.1.7) |
-| [Grand Theft Auto: San Andreas (GTA San Andreas PS2 Recompiled)](https://github.com/batinium/gta-sa-ps2-recompiled) ⚠️ | PS2 | 4.2 | 395 | 2026-12-22 |  | [release](https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.2) |
-| [Grand Theft Auto: Vice City Stories (GTA: Vice City Stories — Native PC port (PS2 static recompilation))](https://github.com/gothamor/gta-vcs-recomp) ⚠️ | PS2 | 4.2 | 883 | 2026-11-27 |  | [release](https://github.com/gothamor/gta-vcs-recomp/releases/tag/v0.3.0) |
-| [Grand Theft Auto: Vice City Stories (PSPRecomp-VCS-Android)](https://github.com/codepdbh/PSPRecomp-VCS-Android) | PSP | 4.2 | 63 | 2026-12-02 |  |  |
-| [Harvest Moon 64](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp) | N64 | 4.2 | 187 | 2026-11-09 |  | [release](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp/releases/tag/v1.2.2) |
-| [Hyrule Warriors: Age of Imprisonment (Age of Decomp)](https://github.com/iCosiSenpai/age-of-decomp) | Switch 2 | 4.2 | 109 | 2026-12-14 |  | [release](https://github.com/iCosiSenpai/age-of-decomp/releases/tag/v0.4.5) |
-| [Ico-PC](https://github.com/nathanialf/ico-pc) ⚠️ | PS2 | 4.2 | 656 | 2026-12-22 |  | [release](https://github.com/nathanialf/ico-pc/releases/tag/v0.12.7) |
+| [Grand Theft Auto: San Andreas (GTA San Andreas PS2 Recompiled)](https://github.com/batinium/gta-sa-ps2-recompiled) ⚠️ | PS2 | 4.2 | 404 | 2026-12-22 |  | [release](https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.2) |
+| [Grand Theft Auto: Vice City Stories (GTA: Vice City Stories — Native PC port (PS2 static recompilation))](https://github.com/gothamor/gta-vcs-recomp) ⚠️ | PS2 | 4.2 | 885 | 2026-11-27 |  | [release](https://github.com/gothamor/gta-vcs-recomp/releases/tag/v0.3.0) |
+| [Grand Theft Auto: Vice City Stories (PSPRecomp-VCS-Android)](https://github.com/codepdbh/PSPRecomp-VCS-Android) | PSP | 4.2 | 64 | 2026-12-02 |  |  |
+| [Harvest Moon 64](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp) | N64 | 4.2 | 187 | 2026-12-24 |  | [release](https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp/releases/tag/v1.2.3) |
+| [Hyrule Warriors: Age of Imprisonment (Age of Decomp)](https://github.com/iCosiSenpai/age-of-decomp) | Switch 2 | 4.2 | 109 | 2026-12-24 |  | [release](https://github.com/iCosiSenpai/age-of-decomp/releases/tag/v0.4.5) |
+| [Ico-PC](https://github.com/nathanialf/ico-pc) ⚠️ | PS2 | 4.2 | 657 | 2026-12-22 |  | [release](https://github.com/nathanialf/ico-pc/releases/tag/v0.12.7) |
 | [James Pond 2: Codename RoboCod (James Pond 2: Codename RoboCod - Recompiled)](https://github.com/griches/JamesPond2RobocodRecomp) | ami | 4.2 | 30 | 2026-10-28 |  | [release](https://github.com/griches/JamesPond2RobocodRecomp/releases/tag/v1.0.4) · [reddit](https://www.reddit.com/r/decomps/comments/1xg6x1i/ "u/Gary_BBGames · 21 upvotes · 3 comments") |
-| [Jet Set Radio Future (JSRF-Recomp)](https://github.com/Miggas/JSRF-Recomp) | Xbox | 4.2 | 104 | 2026-11-27 |  | [release](https://github.com/Miggas/JSRF-Recomp/releases/tag/launcher-v3k) |
+| [Jet Set Radio Future (JSRF-Recomp)](https://github.com/Miggas/JSRF-Recomp) | Xbox | 4.2 | 105 | 2026-11-27 |  | [release](https://github.com/Miggas/JSRF-Recomp/releases/tag/launcher-v3k) |
 | [Kameo: Elements of Power](https://github.com/MaxDeadBear/KameoRePowered) | Xbox 360 | 4.2 | 104 | 2026-10-21 |  | [release](https://github.com/MaxDeadBear/KameoRePowered/releases/tag/v0.3.4) |
-| [Kid Icarus: Uprising (UprisingRecompiled)](https://github.com/Angle-Brackets/UprisingRecompiled) | 3DS | 4.2 | 190 | 2026-12-23 |  | [release](https://github.com/Angle-Brackets/UprisingRecompiled/releases/tag/v0.4.2) |
-| [King Kong Recompiled](https://github.com/TekRantGaming/king-kong-recompiled) ⚠️ | Xbox 360 | 4.2 | 328 | 2026-12-21 |  | [release](https://github.com/TekRantGaming/king-kong-recompiled/releases/tag/v2.1.5) |
+| [Kid Icarus: Uprising (UprisingRecompiled)](https://github.com/Angle-Brackets/UprisingRecompiled) | 3DS | 4.2 | 191 | 2026-12-23 |  | [release](https://github.com/Angle-Brackets/UprisingRecompiled/releases/tag/v0.4.2) |
+| [King Kong Recompiled](https://github.com/TekRantGaming/king-kong-recompiled) ⚠️ | Xbox 360 | 4.2 | 329 | 2026-12-21 |  | [release](https://github.com/TekRantGaming/king-kong-recompiled/releases/tag/v2.1.5) |
 | [King's Field (verdite1)](https://github.com/verdite-project/verdite1) | PS1 | 4.2 | 87 | 2026-12-22 |  | [release](https://github.com/verdite-project/verdite1/releases/tag/v0.4.2) |
 | [King's Field: The Ancient City (Darker Reality)](https://github.com/verdite-project/holyland) | PS2 | 4.2 | 141 | 2026-12-20 |  | [release](https://github.com/verdite-project/holyland/releases/tag/v0.4.4) |
 | [Kirby and the Forgotten Land (scarxity)](https://github.com/scarxity/kirby-forgotten-land-recompiled) | Switch | 4.2 | 51 | 2026-12-04 |  | [release](https://github.com/scarxity/kirby-forgotten-land-recompiled/releases/tag/v0.5.0) |
 | [Kirby's Epic Yarn (kirby-epic-yarn-recomp)](https://github.com/RivierGrullon/kirby-epic-yarn-recomp) | Wii | 4.2 | 84 | 2026-12-19 |  | [release](https://github.com/RivierGrullon/kirby-epic-yarn-recomp/releases/tag/v0.2.9) |
 | [Lightning Returns: Final Fantasy XIII (Lightning Returns: Final Fantasy XIII for Android)](https://github.com/Lazaer-YZY/ff13-lr-recomp) | Xbox 360 | 4.2 | 37 | 2026-11-25 |  | [release](https://github.com/Lazaer-YZY/ff13-lr-recomp/releases/tag/v1.2.6) |
-| [Lightning Returns: Final Fantasy XIII (WeissRecomp)](https://github.com/ps4star/WeissRecomp) | Xbox 360 | 4.2 | 51 | 2026-12-21 |  | [release](https://github.com/ps4star/WeissRecomp/releases/tag/v12) |
-| [Luigi's Mansion (Luigi's Mansion Recompiled)](https://github.com/rob646464/luigis-mansion-recompiled) ⚠️ | GameCube | 4.2 | 416 | 2026-12-17 |  | [release](https://github.com/rob646464/luigis-mansion-recompiled/releases/tag/v1.1.8) · [reddit](https://www.reddit.com/r/decomps/comments/1xar6pz/ "u/chicagogamecollector · 69 upvotes · 13 comments") |
-| [Luigi's Mansion 3 (Hotel Luigi)](https://github.com/Zexyen/Hotel-Luigi) ⚠️ | Switch | 4.2 | 245 | 2026-12-23 |  | [release](https://github.com/Zexyen/Hotel-Luigi/releases/tag/v0.4.4) |
-| [Mario & Luigi: Brothership (Brothership Recomp)](https://github.com/Coaltergeist/Brothership-Recomp) | Switch | 4.2 | 114 | 2026-11-15 |  | [release](https://github.com/Coaltergeist/Brothership-Recomp/releases/tag/Release1.0.1) |
-| [Mario Kart 8 Deluxe (MK8-online)](https://github.com/Vnnc1/MK8-online) ⚠️ | Switch | 4.2 | 405 | 2026-12-22 |  | [release](https://github.com/Vnnc1/MK8-online/releases/tag/v0.9.0) |
-| [Mario Kart Wii (KartPad)](https://github.com/chrissotraidis/kartpad) ⚠️ | Wii | 4.2 | 794 | 2026-12-18 |  | [release](https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.15) |
-| [Mario Party Superstars (SuperstarsRecomp)](https://github.com/Buguinha0202/SuperstarsRecomp) | Switch | 4.2 | 31 | 2026-12-22 |  | [release](https://github.com/Buguinha0202/SuperstarsRecomp/releases/tag/v0.7.1) |
-| [Mega Man X (Mega Man X SNES Recomp)](https://github.com/mstan/MegaManXSNESRecomp) ⚠️ | SNES | 4.2 | 265 | 2026-12-22 |  | [release](https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.4.19) |
-| [MeleePC](https://github.com/999sian/melee-pc) ⚠️ | GameCube | 4.2 | 638 | 2026-12-21 |  | [release](https://github.com/999sian/melee-pc/releases/tag/v0.5.0) |
+| [Lightning Returns: Final Fantasy XIII (WeissRecomp)](https://github.com/ps4star/WeissRecomp) | Xbox 360 | 4.2 | 52 | 2026-12-21 |  | [release](https://github.com/ps4star/WeissRecomp/releases/tag/v12) |
+| [Luigi's Mansion (Luigi's Mansion Recompiled)](https://github.com/rob646464/luigis-mansion-recompiled) ⚠️ | GameCube | 4.2 | 419 | 2026-12-17 |  | [release](https://github.com/rob646464/luigis-mansion-recompiled/releases/tag/v1.1.8) · [reddit](https://www.reddit.com/r/decomps/comments/1xar6pz/ "u/chicagogamecollector · 69 upvotes · 13 comments") |
+| [Luigi's Mansion 3 (Hotel Luigi)](https://github.com/Zexyen/Hotel-Luigi) ⚠️ | Switch | 4.2 | 254 | 2026-12-23 |  | [release](https://github.com/Zexyen/Hotel-Luigi/releases/tag/v0.4.5) |
+| [Mario & Luigi: Brothership (Brothership Recomp)](https://github.com/Coaltergeist/Brothership-Recomp) | Switch | 4.2 | 116 | 2026-11-15 |  | [release](https://github.com/Coaltergeist/Brothership-Recomp/releases/tag/Release1.0.1) |
+| [Mario Kart 8 Deluxe (MK8-online)](https://github.com/Vnnc1/MK8-online) ⚠️ | Switch | 4.2 | 407 | 2026-12-24 |  | [release](https://github.com/Vnnc1/MK8-online/releases/tag/v0.9.1) |
+| [Mario Kart Wii (KartPad)](https://github.com/chrissotraidis/kartpad) ⚠️ | Wii | 4.2 | 792 | 2026-12-18 |  | [release](https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.15) |
+| [Mario Party Superstars (SuperstarsRecomp)](https://github.com/Buguinha0202/SuperstarsRecomp) | Switch | 4.2 | 33 | 2026-12-22 |  | [release](https://github.com/Buguinha0202/SuperstarsRecomp/releases/tag/v0.7.1) |
+| [Mega Man X (Mega Man X SNES Recomp)](https://github.com/mstan/MegaManXSNESRecomp) ⚠️ | SNES | 4.2 | 266 | 2026-12-22 |  | [release](https://github.com/mstan/MegaManXSNESRecomp/releases/tag/v2.4.19) |
+| [MeleePC](https://github.com/999sian/melee-pc) ⚠️ | GameCube | 4.2 | 640 | 2026-12-21 |  | [release](https://github.com/999sian/melee-pc/releases/tag/v0.5.0) |
 | [Metal Gear Rising: Revengeance (Zandatsu)](https://github.com/dfdx047/Zandatsu) | Xbox 360 | 4.2 | 191 | 2026-12-21 |  | [release](https://github.com/dfdx047/Zandatsu/releases/tag/v1.5) |
 | [Metal Gear Solid: The Twin Snakes (Two Snakes, One Box)](https://github.com/JaBoyAlex/two-snakes-one-box) | GameCube | 4.2 | 30 | 2026-12-22 |  | [release](https://github.com/JaBoyAlex/two-snakes-one-box/releases/tag/v0.1.3) |
-| [Metroid Dread (Metroid Dread Recomp)](https://github.com/yozander2009-stack/Metroid-Dread-Recomp) ⚠️ | Switch | 4.2 | 556 | 2026-12-23 |  | [release](https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/tag/v0.7.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xddck5/ "u/TheCrach · 398 upvotes · 128 comments") |
-| [Metroid Prime 3: Corruption](https://github.com/bonllavier/Corruption_3-PC) | Wii | 4.2 | 124 | 2026-11-27 |  | [release](https://github.com/bonllavier/Corruption_3-PC/releases/tag/v0.1.8) |
-| [Metroid Prime 4: Beyond (salsburysteaks)](https://github.com/PlagueDrRiess/salsburysteaks) | Switch | 4.2 | 163 | 2026-11-30 |  | [release](https://github.com/PlagueDrRiess/salsburysteaks/releases/tag/v2026.11.36) |
+| [Metroid Dread (Metroid Dread Recomp)](https://github.com/yozander2009-stack/Metroid-Dread-Recomp) ⚠️ | Switch | 4.2 | 558 | 2026-12-24 |  | [release](https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/tag/v0.7.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xddck5/ "u/TheCrach · 398 upvotes · 128 comments") |
+| [Metroid Prime 3: Corruption](https://github.com/bonllavier/Corruption_3-PC) | Wii | 4.2 | 125 | 2026-11-27 |  | [release](https://github.com/bonllavier/Corruption_3-PC/releases/tag/v0.1.8) |
+| [Metroid Prime 4: Beyond (salsburysteaks)](https://github.com/PlagueDrRiess/salsburysteaks) | Switch | 4.2 | 164 | 2026-11-30 |  | [release](https://github.com/PlagueDrRiess/salsburysteaks/releases/tag/v2026.11.36) |
 | [Metroid Prime Hunters (MetroidPrimeHuntersRecomp)](https://github.com/mstan/MetroidPrimeHuntersRecomp) ⚠️ | DS | 4.2 | 302 | 2026-12-07 |  | [release](https://github.com/mstan/MetroidPrimeHuntersRecomp/releases/tag/v0.8.3) |
-| [Metroid Prime Remastered (PrimeRecomp)](https://github.com/gminustwo/primerecomp) ⚠️ | Switch | 4.2 | 424 | 2026-12-21 |  | [release](https://github.com/gminustwo/primerecomp/releases/tag/v0.2.3) · [reddit](https://www.reddit.com/r/decomps/comments/1xfb3lm/ "u/rengar2310 · 133 upvotes · 25 comments") |
+| [Metroid Prime Remastered (PrimeRecomp)](https://github.com/gminustwo/primerecomp) ⚠️ | Switch | 4.2 | 425 | 2026-12-21 |  | [release](https://github.com/gminustwo/primerecomp/releases/tag/v0.2.3) · [reddit](https://www.reddit.com/r/decomps/comments/1xfb3lm/ "u/rengar2310 · 133 upvotes · 25 comments") |
 | [Metroid: Other M (Other M Recompiled)](https://github.com/gminustwo/otherm-recomp) | Wii | 4.2 | 149 | 2026-12-23 |  | [release](https://github.com/gminustwo/otherm-recomp/releases/tag/v1.0.7) |
-| [Metroid: Samus Returns (msr2ds)](https://github.com/gminustwo/msr2ds) ⚠️ | 3DS | 4.2 | 369 | 2026-12-19 |  | [release](https://github.com/gminustwo/msr2ds/releases/tag/v2.6.0) |
+| [Metroid: Samus Returns (msr2ds)](https://github.com/gminustwo/msr2ds) ⚠️ | 3DS | 4.2 | 370 | 2026-12-19 |  | [release](https://github.com/gminustwo/msr2ds/releases/tag/v2.6.0) |
 | [Midtown Madness 3](https://github.com/MattSG/midtown-madness-3-recomp) | Xbox | 4.2 | 37 | 2026-12-22 |  | [release](https://github.com/MattSG/midtown-madness-3-recomp/releases/tag/v2026.12.22.29.1) |
-| [Monster Hunter 3 Ultimate (MH3U for Android and PC)](https://github.com/khorne-hub/3u-native) | Wii U | 4.2 | 59 | 2026-12-13 |  | [release](https://github.com/khorne-hub/3u-native/releases/tag/v1.2.1) |
+| [Monster Hunter 3 Ultimate (MH3U for Android and PC)](https://github.com/khorne-hub/3u-native) | Wii U | 4.2 | 61 | 2026-12-13 |  | [release](https://github.com/khorne-hub/3u-native/releases/tag/v1.2.1) |
 | [Monster Hunter Freedom Unite (Monster Hunter: Freedom Unite Recomp)](https://github.com/PateeerQ/FreedomUniteRecomp) | PSP | 4.2 | 88 | 2026-12-21 |  | [release](https://github.com/PateeerQ/FreedomUniteRecomp/releases/tag/v0.5.3) |
-| [Monster Hunter Generations Ultimate (MHGU Recomp)](https://github.com/morerokk/MHGURecomp) ⚠️ | Switch | 4.2 | 983 | 2026-12-23 |  | [release](https://github.com/morerokk/MHGURecomp/releases/tag/0.24.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xf17xf/ "u/Rokuro142 · 48 upvotes · 20 comments") |
-| [Monster Hunter Generations Ultimate (MHXX + Generations for Android and PC)](https://github.com/khorne-hub/xx-native) | Switch | 4.2 | 47 | 2026-12-13 |  | [release](https://github.com/khorne-hub/xx-native/releases/tag/v1.2.1) |
+| [Monster Hunter Generations Ultimate (MHGU Recomp)](https://github.com/morerokk/MHGURecomp) ⚠️ | Switch | 4.2 | 991 | 2026-12-24 |  | [release](https://github.com/morerokk/MHGURecomp/releases/tag/0.24.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xf17xf/ "u/Rokuro142 · 48 upvotes · 20 comments") |
+| [Monster Hunter Generations Ultimate (MHXX + Generations for Android and PC)](https://github.com/khorne-hub/xx-native) | Switch | 4.2 | 48 | 2026-12-13 |  | [release](https://github.com/khorne-hub/xx-native/releases/tag/v1.2.1) |
 | [Monster Hunter Portable 3rd HD Ver. (Yakumo)](https://github.com/TeamGDB/Yakumo) ⚠️ | PSP | 4.2 | 664 | 2026-12-18 |  | [release](https://github.com/TeamGDB/Yakumo/releases/tag/v0.7.5) |
-| [Monster Hunter Rise (mhrise-recomp)](https://github.com/klark231/mhrise-recomp) | Switch | 4.2 | 194 | 2026-11-24 |  | [release](https://github.com/klark231/mhrise-recomp/releases/tag/v1.0.140) |
-| [Mortal Kombat Komplete Edition (MK9 by Lauta)](https://github.com/machinebreak/mk9-lauta) | Xbox 360 | 4.2 | 131 | 2026-12-16 |  | [release](https://github.com/machinebreak/mk9-lauta/releases/tag/v1.4.8) |
+| [Monster Hunter Rise (mhrise-recomp)](https://github.com/klark231/mhrise-recomp) | Switch | 4.2 | 195 | 2026-11-24 |  | [release](https://github.com/klark231/mhrise-recomp/releases/tag/v1.0.140) |
+| [Mortal Kombat Komplete Edition (MK9 by Lauta)](https://github.com/machinebreak/mk9-lauta) | Xbox 360 | 4.2 | 131 | 2026-12-24 |  | [release](https://github.com/machinebreak/mk9-lauta/releases/tag/v1.5.0) |
 | [Mortal Kombat Komplete Edition (mk9-nx)](https://github.com/Thorhax/mk9-nx) | Xbox 360 | 4.2 | 46 | 2026-11-08 |  | [release](https://github.com/Thorhax/mk9-nx/releases/tag/v1.0.6) |
-| [Mortal Kombat: Shaolin Monks (Android)](https://github.com/RanggaCasper/ShaolinMonks-Android) | Xbox | 4.2 | 168 | 2026-11-01 |  | [release](https://github.com/RanggaCasper/ShaolinMonks-Android/releases/tag/v1.1.2) |
-| [MotorStorm Apocalypse (MotorStorm: Apocalypse on PC)](https://github.com/nynjardin/motorstorm-apocalypse-recomp) | PS3 | 4.2 | 33 | 2026-12-23 |  | [release](https://github.com/nynjardin/motorstorm-apocalypse-recomp/releases/tag/v0.8.5) |
-| [MotorStorm: Pacific Rift (MotorStorm: PCific Rift)](https://github.com/OddTrie/MotorstormPCificRift) | PS3 | 4.2 | 103 | 2026-12-20 |  | [release](https://github.com/OddTrie/MotorstormPCificRift/releases/tag/v0.1.15) |
+| [Mortal Kombat: Shaolin Monks (Android)](https://github.com/RanggaCasper/ShaolinMonks-Android) | Xbox | 4.2 | 170 | 2026-11-01 |  | [release](https://github.com/RanggaCasper/ShaolinMonks-Android/releases/tag/v1.1.2) |
+| [MotorStorm Apocalypse (MotorStorm: Apocalypse on PC)](https://github.com/nynjardin/motorstorm-apocalypse-recomp) | PS3 | 4.2 | 34 | 2026-12-23 |  | [release](https://github.com/nynjardin/motorstorm-apocalypse-recomp/releases/tag/v0.8.5) |
+| [MotorStorm: Pacific Rift (MotorStorm: PCific Rift)](https://github.com/OddTrie/MotorstormPCificRift) | PS3 | 4.2 | 104 | 2026-12-20 |  | [release](https://github.com/OddTrie/MotorstormPCificRift/releases/tag/v0.1.15) |
 | [Naruto: Rise of a Ninja (Naruto Rise Recomp)](https://github.com/jorjbarbosa/naruto-rise-recomp) ⚠️ | Xbox 360 | 4.2 | 278 | 2026-11-28 |  | [release](https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta) |
 | [Naughty Bear (NaughtyBear_ReStuff)](https://github.com/MaxDeadBear/NaughtyBear_ReStuff) | Xbox 360 | 4.2 | 73 | 2026-10-22 |  | [release](https://github.com/MaxDeadBear/NaughtyBear_ReStuff/releases/tag/release_v1.5.1) |
 | [Need for Speed: Carbon (nfs-carbon-recomp)](https://github.com/Sampreeth004/nfs-carbon-recomp) | PC | 4.2 | 69 | 2026-10-07 |  | [release](https://github.com/Sampreeth004/nfs-carbon-recomp/releases/tag/v0.3.12) |
-| [Need for Speed: Carbon (NFSCVita)](https://github.com/Swisha33/NFSCVita) | PC | 4.2 | 42 | 2026-12-23 |  |  |
+| [Need for Speed: Carbon (NFSCVita)](https://github.com/Swisha33/NFSCVita) | PC | 4.2 | 42 | 2026-12-24 |  |  |
 | [Need for Speed: Carbon (SpeedBreaker: Carbon)](https://github.com/SpeedBreakerProject/speedbreaker-carbon) | PC | 4.2 | 95 | 2026-12-04 |  | [release](https://github.com/SpeedBreakerProject/speedbreaker-carbon/releases/tag/v0.1.4) |
 | [Need for Speed: Most Wanted (nfsmw-ios)](https://github.com/bep1s69/nfsmw-ios) | PC | 4.2 | 82 | 2026-11-18 |  | [release](https://github.com/bep1s69/nfsmw-ios/releases/tag/v0.6.2) |
-| [New Super Mario Bros. U (nsmbu-recomp)](https://github.com/nsmbu-recomp/nsmbu-recomp) ⚠️ | Wii U | 4.2 | 232 | 2026-12-23 |  | [release](https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.17.0) |
-| [New Super Mario Bros. Wii (NSMB Wii Multiplayer Decompilation)](https://github.com/WitherBlitz/NSMB-Wii-Recompilation) ⚠️ | Wii | 4.2 | 285 | 2026-11-29 |  | [release](https://github.com/WitherBlitz/NSMB-Wii-Recompilation/releases/tag/v0.5.0) |
-| [NieR Reincarnation (re[in]comp)](https://github.com/veritr1x/reincomp) | Mobile | 4.2 | 99 | 2026-12-23 |  | [release](https://github.com/veritr1x/reincomp/releases/tag/v1.9.0) |
-| [Ninja Gaiden Black (Ninja Gaiden Black Recompiled)](https://github.com/gamboozino/ngbrecomp) ⚠️ | og xbox | 4.2 | 464 | 2026-12-22 |  | [release](https://github.com/gamboozino/ngbrecomp/releases/tag/v1.2.4) |
-| [Ninja Gaiden II (Ninja Gaiden II Recompiled)](https://github.com/gamboozino/ng2recomp) ⚠️ | Xbox 360 | 4.2 | 439 | 2026-12-22 |  | [release](https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.15) |
-| [Ocarina of Time 3D (TriAevum Recomp)](https://github.com/coccofresco/TriAevum) ⚠️ | 3DS | 4.2 | 799 | 2026-11-12 |  |  |
+| [New Super Mario Bros. U (nsmbu-recomp)](https://github.com/nsmbu-recomp/nsmbu-recomp) ⚠️ | Wii U | 4.2 | 235 | 2026-12-23 |  | [release](https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.17.0) |
+| [New Super Mario Bros. Wii (NSMBWiicompiled)](https://github.com/ral1009/NSMBWiicompiled) | Wii | 4.2 | 196 | 2026-12-21 |  | [release](https://github.com/ral1009/NSMBWiicompiled/releases/tag/v0.4.0) |
+| [NieR Reincarnation (re[in]comp)](https://github.com/veritr1x/reincomp) | Mobile | 4.2 | 99 | 2026-12-23 |  | [release](https://github.com/veritr1x/reincomp/releases/tag/v1.9.1) |
+| [Ninja Gaiden Black (Ninja Gaiden Black Recompiled)](https://github.com/gamboozino/ngbrecomp) ⚠️ | og xbox | 4.2 | 465 | 2026-12-22 |  | [release](https://github.com/gamboozino/ngbrecomp/releases/tag/v1.2.4) |
+| [Ninja Gaiden II (Ninja Gaiden II Recompiled)](https://github.com/gamboozino/ng2recomp) ⚠️ | Xbox 360 | 4.2 | 440 | 2026-12-22 |  | [release](https://github.com/gamboozino/ng2recomp/releases/tag/v0.9.15) |
+| [Ocarina of Time 3D (TriAevum Recomp)](https://github.com/coccofresco/TriAevum) ⚠️ | 3DS | 4.2 | 801 | 2026-11-12 |  |  |
 | [Orbitals (Liftoff)](https://github.com/Dimi-Sama/OrbitalsPCRecomp) ⚠️ | switch2 | 4.2 | 277 | 2026-12-23 |  | [release](https://github.com/Dimi-Sama/OrbitalsPCRecomp/releases/tag/v0.2.1) |
-| [Otogi: Myth of Demons](https://github.com/Guuzzeji/otogi-xunchain) | Xbox | 4.2 | 48 | 2026-12-22 |  | [release](https://github.com/Guuzzeji/otogi-xunchain/releases/tag/v0.15.0) |
+| [Otogi: Myth of Demons](https://github.com/Guuzzeji/otogi-xunchain) | Xbox | 4.2 | 49 | 2026-12-22 |  | [release](https://github.com/Guuzzeji/otogi-xunchain/releases/tag/v0.15.0) |
 | [OutRun Online Arcade (OutRun Online Arcade Recompiled)](https://github.com/darkuni/outrun-arcade-recomp) | Xbox 360 | 4.2 | 68 | 2026-10-31 |  | [release](https://github.com/darkuni/outrun-arcade-recomp/releases/tag/v1.0.1) |
 | [Paper Mario: The Origami King (OrigamiRecomp)](https://github.com/gminustwo/origamirecomp) | Switch | 4.2 | 71 | 2026-12-20 |  | [release](https://github.com/gminustwo/origamirecomp/releases/tag/v0.1.8) |
 | [Paper Mario: The Thousand-Year Door (Switch) (TTYDRecomp)](https://github.com/gminustwo/ttydrecomp) | Switch | 4.2 | 91 | 2026-12-20 |  | [release](https://github.com/gminustwo/ttydrecomp/releases/tag/v0.0.7) |
 | [Parasite Eve (parasite-eve-recomp)](https://github.com/alexbeavs-ps1-ports/parasite-eve-recomp) | PS1 | 4.2 | 43 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/parasite-eve-recomp/releases/tag/v0.4.3) |
 | [Perfect Dark (Xbox 360)](https://github.com/nikolaygorb/PerfectDarkRemasterRecomp) | Xbox 360 | 4.2 | 70 | 2026-12-23 |  | [release](https://github.com/nikolaygorb/PerfectDarkRemasterRecomp/releases/tag/2.1) |
 | [Perfect Dark Zero](https://github.com/nikolaygorb/PerfectDarkZeroRecomp) | Xbox 360 | 4.2 | 117 | 2026-12-22 |  | [release](https://github.com/nikolaygorb/PerfectDarkZeroRecomp/releases/tag/2.8) |
-| [Phantasy Star IV (PSIVRecomp)](https://github.com/MotaviaWorks/PSIVRecomp) | Genesis | 4.2 | 38 | 2026-12-23 |  |  |
-| [Pikmin 4 (Pluckomp)](https://github.com/TheDemandingNinja/Pluckomp) | Switch | 4.2 | 53 | 2026-12-20 |  | [release](https://github.com/TheDemandingNinja/Pluckomp/releases/tag/v0.4.0) |
-| [Pokemon Gold/Silver/Crystal (Gen2Recomped)](https://github.com/UNDERdecoded/Gen2Recomped) ⚠️ | Game Boy Color | 4.2 | 495 | 2026-12-23 |  | [release](https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.80) · [reddit](https://www.reddit.com/r/decomps/comments/1vjmmj4/ "u/thc_delta_9 · 376 upvotes · 100 comments") |
-| [Pokémon Legends: Arceus (Arceuszada)](https://github.com/CarlosExabyte/Arceuszada) | Switch | 4.2 | 158 | 2026-11-23 |  | [release](https://github.com/CarlosExabyte/Arceuszada/releases/tag/v1.2.4) |
+| [Phantasy Star IV (PSIVRecomp)](https://github.com/MotaviaWorks/PSIVRecomp) | Genesis | 4.2 | 39 | 2026-12-24 |  |  |
+| [Pikmin 4 (Pluckomp)](https://github.com/TheDemandingNinja/Pluckomp) | Switch | 4.2 | 55 | 2026-12-20 |  | [release](https://github.com/TheDemandingNinja/Pluckomp/releases/tag/v0.4.0) |
+| [Pokemon Gold/Silver/Crystal (Gen2Recomped)](https://github.com/UNDERdecoded/Gen2Recomped) ⚠️ | Game Boy Color | 4.2 | 495 | 2026-12-23 |  | [release](https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.81) · [reddit](https://www.reddit.com/r/decomps/comments/1vjmmj4/ "u/thc_delta_9 · 376 upvotes · 100 comments") |
+| [Pokémon Legends: Arceus (Arceuszada)](https://github.com/CarlosExabyte/Arceuszada) | Switch | 4.2 | 158 | 2026-11-23 |  | [release](https://github.com/CarlosExabyte/Arceuszada/releases/tag/v.1.2.5) |
 | [Pokémon Legends: Arceus (PLA Recomp)](https://github.com/fabioschmidt01/PokeL-ARecomp) | Switch | 4.2 | 155 | 2026-12-19 |  | [release](https://github.com/fabioschmidt01/PokeL-ARecomp/releases/tag/v0.27.3) |
 | [Pokémon Let's Go, Pikachu! / Let's Go, Eevee! (Let's Go Recomp)](https://github.com/raulzrrs/letsgo-recomp) ⚠️ | Switch | 4.2 | 353 | 2026-11-21 |  | [release](https://github.com/raulzrrs/letsgo-recomp/releases/tag/v0.7.8) · [reddit](https://www.reddit.com/r/decomps/comments/1x95bv5/ "None · None upvotes · None comments") |
-| [Pokémon Mystery Dungeon: Explorers of Sky (SkyRecompiled)](https://github.com/DarthMDev/pmd-sky-recomp) | DS | 4.2 | 33 | 2026-12-17 |  | [release](https://github.com/DarthMDev/pmd-sky-recomp/releases/tag/v0.3.3-alpha) |
+| [Pokémon Mystery Dungeon: Explorers of Sky (SkyRecompiled)](https://github.com/DarthMDev/pmd-sky-recomp) | DS | 4.2 | 34 | 2026-12-17 |  | [release](https://github.com/DarthMDev/pmd-sky-recomp/releases/tag/v0.3.3-alpha) |
 | [Pokémon Sword and Shield (SwSh Recomp)](https://github.com/raulzrrs/swsh-recomp) | Switch | 4.2 | 90 | 2026-11-21 |  | [release](https://github.com/raulzrrs/swsh-recomp/releases/tag/v0.3.3) |
 | [PokéPark Wii: Pikachu's Adventure (PokePark Wiicompiled)](https://github.com/MildRain479/PokePark-Wiicompiled) | Wii | 4.2 | 33 | 2026-11-23 |  | [release](https://github.com/MildRain479/PokePark-Wiicompiled/releases/tag/v0.2.0-beta) |
-| [Project Gotham Racing 4 (PGR4 2026)](https://github.com/tazzkiller/PGR4_2026) | Xbox 360 | 4.2 | 107 | 2026-12-21 |  | [release](https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.95) |
+| [Project Gotham Racing 4 (PGR4 2026)](https://github.com/tazzkiller/PGR4_2026) | Xbox 360 | 4.2 | 110 | 2026-12-21 |  | [release](https://github.com/tazzkiller/PGR4_2026/releases/tag/v1.95) |
 | [Project Gotham Racing 4 (pgr4-native)](https://github.com/shaunsingh/pgr4-native) | Xbox 360 | 4.2 | 76 | 2026-10-30 |  | [release](https://github.com/shaunsingh/pgr4-native/releases/tag/v0.3.0) |
-| [Project Gotham Racing 4 (PGR4:ReGPU)](https://github.com/zer0ducksgiven/PGR4-ReGPU) | Xbox 360 | 4.2 | 123 | 2026-12-13 |  | [release](https://github.com/zer0ducksgiven/PGR4-ReGPU/releases/tag/v0.5.5) |
+| [Project Gotham Racing 4 (PGR4:ReGPU)](https://github.com/zer0ducksgiven/PGR4-ReGPU) | Xbox 360 | 4.2 | 124 | 2026-12-13 |  | [release](https://github.com/zer0ducksgiven/PGR4-ReGPU/releases/tag/v0.5.5) |
 | [Psi-Ops: The Mindgate Conspiracy (Psi-Ops: The Mindgate Conspiracy Static Recompilation)](https://github.com/Anthonyp85/Psi-Ops-The-Mindgate-Conspiracy-ReComp) | Xbox | 4.2 | 30 | 2026-11-30 |  | [release](https://github.com/Anthonyp85/Psi-Ops-The-Mindgate-Conspiracy-ReComp/releases/tag/v1.3.1) |
 | [Ratchet & Clank (rac-rs)](https://github.com/AsobiCodes/rac-rs) ⚠️ | PS2 | 4.2 | 331 | 2026-12-14 |  | [release](https://github.com/AsobiCodes/rac-rs/releases/tag/v0.7.1) |
-| [Rayman 3 HD (Rayman 3 HD Recompiled)](https://github.com/MysteriousAeon/rayman3-hd-recompiled) | Xbox 360 | 4.2 | 131 | 2026-12-16 |  | [release](https://github.com/MysteriousAeon/rayman3-hd-recompiled/releases/tag/v1.7.1) |
+| [Rayman 3 HD (Rayman 3 HD Recompiled)](https://github.com/MysteriousAeon/rayman3-hd-recompiled) | Xbox 360 | 4.2 | 131 | 2026-12-23 |  | [release](https://github.com/MysteriousAeon/rayman3-hd-recompiled/releases/tag/v1.8.0) |
 | [re-stunts](https://github.com/CommonLoon102/restunts-bb11) | DOS | 4.2 | 30 | 2026-12-20 |  | [release](https://github.com/CommonLoon102/restunts-bb11/releases/tag/v1.4.2) |
 | [Red Dead Revolver (Red Dead Revolver PC)](https://github.com/dennisabalo18-bot/red-dead-revolver-pc) | Xbox | 4.2 | 69 | 2026-11-05 |  | [release](https://github.com/dennisabalo18-bot/red-dead-revolver-pc/releases/tag/v1.5) |
-| [Resident Evil - Code: Veronica X (recvx-enhanced-recomp)](https://github.com/aikatore/recvx-enhanced-port) ⚠️ | PS2 | 4.2 | 354 | 2026-12-18 |  |  |
-| [Resident Evil 3: Nemesis (Project RE: Visited)](https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3) | PS1 | 4.2 | 108 | 2026-11-12 |  | [release](https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3/releases/tag/v2.3.1) |
+| [Resident Evil - Code: Veronica X (recvx-enhanced-recomp)](https://github.com/aikatore/recvx-enhanced-port) ⚠️ | PS2 | 4.2 | 355 | 2026-12-18 |  |  |
+| [Resident Evil 3: Nemesis (Project RE: Visited)](https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3) | PS1 | 4.2 | 109 | 2026-11-12 |  | [release](https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3/releases/tag/v2.3.1) |
 | [Resident Evil Code: Veronica X HD (RE-Code-Veronica-Recomp)](https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC) ⚠️ | PS3 | 4.2 | 264 | 2026-12-23 |  | [release](https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/releases/tag/v2.9.5) · [reddit](https://www.reddit.com/r/decomps/comments/1xehgen/ "u/Senior-Source-7659 · 214 upvotes · 34 comments") |
-| [Resistance 3](https://github.com/miroslavdanutalexandru-alt/Resistance3Port) | PS3 | 4.2 | 116 | 2026-12-17 |  | [release](https://github.com/miroslavdanutalexandru-alt/Resistance3Port/releases/tag/v0.4.3-beta) |
+| [Resistance 3](https://github.com/miroslavdanutalexandru-alt/Resistance3Port) | PS3 | 4.2 | 115 | 2026-12-17 |  | [release](https://github.com/miroslavdanutalexandru-alt/Resistance3Port/releases/tag/v0.4.3-beta) |
 | [Resistance: Fall of Man (Resistance: Fall of Man Recomp)](https://github.com/Psyykosis/Resistance-Fall-of-Man-Recomp) | PS3 | 4.2 | 43 | 2026-12-17 |  | [release](https://github.com/Psyykosis/Resistance-Fall-of-Man-Recomp/releases/tag/v0.99) |
-| [Rocksmith 2014 Remastered (RS Re-ARMed)](https://github.com/bbelgg/rs-rearmed) | Mac | 4.2 | 58 | 2026-12-22 |  | [release](https://github.com/bbelgg/rs-rearmed/releases/tag/v1.24.0) |
+| [Rocksmith 2014 Remastered (RS Re-ARMed)](https://github.com/bbelgg/rs-rearmed) | Mac | 4.2 | 59 | 2026-12-23 |  | [release](https://github.com/bbelgg/rs-rearmed/releases/tag/v1.24.0) |
 | [Rockstar Games presents Table Tennis](https://github.com/davidptrssvea/Table-Tennis-Rockstar-PC) | Xbox 360 | 4.2 | 95 | 2026-12-20 |  | [release](https://github.com/davidptrssvea/Table-Tennis-Rockstar-PC/releases/tag/v1.6.0) |
-| [Roller](https://github.com/FatalDecomp/ROLLER) | DOS | 4.2 | 122 | 2026-12-12 |  |  |
+| [Roller](https://github.com/FatalDecomp/ROLLER) | DOS | 4.2 | 123 | 2026-12-12 |  |  |
 | [Rule of Rose (Rule of Rose PC Port)](https://github.com/ptfpinho23/rule-of-rose-recomp) | PS2 | 4.2 | 103 | 2026-12-13 |  | [release](https://github.com/ptfpinho23/rule-of-rose-recomp/releases/tag/v0.1.6) |
 | [Saint Seiya: The Hades (SaintSeiyaRecomp)](https://github.com/matpdev/SaintSeiyaRecomp) | PS2 | 4.2 | 41 | 2026-11-26 |  | [release](https://github.com/matpdev/SaintSeiyaRecomp/releases/tag/v0.2.12) |
 | [Scarface: The World Is Yours (Scarface XBE Recomp)](https://github.com/efm-games/scarface-recomp) | Xbox | 4.2 | 56 | 2026-11-21 |  | [release](https://github.com/efm-games/scarface-recomp/releases/tag/v1.3.2) |
-| [Serious Sam: Next Encounter (SashexSRB)](https://github.com/SashexSRB/SSNE-Native) | GameCube | 4.2 | 30 | 2026-11-08 |  | [release](https://github.com/SashexSRB/SSNE-Native/releases/tag/v1.2.7) |
+| [Serious Sam: Next Encounter (SashexSRB)](https://github.com/SashexSRB/SSNE-Native) | GameCube | 4.2 | 31 | 2026-11-08 |  | [release](https://github.com/SashexSRB/SSNE-Native/releases/tag/v1.2.7) |
 | [Shadow of Rome (Shadow of Rome Recompiled)](https://github.com/Korvonordico/shadow-of-rome-recompiled) | PS2 | 4.2 | 67 | 2026-11-24 |  | [release](https://github.com/Korvonordico/shadow-of-rome-recompiled/releases/tag/v2.9.5) |
 | [Shadow Tower (reshadowtower)](https://github.com/JFryy/reshadowtower) | PS1 | 4.2 | 62 | 2026-11-29 |  | [release](https://github.com/JFryy/reshadowtower/releases/tag/v0.4.0) |
 | [Shadow Tower Abyss (STAR: Shadow Tower Abyss Recomp)](https://github.com/crow15669/STAR-Shadow-Tower-Abyss-Recomp) | PS2 | 4.2 | 39 | 2026-12-16 |  | [release](https://github.com/crow15669/STAR-Shadow-Tower-Abyss-Recomp/releases/tag/v0.9.6) |
 | [Shin Megami Tensei IV (smt4-recomp)](https://github.com/Invictus-potens/smt4-recomp) | 3DS | 4.2 | 130 | 2026-11-24 |  |  |
-| [Shin Megami Tensei: NINE](https://github.com/gymzatan/smt-nine-recomp) | Xbox | 4.2 | 56 | 2026-12-23 |  | [release](https://github.com/gymzatan/smt-nine-recomp/releases/tag/v0.2.1) |
+| [Shin Megami Tensei: NINE](https://github.com/gymzatan/smt-nine-recomp) | Xbox | 4.2 | 57 | 2026-12-23 |  | [release](https://github.com/gymzatan/smt-nine-recomp/releases/tag/v0.2.2) |
 | [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) | Saturn | 4.2 | 40 | 2026-12-21 |  | [release](https://github.com/mattkuhnQAAI/sfiii-native/releases/tag/v0.9.7) |
 | [Silent Hill 2 (sh2-nx)](https://github.com/cutarev/sh2-nx) | PS2 | 4.2 | 71 | 2026-11-09 |  | [release](https://github.com/cutarev/sh2-nx/releases/tag/v1.03) |
 | [Skate 3 (5C8)](https://github.com/5C8/skate3recomp) | Xbox 360 | 4.2 | 31 | 2026-12-02 |  | [release](https://github.com/5C8/skate3recomp/releases/tag/v1.1.1-skate3.20261202) |
 | [Skate 3 (skate3-android)](https://github.com/andrewnakas/skate3-android) | Xbox 360 | 4.2 | 61 | 2026-09-24 |  | [release](https://github.com/andrewnakas/skate3-android/releases/tag/v0.2.0) |
 | [Skate 3 (skate3-ios-setup)](https://github.com/andrewnakas/skate3-ios-setup) | Xbox 360 | 4.2 | 124 | 2026-09-24 |  | [release](https://github.com/andrewnakas/skate3-ios-setup/releases/tag/v2.7.1) |
 | [Skate 3 (Skate3-Mobile)](https://github.com/Buku313/Skate3-Mobile) | Xbox 360 | 4.2 | 294 | 2026-09-16 |  | [release](https://github.com/Buku313/Skate3-Mobile/releases/tag/v2.1.0) |
-| [Skies of Arcadia Legends (Skies of Arcadia Legends: Recompiled)](https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp) ⚠️ | GameCube | 4.2 | 221 | 2026-12-20 |  |  |
+| [Skies of Arcadia Legends (Skies of Arcadia Legends: Recompiled)](https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp) ⚠️ | GameCube | 4.2 | 221 | 2026-12-24 |  |  |
 | [Sonic Adventure 2: Battle (OpenSA2)](https://github.com/kittycache9/OpenSA2) | GameCube | 4.2 | 67 | 2026-11-21 |  |  |
 | [Sonic Adventure 2: Battle (sa2-nx)](https://github.com/ChanseyIsTheBest/sa2-nx) | GameCube | 4.2 | 37 | 2026-11-24 |  | [release](https://github.com/ChanseyIsTheBest/sa2-nx/releases/tag/v1.0.8) |
-| [Sonic Riders (Sonic Riders native port)](https://github.com/teclilla18/sonic-riders-recomp) | GameCube | 4.2 | 127 | 2026-12-23 |  | [release](https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.6) |
+| [Sonic Riders (Sonic Riders native port)](https://github.com/teclilla18/sonic-riders-recomp) | GameCube | 4.2 | 130 | 2026-12-24 |  | [release](https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.7) |
 | [Soulcalibur II (Ring Out)](https://github.com/jackpoison-prog/RingOut) ⚠️ | Arcade | 4.2 | 202 | 2026-12-18 |  | [release](https://github.com/jackpoison-prog/RingOut/releases/tag/v2.1) |
-| [Soulcalibur II (Soulcalibur II Recomp)](https://github.com/tmcleroy/soulcalibur2-recomp) ⚠️ | Arcade | 4.2 | 211 | 2026-12-23 |  | [release](https://github.com/tmcleroy/soulcalibur2-recomp/releases/tag/v1.4.1) |
+| [Soulcalibur II (Soulcalibur II Recomp)](https://github.com/tmcleroy/soulcalibur2-recomp) ⚠️ | Arcade | 4.2 | 211 | 2026-12-24 |  | [release](https://github.com/tmcleroy/soulcalibur2-recomp/releases/tag/v1.4.1) |
 | [Soulcalibur III](https://github.com/TheBozos/SoulCaliburIII_Recomp) | PS2 | 4.2 | 54 | 2026-12-23 |  | [release](https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/tag/v0.9.0) |
-| [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) ⚠️ | PC | 4.2 | 783 | 2026-12-04 |  | [release](https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.8) |
-| [Spider-Man 3 (Xbox 360 recomp)](https://github.com/b4ttycre4se/Spider-Man-3-Recomp) | Xbox 360 | 4.2 | 67 | 2026-11-18 |  | [release](https://github.com/b4ttycre4se/Spider-Man-3-Recomp/releases/tag/v1.1.1) |
+| [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) ⚠️ | PC | 4.2 | 786 | 2026-12-04 |  | [release](https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.8) |
+| [Spider-Man 3 (Xbox 360 recomp)](https://github.com/b4ttycre4se/Spider-Man-3-Recomp) | Xbox 360 | 4.2 | 68 | 2026-11-18 |  | [release](https://github.com/b4ttycre4se/Spider-Man-3-Recomp/releases/tag/v1.1.1) |
 | [Spider-Man: Edge of Time (Project 2099)](https://github.com/GenryTheFox0/Project-2099) | Xbox 360 | 4.2 | 99 | 2026-10-21 |  | [release](https://github.com/GenryTheFox0/Project-2099/releases/tag/v2.0.0-beta.5) |
 | [Spikeout: Final Edition (Spikeout: Final Edition Recomp)](https://github.com/tastyrepublic/spikeout-recomp) | Arcade | 4.2 | 98 | 2026-12-23 |  | [release](https://github.com/tastyrepublic/spikeout-recomp/releases/tag/v0.2.2) |
 | [Splinter Cell: Blacklist (Project Blacklist 360)](https://github.com/760hdz-creator/Project-Blacklist-360) | Xbox 360 | 4.2 | 31 | 2026-12-21 |  | [release](https://github.com/760hdz-creator/Project-Blacklist-360/releases/tag/v0.1.5) |
 | [Spore (spore-re)](https://github.com/VinTeRuS/spore-re) | PC | 4.2 | 67 | 2026-12-21 |  | [release](https://github.com/VinTeRuS/spore-re/releases/tag/v0.1.8) |
-| [Spyro the Dragon (OpenPete)](https://github.com/tyscorp/openpete) | PS1 | 4.2 | 104 | 2026-12-22 |  | [release](https://github.com/tyscorp/openpete/releases/tag/v0.5.1) |
+| [Spyro the Dragon (OpenPete)](https://github.com/tyscorp/openpete) | PS1 | 4.2 | 105 | 2026-12-22 |  | [release](https://github.com/tyscorp/openpete/releases/tag/v0.5.1) |
 | [Spyro the Dragon (Spyro Recomp Trilogy)](https://github.com/leoncon99/Spyro-Recomp-Trilogy) | PS1 | 4.2 | 50 | 2026-12-12 |  | [release](https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/tag/v0.10.1) |
-| [SSX (2012)](https://github.com/AmarilloNL/ssx-recomp) | Xbox 360 | 4.2 | 71 | 2026-12-22 |  | [release](https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.2.3) |
+| [SSX (2012)](https://github.com/AmarilloNL/ssx-recomp) | Xbox 360 | 4.2 | 72 | 2026-12-24 |  | [release](https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.2.5) |
 | [SSX 3 (ssx3-recomp)](https://github.com/koenhendriks/SSX3-recomp) | PS2 | 4.2 | 126 | 2026-12-13 |  | [release](https://github.com/koenhendriks/SSX3-recomp/releases/tag/v1.0.0) |
-| [Star Fox (Switch 2) (SpaceAnimalsRecomp)](https://github.com/SerenityG4K/SpaceAnimalsRecomp) ⚠️ | Switch 2 | 4.2 | 412 | 2026-12-23 |  | [release](https://github.com/SerenityG4K/SpaceAnimalsRecomp/releases/tag/v1.3.2) |
-| [Star Fox: Assault (sfassault-recomp)](https://github.com/bossman-CT/sfassault-recomp) | GameCube | 4.2 | 43 | 2026-12-23 |  |  |
-| [Star Fox: Assault (starfox-assault-recomp)](https://github.com/Elroy1995/starfox-assault-recomp) | GameCube | 4.2 | 39 | 2026-12-22 |  | [release](https://github.com/Elroy1995/starfox-assault-recomp/releases/tag/v0.2.32) |
-| [Star Wars: Rogue Squadron II – Rogue Leader](https://github.com/gminustwo/red_two) ⚠️ | GameCube | 4.2 | 342 | 2026-12-22 |  | [release](https://github.com/gminustwo/red_two/releases/tag/v1.6) |
+| [Star Fox (Switch 2) (SpaceAnimalsRecomp)](https://github.com/SerenityG4K/SpaceAnimalsRecomp) ⚠️ | Switch 2 | 4.2 | 420 | 2026-12-23 |  | [release](https://github.com/SerenityG4K/SpaceAnimalsRecomp/releases/tag/v1.3.2) |
+| [Star Fox: Assault (sfassault-recomp)](https://github.com/bossman-CT/sfassault-recomp) | GameCube | 4.2 | 43 | 2026-12-24 |  |  |
+| [Star Fox: Assault (starfox-assault-recomp)](https://github.com/Elroy1995/starfox-assault-recomp) | GameCube | 4.2 | 39 | 2026-12-23 |  | [release](https://github.com/Elroy1995/starfox-assault-recomp/releases/tag/v0.2.33) |
+| [Star Wars: Rogue Squadron II – Rogue Leader](https://github.com/gminustwo/red_two) ⚠️ | GameCube | 4.2 | 344 | 2026-12-22 |  | [release](https://github.com/gminustwo/red_two/releases/tag/v1.6) |
 | [Star Wars: Shadows of the Empire (SotE-Recomp)](https://github.com/GTTeancum/SotE-Recomp) | N64 | 4.2 | 84 | 2026-12-21 |  | [release](https://github.com/GTTeancum/SotE-Recomp/releases/tag/0.9.10) |
-| [Street Fighter Alpha 2 (CPS-2 Recomp)](https://github.com/tmcleroy/cps2recomp) ⚠️ | Arcade | 4.2 | 383 | 2026-12-23 |  | [release](https://github.com/tmcleroy/cps2recomp/releases/tag/v2.7.0) |
-| [Street Fighter EX Plus Alpha (plusalpha-recomp)](https://github.com/guimaraf/plusalpha-recomp) | PS1 | 4.2 | 57 | 2026-12-21 |  | [release](https://github.com/guimaraf/plusalpha-recomp/releases/tag/v0.2.53) |
+| [Street Fighter Alpha 2 (CPS-2 Recomp)](https://github.com/tmcleroy/cps2recomp) ⚠️ | Arcade | 4.2 | 385 | 2026-12-24 |  | [release](https://github.com/tmcleroy/cps2recomp/releases/tag/v2.7.0) |
+| [Street Fighter EX Plus Alpha (plusalpha-recomp)](https://github.com/guimaraf/plusalpha-recomp) | PS1 | 4.2 | 56 | 2026-12-21 |  | [release](https://github.com/guimaraf/plusalpha-recomp/releases/tag/v0.2.53) |
 | [Streets of Rage](https://github.com/OriginalSwayze/Streets-of-Rage-Collection-Recomp) | Genesis | 4.2 | 37 | 2026-12-14 |  | [release](https://github.com/OriginalSwayze/Streets-of-Rage-Collection-Recomp/releases/tag/v2.9.10) |
-| [Super Mario Bros. Wonder (SMW)](https://github.com/iHaiDeeZ/SMW) | Switch | 4.2 | 123 | 2026-10-19 |  | [release](https://github.com/iHaiDeeZ/SMW/releases/tag/v00.30) |
-| [Super Mario Bros. Wonder (SuperWonders)](https://github.com/vfjoo888/SuperWonders) ⚠️ | Switch | 4.2 | 401 | 2026-12-17 |  | [release](https://github.com/vfjoo888/SuperWonders/releases/tag/v1.2.0) |
-| [Super Mario Bros. Wonder (Wondershot)](https://github.com/Kendoismebutmaybenot/wondershot) ⚠️ | Switch | 4.2 | 210 | 2026-12-22 |  |  |
+| [Super Mario Bros. Wonder (SMW)](https://github.com/iHaiDeeZ/SMW) | Switch | 4.2 | 122 | 2026-10-19 |  | [release](https://github.com/iHaiDeeZ/SMW/releases/tag/v00.30) |
+| [Super Mario Bros. Wonder (SuperWonders)](https://github.com/vfjoo888/SuperWonders) ⚠️ | Switch | 4.2 | 408 | 2026-12-23 |  | [release](https://github.com/vfjoo888/SuperWonders/releases/tag/v1.2.0) |
+| [Super Mario Bros. Wonder (Wondershot)](https://github.com/Kendoismebutmaybenot/wondershot) ⚠️ | Switch | 4.2 | 211 | 2026-12-24 |  |  |
 | [Super Mario Galaxy ( PS4 recomp)](https://github.com/chrissotraidis/galaxypad) | Wii | 4.2 | 101 | 2026-12-02 |  | [release](https://github.com/chrissotraidis/galaxypad/releases/tag/v0.2.4) |
 | [Super Mario Maker 2](https://github.com/smm2recomp/smm2recomp) ⚠️ | Switch | 4.2 | 350 | 2026-12-22 |  | [release](https://github.com/smm2recomp/smm2recomp/releases/tag/v0.8.4) · [reddit](https://www.reddit.com/r/decomps/comments/1xbafzk/ "u/My_Work_Computer_SFW · 466 upvotes · 51 comments") |
-| [Super Mario Odyssey (Super Odyssey PC Recomp)](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp) ⚠️ | Switch | 4.2 | 997 | 2026-12-22 |  | [release](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.5.2) |
-| [Super Mario RPG (Switch) (SMRPG Recomp)](https://github.com/ElKiro1311/smrpg-recompiled) | Switch | 4.2 | 133 | 2026-12-22 |  | [release](https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.70.0-beta) |
+| [Super Mario RPG (Switch) (SMRPG Recomp)](https://github.com/ElKiro1311/smrpg-recompiled) | Switch | 4.2 | 134 | 2026-12-22 |  | [release](https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.70.0-beta) |
 | [Super Mario World (SuperMarioWorldRecomp)](https://github.com/mstan/SuperMarioWorldRecomp) ⚠️ | SNES | 4.2 | 215 | 2026-12-22 |  | [release](https://github.com/mstan/SuperMarioWorldRecomp/releases/tag/v0.15.17) |
-| [Super Paper Mario (New Super Paper Bros.)](https://github.com/josiahg2502-glitch/NewSuperPaperBros) ⚠️ | Wii | 4.2 | 226 | 2026-11-01 |  | [release](https://github.com/josiahg2502-glitch/NewSuperPaperBros/releases/tag/v1.0.8) |
-| [Super Smash Bros. Brawl (Brawl Recompiled)](https://github.com/josiahg2502-glitch/BrawlRecompiled) ⚠️ | Wii | 4.2 | 260 | 2026-10-31 |  | [release](https://github.com/josiahg2502-glitch/BrawlRecompiled/releases/tag/v0.5.3) |
-| [Super Smash Bros. Melee (Melee Unlocked)](https://github.com/Hero88go/melee-unlocked) ⚠️ | GameCube | 4.2 | 246 | 2026-12-23 |  | [release](https://github.com/Hero88go/melee-unlocked/releases/tag/v1.1.10) |
-| [Super Smash Bros. Ultimate (OpenSmash-Ultimate)](https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate) ⚠️ | Switch | 4.2 | 605 | 2026-12-17 |  | [release](https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate/releases/tag/v0.6.3) |
+| [Super Paper Mario (New Super Paper Bros.)](https://github.com/josiahg2502-glitch/NewSuperPaperBros) ⚠️ | Wii | 4.2 | 227 | 2026-11-01 |  | [release](https://github.com/josiahg2502-glitch/NewSuperPaperBros/releases/tag/v1.0.8) |
+| [Super Smash Bros. Brawl (Brawl Recompiled)](https://github.com/josiahg2502-glitch/BrawlRecompiled) ⚠️ | Wii | 4.2 | 261 | 2026-10-31 |  | [release](https://github.com/josiahg2502-glitch/BrawlRecompiled/releases/tag/v0.5.3) |
+| [Super Smash Bros. Melee (Melee Unlocked)](https://github.com/Hero88go/melee-unlocked) ⚠️ | GameCube | 4.2 | 250 | 2026-12-23 |  | [release](https://github.com/Hero88go/melee-unlocked/releases/tag/v1.1.11) |
+| [Super Smash Bros. Ultimate (OpenSmash-Ultimate)](https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate) ⚠️ | Switch | 4.2 | 610 | 2026-12-17 |  | [release](https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate/releases/tag/v0.6.3) |
 | [Superman Returns (superman_returns_recomp)](https://github.com/MrPowerUp82/superman_returns_recomp) | Xbox 360 | 4.2 | 39 | 2026-11-28 |  | [release](https://github.com/MrPowerUp82/superman_returns_recomp/releases/tag/v2026.11.28-e0994a34) |
 | [Syphon Filter (PC Recomp)](https://github.com/Madxbio97/SF-pc-port) | PS1 | 4.2 | 169 | 2026-11-18 |  | [release](https://github.com/Madxbio97/SF-pc-port/releases/tag/0.2.0-beta.4) |
 | [Tatsunoko vs. Capcom: Ultimate All-Stars (TvC Stars)](https://github.com/kensaiken/TvC-Stars) | Wii | 4.2 | 102 | 2026-12-16 |  | [release](https://github.com/kensaiken/TvC-Stars/releases/tag/v0.5.2) |
@@ -563,84 +564,82 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Tenchu Z (Tenchu Z - HoloCatt Recomp Project)](https://github.com/Llamapixels/TenchuZRecomp) | Xbox 360 | 4.2 | 38 | 2026-10-26 |  |  |
 | [The 3rd Birthday](https://github.com/BasedYuki/the-3rd-birthday-recomp) | PSP | 4.2 | 71 | 2026-12-22 |  | [release](https://github.com/BasedYuki/the-3rd-birthday-recomp/releases/tag/v0.9.30) |
 | [The Binding of Isaac: Repentance+ (Isaac Switch Native)](https://github.com/antoniotorres02/isaac-switch-native) | PC | 4.2 | 31 | 2026-12-12 |  | [release](https://github.com/antoniotorres02/isaac-switch-native/releases/tag/v0.2.6) |
-| [The Chronicles of Riddick: Escape from Butcher Bay (Riddick-Recompiled)](https://github.com/jeremybris/Riddick-Recompiled) | Xbox | 4.2 | 32 | 2026-12-22 |  | [release](https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.4.1) |
-| [The Darkness (portingpete)](https://github.com/portingpete/The-Darkness-Recomp) ⚠️ | Xbox 360 | 4.2 | 465 | 2026-12-11 |  |  |
-| [The House of the Dead 4 (HOTD4-recomp)](https://github.com/davidptrssvea/HOTD4-recomp) | PC | 4.2 | 88 | 2026-12-22 |  | [release](https://github.com/davidptrssvea/HOTD4-recomp/releases/tag/v1.3.44) |
-| [The House of the Dead 4 Special (HOTD4 Special Local Builder)](https://github.com/davidptrssvea/HOTD-4-Special-recomp) | Arcade | 4.2 | 41 | 2026-12-22 |  | [release](https://github.com/davidptrssvea/HOTD-4-Special-recomp/releases/tag/v1.1.23) |
-| [The House of the Dead III (The House of the Dead III Recompiled)](https://github.com/Kerubu/hotd3-recomp) | Arcade | 4.2 | 49 | 2026-12-20 |  | [release](https://github.com/Kerubu/hotd3-recomp/releases/tag/v1.3.0) |
+| [The Chronicles of Riddick: Escape from Butcher Bay (Riddick-Recompiled)](https://github.com/jeremybris/Riddick-Recompiled) | Xbox | 4.2 | 33 | 2026-12-23 |  | [release](https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.5.0) |
+| [The Darkness (portingpete)](https://github.com/portingpete/The-Darkness-Recomp) ⚠️ | Xbox 360 | 4.2 | 467 | 2026-12-11 |  |  |
+| [The House of the Dead 4 (HOTD4-recomp)](https://github.com/davidptrssvea/HOTD4-recomp) | Arcade | 4.2 | 89 | 2026-12-23 |  | [release](https://github.com/davidptrssvea/HOTD4-recomp/releases/tag/v1.3.46) |
+| [The House of the Dead 4 Special (HOTD4 Special Local Builder)](https://github.com/davidptrssvea/HOTD-4-Special-recomp) | Arcade | 4.2 | 42 | 2026-12-22 |  | [release](https://github.com/davidptrssvea/HOTD-4-Special-recomp/releases/tag/v1.1.23) |
+| [The House of the Dead III (The House of the Dead III Recompiled)](https://github.com/Kerubu/hotd3-recomp) | Arcade | 4.2 | 50 | 2026-12-20 |  | [release](https://github.com/Kerubu/hotd3-recomp/releases/tag/v1.3.0) |
 | [The Legend of Spyro: Dawn of the Dragon (Spyro: Dawn of the Dragon Recomp)](https://github.com/Minuteworld94/Dawn-of-the-dragon-recomp) | Xbox 360 | 4.2 | 31 | 2026-12-05 |  |  |
 | [The Legend of Zelda: A Link Between Worlds (World Across)](https://github.com/PaceTea/world-across) | 3DS | 4.2 | 59 | 2026-11-23 |  | [release](https://github.com/PaceTea/world-across/releases/tag/v0.1.5) |
 | [The Legend of Zelda: Link's Awakening (LASRecomp-Android-Plus)](https://github.com/Nycolazs/LASRecomp-Android-Plus) ⚠️ | Switch | 4.2 | 264 | 2026-10-23 |  | [release](https://github.com/Nycolazs/LASRecomp-Android-Plus/releases/tag/android-v1.2.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xb3107/ "u/Nycolazs · 504 upvotes · 133 comments") |
 | [The Legend of Zelda: Ocarina of Time (Switch 2) (Ocarina Reborn)](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp) | Switch 2 | 4.2 | 46 | 2026-12-07 |  | [release](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp/releases/tag/v1.1.10) |
-| [The Legend of Zelda: Ocarina of Time 3D (Ocarina ReTuned)](https://github.com/OTPR26/Ocarina-ReTuned) | 3DS | 4.2 | 184 | 2026-12-21 |  | [release](https://github.com/OTPR26/Ocarina-ReTuned/releases/tag/v1.0.0) |
-| [The Legend of Zelda: Phantom Hourglass](https://github.com/dguillot-gh/phantom-tracks) ⚠️ | DS | 4.2 | 210 | 2026-12-23 |  | [release](https://github.com/dguillot-gh/phantom-tracks/releases/tag/suite-v0.1.2) |
-| [The Legend of Zelda: Skyward Sword HD (SkywardRecomp)](https://github.com/Ramasanjaya22/SkywardRecomp) | Switch | 4.2 | 129 | 2026-12-23 |  | [release](https://github.com/Ramasanjaya22/SkywardRecomp/releases/tag/v0.9.1) |
-| [The Legend of Zelda: Tears of the Kingdom (TotK NS2E)](https://github.com/conongnang/totk-sw2-recomp) | Switch | 4.2 | 55 | 2026-12-23 |  | [release](https://github.com/conongnang/totk-sw2-recomp/releases/tag/v0.5.0) |
+| [The Legend of Zelda: Ocarina of Time 3D (Ocarina ReTuned)](https://github.com/OTPR26/Ocarina-ReTuned) | 3DS | 4.2 | 185 | 2026-12-21 |  | [release](https://github.com/OTPR26/Ocarina-ReTuned/releases/tag/v1.0.0) |
+| [The Legend of Zelda: Phantom Hourglass](https://github.com/dguillot-gh/phantom-tracks) ⚠️ | DS | 4.2 | 217 | 2026-12-24 |  | [release](https://github.com/dguillot-gh/phantom-tracks/releases/tag/suite-v0.1.2) |
+| [The Legend of Zelda: Skyward Sword HD (SkywardRecomp)](https://github.com/Ramasanjaya22/SkywardRecomp) | Switch | 4.2 | 132 | 2026-12-24 |  | [release](https://github.com/Ramasanjaya22/SkywardRecomp/releases/tag/v0.9.2) |
+| [The Legend of Zelda: Tears of the Kingdom (TotK NS2E)](https://github.com/conongnang/totk-sw2-recomp) | Switch | 4.2 | 61 | 2026-12-24 |  | [release](https://github.com/conongnang/totk-sw2-recomp/releases/tag/v0.5.2) |
 | [The Legend of Zelda: Tears of the Kingdom (Weeping of the Empire)](https://github.com/daniel-madrid-07/weeping-of-the-empire) ⚠️ | Switch | 4.2 | 356 | 2026-11-07 |  | [release](https://github.com/daniel-madrid-07/weeping-of-the-empire/releases/tag/v0.1.10.1) |
-| [The Legend of Zelda: The Wind Waker (BlueWake)](https://github.com/chrissotraidis/bluewake) ⚠️ | GameCube | 4.2 | 745 | 2026-12-18 |  | [release](https://github.com/chrissotraidis/bluewake/releases/tag/v0.14.0) |
-| [The Legend of Zelda: The Wind Waker HD (SwitchWakerHD)](https://github.com/centollOS/SwitchWakerHD) ⚠️ | Wii U | 4.2 | 357 | 2026-11-12 |  | [release](https://github.com/centollOS/SwitchWakerHD/releases/tag/v1.3.0) · [reddit](https://www.reddit.com/r/decomps/comments/1x07qo0/ "u/ShallotImpressive158 · 351 upvotes · 152 comments") |
-| [The Legend of Zelda: The Wind Waker HD (WindWakerHD-Android-Plus)](https://github.com/Nycolazs/WindWakerHD-Android-Plus) | Wii U | 4.2 | 178 | 2026-10-23 |  | [release](https://github.com/Nycolazs/WindWakerHD-Android-Plus/releases/tag/v1.14) |
-| [The Settlers II (ReSettlered II)](https://github.com/fthomys/ReSettlered2) | DOS | 4.2 | 63 | 2026-12-20 |  | [release](https://github.com/fthomys/ReSettlered2/releases/tag/v1.4.2) |
+| [The Legend of Zelda: The Wind Waker (BlueWake)](https://github.com/chrissotraidis/bluewake) ⚠️ | GameCube | 4.2 | 746 | 2026-12-18 |  | [release](https://github.com/chrissotraidis/bluewake/releases/tag/v0.14.0) |
+| [The Legend of Zelda: The Wind Waker HD (SwitchWakerHD)](https://github.com/centollOS/SwitchWakerHD) ⚠️ | Wii U | 4.2 | 359 | 2026-11-12 |  | [release](https://github.com/centollOS/SwitchWakerHD/releases/tag/v1.3.0) · [reddit](https://www.reddit.com/r/decomps/comments/1x07qo0/ "u/ShallotImpressive158 · 351 upvotes · 152 comments") |
+| [The Legend of Zelda: The Wind Waker HD (WindWakerHD-Android-Plus)](https://github.com/Nycolazs/WindWakerHD-Android-Plus) | Wii U | 4.2 | 179 | 2026-10-23 |  | [release](https://github.com/Nycolazs/WindWakerHD-Android-Plus/releases/tag/v1.14) |
+| [The Settlers II (ReSettlered II)](https://github.com/fthomys/ReSettlered2) | DOS | 4.2 | 64 | 2026-12-20 |  | [release](https://github.com/fthomys/ReSettlered2/releases/tag/v1.4.2) |
 | [The Suffering (The Suffering Recomp)](https://github.com/Anthonyp85/TheSuffering-Recomp) | PC | 4.2 | 50 | 2026-11-28 |  | [release](https://github.com/Anthonyp85/TheSuffering-Recomp/releases/tag/v1.6.3) |
 | [The Urbz: Sims in the City (Xbox) (The Urbz: Sims in the City - Static Recompilation)](https://github.com/abilliontokens/urbz-recomp) | Xbox | 4.2 | 39 | 2026-10-20 |  | [release](https://github.com/abilliontokens/urbz-recomp/releases/tag/v0.6.0) |
 | [The Warriors (The Warriors Recomp)](https://github.com/Matt-code-d/TheWarriorsRecomp) | Xbox | 4.2 | 55 | 2026-11-09 |  | [release](https://github.com/Matt-code-d/TheWarriorsRecomp/releases/tag/v0.1.5-alpha) |
-| [TimeSplitters 2 (Linux)](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck) | PS2 | 4.2 | 111 | 2026-12-21 |  | [release](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.6.5) |
+| [TimeSplitters 2 (Linux)](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck) | PS2 | 4.2 | 112 | 2026-12-24 |  | [release](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.6.6) |
 | [Tokyo Mirage Sessions #FE Encore (TMSRecomp)](https://github.com/godofknife/TMSRecomp) | Switch | 4.2 | 50 | 2026-12-19 |  | [release](https://github.com/godofknife/TMSRecomp/releases/tag/v0.2.8-beta) |
-| [Tom Clancy's Ghost Recon 2 (GR2 XBERecomp)](https://github.com/PepperBelly01/GR2-XBERecomp) | Xbox | 4.2 | 76 | 2026-12-22 |  | [release](https://github.com/PepperBelly01/GR2-XBERecomp/releases/tag/v1.6) |
-| [Tomodachi Life: Living the Dream (Tomodachi LTD Recomp)](https://github.com/RussoPhone/tomodachi-ltd-recomp) | Switch | 4.2 | 80 | 2026-12-17 |  |  |
+| [Tom Clancy's Ghost Recon 2 (GR2 XBERecomp)](https://github.com/PepperBelly01/GR2-XBERecomp) | Xbox | 4.2 | 77 | 2026-12-22 |  | [release](https://github.com/PepperBelly01/GR2-XBERecomp/releases/tag/v1.6) |
+| [Tomodachi Life: Living the Dream (Tomodachi LTD Recomp)](https://github.com/RussoPhone/tomodachi-ltd-recomp) | Switch | 4.2 | 81 | 2026-12-17 |  |  |
 | [Tony Hawk's Project 8](https://github.com/theokyr/Project8Native) | Xbox 360 | 4.2 | 71 | 2026-12-18 |  | [release](https://github.com/theokyr/Project8Native/releases/tag/v1.0.1) |
 | [Tony Hawk's Proving Ground (Proving Ground Recompiled)](https://github.com/Newbie1337x/ProvingGroundRecomp) | Xbox 360 | 4.2 | 32 | 2026-11-11 |  | [release](https://github.com/Newbie1337x/ProvingGroundRecomp/releases/tag/v1.1.2) |
 | [Toy Story 2: Buzz Lightyear to the Rescue (ToyStory2Recomp)](https://github.com/PeriBluGaming/ToyStory2Recomp) | PS1 | 4.2 | 34 | 2026-11-09 |  | [release](https://github.com/PeriBluGaming/ToyStory2Recomp/releases/tag/v0.6.1) |
 | [True Crime: New York City (True Crime: New York City - Xbox Recomp)](https://github.com/roz1077/true-crime-new-york-city-recomp) | Xbox | 4.2 | 111 | 2026-12-20 |  | [release](https://github.com/roz1077/true-crime-new-york-city-recomp/releases/tag/v1.0.5) |
-| [Twisted Metal 2 (OpenTM2)](https://github.com/Tokatta007/OpenTM2) | PS1 | 4.2 | 77 | 2026-12-22 |  | [release](https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.31) |
+| [Twisted Metal 2 (OpenTM2)](https://github.com/Tokatta007/OpenTM2) | PS1 | 4.2 | 78 | 2026-12-22 |  | [release](https://github.com/Tokatta007/OpenTM2/releases/tag/v1.1.31) |
 | [UFC Undisputed 3 (UFC3MONS)](https://github.com/monscriser/UFC3MONS) | Xbox 360 | 4.2 | 43 | 2026-12-19 |  | [release](https://github.com/monscriser/UFC3MONS/releases/tag/1.0.20-UFC3MONS) |
-| [Ultima Online (ClassicUO)](https://github.com/ClassicUO/ClassicUO) ⚠️ | PC | 4.2 | 755 | 2026-12-22 |  | [release](https://github.com/ClassicUO/ClassicUO/releases/tag/1.1.0.0) |
+| [Ultima Online (ClassicUO)](https://github.com/ClassicUO/ClassicUO) ⚠️ | PC | 4.2 | 757 | 2026-12-23 |  | [release](https://github.com/ClassicUO/ClassicUO/releases/tag/1.1.0.0) |
 | [Ultra Street Fighter IV](https://github.com/Thorhax/usf4-nx) | Xbox 360 | 4.2 | 30 | 2026-10-25 |  | [release](https://github.com/Thorhax/usf4-nx/releases/tag/v0.8.1) |
 | [Underworld Exhumed](https://github.com/abedegno/underworld-exhumed) | DOS | 4.2 | 128 | 2026-12-22 |  | [release](https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.9) |
-| [Unreal Championship 2: The Liandri Conflict (uc2-recomp)](https://github.com/ClydeyEXE/uc2-recomp) | Xbox | 4.2 | 36 | 2026-12-23 |  | [release](https://github.com/ClydeyEXE/uc2-recomp/releases/tag/v0.6.0) |
+| [Unreal Championship 2: The Liandri Conflict (uc2-recomp)](https://github.com/ClydeyEXE/uc2-recomp) | Xbox | 4.2 | 37 | 2026-12-23 |  | [release](https://github.com/ClydeyEXE/uc2-recomp/releases/tag/v0.6.0) |
 | [Urban Chaos: Riot Response (Burner Edition)](https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition) | Xbox | 4.2 | 158 | 2026-12-23 |  | [release](https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition/releases/tag/v0.5.2) |
 | [Valkyria Chronicles II (Gallian Chronicles)](https://github.com/amritadyne/gallian-chronicles) | PSP | 4.2 | 44 | 2026-12-23 |  | [release](https://github.com/amritadyne/gallian-chronicles/releases/tag/v1.0.4) |
-| [Valkyrie Profile 2: Silmeria (VP2S_Recomp)](https://github.com/TheBozos/VP2S_Recomp) | PS2 | 4.2 | 66 | 2026-12-23 |  | [release](https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.10) |
-| [Vampire Night (Vampire Night Recomp)](https://github.com/davidptrssvea/Vampire-Night-Recomp) | PS2 | 4.2 | 30 | 2026-12-22 |  | [release](https://github.com/davidptrssvea/Vampire-Night-Recomp/releases/tag/v0.1.14) |
-| [Virtua Cop 3 (vcop3-recomp)](https://github.com/KG2G/vcop3-recomp) | Xbox | 4.2 | 78 | 2026-12-20 |  | [release](https://github.com/KG2G/vcop3-recomp/releases/tag/v0.1.33) |
-| [War of the Monsters (War of the Monsters Recompiled)](https://github.com/yanm1103/War_of_the_Monsters_recomp) | PS2 | 4.2 | 42 | 2026-12-22 |  | [release](https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/tag/v0.4.1) |
+| [Valkyrie Profile 2: Silmeria (VP2S_Recomp)](https://github.com/TheBozos/VP2S_Recomp) | PS2 | 4.2 | 67 | 2026-12-23 |  | [release](https://github.com/TheBozos/VP2S_Recomp/releases/tag/v0.1.12) |
+| [Vampire Night (Vampire Night Recomp)](https://github.com/davidptrssvea/Vampire-Night-Recomp) | PS2 | 4.2 | 31 | 2026-12-22 |  | [release](https://github.com/davidptrssvea/Vampire-Night-Recomp/releases/tag/v0.1.14) |
+| [Virtua Cop 3 (vcop3-recomp)](https://github.com/KG2G/vcop3-recomp) | Xbox | 4.2 | 79 | 2026-12-23 |  | [release](https://github.com/KG2G/vcop3-recomp/releases/tag/v0.1.34) |
+| [War of the Monsters (War of the Monsters Recompiled)](https://github.com/yanm1103/War_of_the_Monsters_recomp) | PS2 | 4.2 | 42 | 2026-12-24 |  | [release](https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/tag/v0.5.0) |
 | [WCW vs. nWo World Tour](https://github.com/jessetbh/WCWvsNWOWorldTourRecomp) | N64 | 4.2 | 50 | 2026-11-24 |  |  |
 | [Wet (nikolaygorb)](https://github.com/nikolaygorb/WetRecomp) | Xbox 360 | 4.2 | 88 | 2026-12-22 |  | [release](https://github.com/nikolaygorb/WetRecomp/releases/tag/2.5) |
 | [WET (WET Recompiled)](https://github.com/zonehammer/wet-recomp) | Xbox 360 | 4.2 | 33 | 2026-12-18 |  | [release](https://github.com/zonehammer/wet-recomp/releases/tag/v0.3.7) |
 | [WWE 2K14 (WWE 2K14 PC Recomp)](https://github.com/itsbybanshee/wwe2k14-pc) | Xbox 360 | 4.2 | 40 | 2026-11-05 |  | [release](https://github.com/itsbybanshee/wwe2k14-pc/releases/tag/v1.2.2) |
-| [WWE SmackDown vs. Raw 2007 (WWE-SVR2007-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP) | Xbox 360 | 4.2 | 36 | 2026-12-23 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP/releases/tag/v3.2) |
-| [WWE SmackDown vs. Raw 2008 (WWE-SVR2008-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2008-RECOMP) | Xbox 360 | 4.2 | 47 | 2026-12-22 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2008-RECOMP/releases/tag/v3.2) |
-| [WWE SmackDown vs. Raw 2008 (WWE-SVR2009-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2009-RECOMP) | Xbox 360 | 4.2 | 44 | 2026-12-22 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2009-RECOMP/releases/tag/v4.1) |
-| [WWE SmackDown vs. Raw 2008 (WWE-SVR2010-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2010-RECOMP) | Xbox 360 | 4.2 | 50 | 2026-12-22 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2010-RECOMP/releases/tag/v3.1) |
-| [WWE SmackDown vs. Raw 2011 (wwe-svr2011-pc)](https://github.com/KaikoClanworth1/wwe-svr2011-pc) ⚠️ | Xbox 360 | 4.2 | 217 | 2026-12-18 |  | [release](https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/tag/v2.2.9) |
+| [WWE SmackDown vs. Raw 2007 (WWE-SVR2007-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP) | Xbox 360 | 4.2 | 37 | 2026-12-23 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP/releases/tag/v3.2) |
+| [WWE SmackDown vs. Raw 2008 (WWE-SVR2008-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2008-RECOMP) | Xbox 360 | 4.2 | 48 | 2026-12-22 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2008-RECOMP/releases/tag/v3.2) |
+| [WWE SmackDown vs. Raw 2008 (WWE-SVR2009-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2009-RECOMP) | Xbox 360 | 4.2 | 45 | 2026-12-22 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2009-RECOMP/releases/tag/v4.1) |
+| [WWE SmackDown vs. Raw 2008 (WWE-SVR2010-RECOMP)](https://github.com/nefariousjosiah/WWE-SVR2010-RECOMP) | Xbox 360 | 4.2 | 51 | 2026-12-22 |  | [release](https://github.com/nefariousjosiah/WWE-SVR2010-RECOMP/releases/tag/v3.1) |
+| [WWE SmackDown vs. Raw 2011 (wwe-svr2011-pc)](https://github.com/KaikoClanworth1/wwe-svr2011-pc) ⚠️ | Xbox 360 | 4.2 | 218 | 2026-12-18 |  | [release](https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/tag/v2.2.9) |
 | [WWF No Mercy (jessetbh)](https://github.com/jessetbh/WWFNoMercyRecomp) | N64 | 4.2 | 61 | 2026-11-24 |  |  |
 | [X-Men Legends](https://github.com/GTTeancum/XML1-recomp) | Xbox | 4.2 | 78 | 2026-11-26 |  | [release](https://github.com/GTTeancum/XML1-recomp/releases/tag/1.0.2) |
+| [X-Men Legends II: Rise of Apocalypse (xmen2)](https://github.com/SomeoneIsWorking/xmen2) | PC | 4.2 | 33 | 2026-12-24 |  | [release](https://github.com/SomeoneIsWorking/xmen2/releases/tag/v0.5.15) |
 | [Xbox 360 native ports collection](https://github.com/CrownParkComputing/Xbox360-Native-Ports) | Xbox 360 | 4.2 | 184 | 2026-09-23 |  | [release](https://github.com/CrownParkComputing/Xbox360-Native-Ports/releases/tag/geometrywars3-v1) |
-| [Xenoblade Chronicles: Definitive Edition (Monado Reborn)](https://github.com/Ivanprestef2/Monado-Reborn) ⚠️ | Switch | 4.2 | 296 | 2026-12-22 |  | [release](https://github.com/Ivanprestef2/Monado-Reborn/releases/tag/v21.0.1) |
+| [Xenoblade Chronicles: Definitive Edition (Monado Reborn)](https://github.com/Ivanprestef2/Monado-Reborn) ⚠️ | Switch | 4.2 | 297 | 2026-12-24 |  | [release](https://github.com/Ivanprestef2/Monado-Reborn/releases/tag/v21.0.1) |
 | [Yakuza Kenzan (Yakuza Kenzan Recomp)](https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp) | PS3 | 4.2 | 101 | 2026-12-09 |  | [release](https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp/releases/tag/v1.2.1) |
-| [ZeldaWWHDRecompAndroid](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Wii U | 4.2 | 107 | 2026-10-11 |  | [release](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED/releases/tag/1.7) |
-| [007: Nightfire](https://github.com/TGP482/007Nightfire-XBERecomp) | Xbox | 4.1 | 206 | 2026-12-22 |  | [release](https://github.com/TGP482/007Nightfire-XBERecomp/releases/tag/V3) |
-| [Asura's Wrath (asuras-wrath-recomp)](https://github.com/PauloUbirajara/asuras-wrath-recomp) | Xbox 360 | 4.1 | 211 | 2026-12-17 |  | [release](https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.4.11) |
+| [ZeldaWWHDRecompAndroid](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Wii U | 4.2 | 108 | 2026-10-11 |  | [release](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED/releases/tag/1.7) |
+| [007: Nightfire](https://github.com/TGP482/007Nightfire-XBERecomp) | Xbox | 4.1 | 207 | 2026-12-24 |  | [release](https://github.com/TGP482/007Nightfire-XBERecomp/releases/tag/V3) |
+| [Asura's Wrath](https://github.com/PauloUbirajara/asuras-wrath-recomp) | Xbox 360 | 4.1 | 213 | 2026-12-24 |  | [release](https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.4.11) |
 | [Breath of the Wild (BOTW Recompiled)](https://github.com/ryderclanky/BotW-Native) | Wii U | 4.1 | 415 | 2026-10-31 |  | [release](https://github.com/ryderclanky/BotW-Native/releases/tag/v0.1.2) · [reddit](https://www.reddit.com/r/decomps/comments/1xdrs2h/ "u/Latter_Emergency_786 · 252 upvotes · 57 comments") |
-| [Need for Speed: Underground 2 (nfsu2-recompiled)](https://github.com/codepdbh/nfsu2-recompiled) | Mobile | 4.1 | 479 | 2026-12-18 |  | [release](https://github.com/codepdbh/nfsu2-recompiled/releases/tag/v0.14.21) |
+| [Need for Speed: Underground 2 (nfsu2-recompiled)](https://github.com/codepdbh/nfsu2-recompiled) | Mobile | 4.1 | 480 | 2026-12-18 |  | [release](https://github.com/codepdbh/nfsu2-recompiled/releases/tag/v0.14.21) |
 | [Edge of Time Recomp](https://github.com/goliathret/EdgeOfTimeRecomp) | Xbox 360 | 4.0 | 557 | 2026-10-30 |  | [release](https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1) |
-| [Fable II](https://github.com/Fable2Recomp/Fable-Return-to-Albion) | Xbox 360 | 4.0 | 764 | 2026-12-23 |  |  |
-| [Mario Kart 64 (MarioKart64Recomp)](https://github.com/sonicdcer/MarioKart64Recomp) | N64 | 4.0 | 651 | 2026-12-21 |  | [release](https://github.com/sonicdcer/MarioKart64Recomp/releases/tag/v0.9.2) |
-| [Mesen (MesenCE)](https://github.com/nesdev-org/MesenCE) | NES | 4.0 | 738 | 2026-12-22 |  | [release](https://github.com/nesdev-org/MesenCE/releases/tag/2.2.1) |
-| [The Elder Scrolls V: Skyrim (Skyrim Android)](https://github.com/ttom795/Skyrim_Android) | PC | 4.0 | 614 | 2026-12-19 |  | [release](https://github.com/ttom795/Skyrim_Android/releases/tag/0.60.4) |
+| [Fable II](https://github.com/Fable2Recomp/Fable-Return-to-Albion) | Xbox 360 | 4.0 | 767 | 2026-12-23 |  |  |
+| [Mesen (MesenCE)](https://github.com/nesdev-org/MesenCE) | NES | 4.0 | 743 | 2026-12-24 |  | [release](https://github.com/nesdev-org/MesenCE/releases/tag/2.2.1) |
+| [The Elder Scrolls V: Skyrim (Skyrim Android)](https://github.com/ttom795/Skyrim_Android) | PC | 4.0 | 619 | 2026-12-19 |  | [release](https://github.com/ttom795/Skyrim_Android/releases/tag/0.60.4) |
 | [007: Everything or Nothing (007: Everything or Nothing - XBE Recomp)](https://github.com/hk21x/007eon-recomp) ⚠️ | og xbox | 4.0 | 125 | 2026-12-02 |  | [release](https://github.com/hk21x/007eon-recomp/releases/tag/v1.3.2) |
 | [007: NightFire (007: NightFire - XBE Recomp)](https://github.com/hk21x/nightfire-recomp) ⚠️ | og xbox | 4.0 | 109 | 2026-11-18 |  | [release](https://github.com/hk21x/nightfire-recomp/releases/tag/v1.2.0) |
-| [1080 Snowboarding (1080° Snowboarding: Recompiled)](https://github.com/thebradshaw/1080-Snowboarding-decomp) ⚠️ | N64 | 4.0 | 34 | 2026-12-09 |  | [release](https://github.com/thebradshaw/1080-Snowboarding-decomp/releases/tag/1.2.5) |
+| [1080 Snowboarding (1080° Snowboarding: Recompiled)](https://github.com/thebradshaw/1080-Snowboarding-decomp) ⚠️ | N64 | 4.0 | 35 | 2026-12-09 |  | [release](https://github.com/thebradshaw/1080-Snowboarding-decomp/releases/tag/1.2.5) |
 | [2014 FIFA World Cup Brazil (2014 FIFA World Cup Brazil: Recompiled)](https://github.com/HossEz/fifa-world-cup-2014-recompiled) ⚠️ | Xbox 360 | 4.0 | 117 | 2026-11-25 |  | [release](https://github.com/HossEz/fifa-world-cup-2014-recompiled/releases/tag/v0.3.2) |
 | [3 on 3 NHL Arcade (3on3 Arcade Recomp)](https://github.com/startupandhold/3on3ArcadeRecomp) | Xbox 360 | 4.0 | 22 | 2026-11-25 |  | [release](https://github.com/startupandhold/3on3ArcadeRecomp/releases/tag/v0.4.1) |
 | [3D Dot Game Heroes (Cubic.Heroes)](https://github.com/irnutsmurt/Cubic.Heroes) ⚠️ | PS3 | 4.0 | 123 | 2026-12-06 |  |  |
-| [A Bug's Life](https://github.com/nekiklokan/bugslife-recomp) | PS1 | 4.0 | 3 | 2026-12-23 |  |  |
 | [Ace Combat 3: Electrosphere (ace-combat-3-electrosphere-recomp)](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-recomp) | PS1 | 4.0 | 16 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-recomp/releases/tag/v0.3.9) |
 | [Ace Combat 5: The Unsung War (eagle_five_recomp)](https://github.com/Harold0777/eagle_five_recomp) | PS2 | 4.0 | 14 | 2026-12-15 |  | [release](https://github.com/Harold0777/eagle_five_recomp/releases/tag/v0.4.0) |
 | [ActRaiser (ActRaiser Recompiled)](https://github.com/DerrickGold/ar-recomp) ⚠️ | SNES | 4.0 | 36 | 2026-12-13 |  |  |
-| [Adventure Island II](https://github.com/DavLink/egg-island) | NES | 4.0 | 0 | 2026-12-23 |  | [release](https://github.com/DavLink/egg-island/releases/tag/v1.2.0) |
-| [AeroGauge (AeroGauge: Recompiled)](https://github.com/alondero/aerogauge-recomp) ⚠️ | N64 | 4.0 | 53 | 2026-12-23 |  | [release](https://github.com/alondero/aerogauge-recomp/releases/tag/v0.8.0) |
-| [Alex Kidd in Miracle World](https://github.com/mr-finster/akmw40) ⚠️ | Master System | 4.0 | 54 | 2026-12-22 |  | [release](https://github.com/mr-finster/akmw40/releases/tag/v1.3.0) |
+| [Adventure Island II](https://github.com/DavLink/egg-island) | NES | 4.0 | 0 | 2026-12-24 |  | [release](https://github.com/DavLink/egg-island/releases/tag/v1.3.0) |
+| [AeroGauge](https://github.com/alondero/aerogauge-recomp) ⚠️ | N64 | 4.0 | 53 | 2026-12-24 |  | [release](https://github.com/alondero/aerogauge-recomp/releases/tag/v0.8.0) |
 | [Alien Resurrection (alien-resurrection-recomp)](https://github.com/alexbeavs-ps1-ports/alien-resurrection-recomp) | PS1 | 4.0 | 13 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/alien-resurrection-recomp/releases/tag/v0.1.7) |
 | [Alien Resurrection (AlienReRecomp)](https://github.com/DiegoDeDios/AlienReRecomp) ⚠️ | PS1 | 4.0 | 109 | 2026-11-24 |  | [release](https://github.com/DiegoDeDios/AlienReRecomp/releases/tag/v0.2.2) |
 | [Alone in the Dark: The New Nightmare (alone-in-the-dark-the-new-nightmare-recomp)](https://github.com/alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp) | PS1 | 4.0 | 18 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp/releases/tag/v0.3.9) |
@@ -648,15 +647,18 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Amped 2 (Nico-D-eu)](https://github.com/Nico-D-eu/RE-Amped2) | Xbox | 4.0 | 10 | 2026-12-05 |  | [release](https://github.com/Nico-D-eu/RE-Amped2/releases/tag/v0.6.4) |
 | [Ape Escape](https://github.com/mstan/ApeEscapeRecomp) ⚠️ | PS1 | 4.0 | 115 | 2026-12-09 |  | [release](https://github.com/mstan/ApeEscapeRecomp/releases/tag/v0.5.11) |
 | [Armored Core (armored-core-recomp)](https://github.com/alexbeavs-ps1-ports/armored-core-recomp) | PS1 | 4.0 | 13 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/armored-core-recomp/releases/tag/v0.3.9) |
-| [ARMORED CORE for Answer (ARMORED CORE for Answer Recomp)](https://github.com/SulphurS16/ACFA-Port) ⚠️ | PS3 | 4.0 | 130 | 2026-11-14 |  | [release](https://github.com/SulphurS16/ACFA-Port/releases/tag/v0.7.6) |
-| [Armored Core V](https://github.com/shameless-vibecoder/OveredV) | PS3 | 4.0 | 19 | 2026-12-23 |  | [release](https://github.com/shameless-vibecoder/OveredV/releases/tag/v0.9.2-beta) |
+| [ARMORED CORE for Answer (ARMORED CORE for Answer Recomp)](https://github.com/SulphurS16/ACFA-Port) ⚠️ | PS3 | 4.0 | 132 | 2026-11-14 |  | [release](https://github.com/SulphurS16/ACFA-Port/releases/tag/v0.7.6) |
+| [Armored Core V](https://github.com/shameless-vibecoder/OveredV) | PS3 | 4.0 | 20 | 2026-12-24 |  | [release](https://github.com/shameless-vibecoder/OveredV/releases/tag/v0.9.2-beta) |
+| [Armored Core: For Answer](https://github.com/fromsoftserve/ACFA-Recomp) | Xbox 360 | 4.0 | 19 | 2026-12-24 |  | [release](https://github.com/fromsoftserve/ACFA-Recomp/releases/tag/v0.1.10) |
 | [ARMS (ARMS Rearmed)](https://github.com/VirtuaQuest/Arms-Rearmed) | Switch | 4.0 | 13 | 2026-12-05 |  | [release](https://github.com/VirtuaQuest/Arms-Rearmed/releases/tag/v0.1.6) |
-| [Army of Two: The 40th Day (Army of Two: The 40th Day Recompilation)](https://github.com/OpenPortroid/The40thDayRecomp) | Xbox 360 | 4.0 | 18 | 2026-12-19 |  | [release](https://github.com/OpenPortroid/The40thDayRecomp/releases/tag/1.0.5-beta) |
-| [Automobili Lamborghini (Automobili Lamborghini: Recompiled)](https://github.com/alondero/automobililamborghini-recomp) ⚠️ | N64 | 4.0 | 58 | 2026-12-23 |  | [release](https://github.com/alondero/automobililamborghini-recomp/releases/tag/v0.12.0) |
-| [Batman: Arkham City (BatmanArkhamCityRecomp)](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) ⚠️ | Mobile | 4.0 | 86 | 2026-12-22 |  | [release](https://github.com/Plastiquewind/BatmanArkhamCityRecomp/releases/tag/v0.1.12) |
+| [Army of Two: The 40th Day (Army of Two: The 40th Day Recompilation)](https://github.com/OpenPortroid/The40thDayRecomp) | Xbox 360 | 4.0 | 19 | 2026-12-19 |  | [release](https://github.com/OpenPortroid/The40thDayRecomp/releases/tag/1.0.5-beta) |
+| [Auto Modellista](https://github.com/dalves408/automodellista-recomp) ⚠️ | Xbox | 4.0 | 57 | 2026-12-24 |  | [release](https://github.com/dalves408/automodellista-recomp/releases/tag/v1.1.2) |
+| [Automobili Lamborghini](https://github.com/alondero/automobililamborghini-recomp) ⚠️ | N64 | 4.0 | 58 | 2026-12-24 |  | [release](https://github.com/alondero/automobililamborghini-recomp/releases/tag/v0.12.0) |
+| [Batman: Arkham City](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) ⚠️ | PC | 4.0 | 87 | 2026-12-24 |  | [release](https://github.com/Plastiquewind/BatmanArkhamCityRecomp/releases/tag/v0.2.1) |
 | [Batman: Arkham Origins (Batman: Arkham Origins for Apple Silicon)](https://github.com/L0nkC/arkham-origins-mac) ⚠️ | PC | 4.0 | 58 | 2026-12-22 |  | [release](https://github.com/L0nkC/arkham-origins-mac/releases/tag/v2.2.0) |
-| [Bayonetta 2 (Moon River)](https://github.com/Zexyen/Moon-River) ⚠️ | Switch | 4.0 | 74 | 2026-12-23 |  | [release](https://github.com/Zexyen/Moon-River/releases/tag/v0.19.1) |
+| [Bayonetta 2 (Moon River)](https://github.com/Zexyen/Moon-River) ⚠️ | Switch | 4.0 | 77 | 2026-12-23 |  | [release](https://github.com/Zexyen/Moon-River/releases/tag/v0.20.0) |
 | [Bayonetta 3 (B3-Express)](https://github.com/LuvAbyss/B3-Express) ⚠️ | Switch | 4.0 | 143 | 2026-12-21 |  | [release](https://github.com/LuvAbyss/B3-Express/releases/tag/0.5.0) |
+| [Beat the Beat: Rhythm Paradise](https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp) | Wii | 4.0 | 11 | 2026-12-24 |  | [release](https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp/releases/tag/v0.22.8) |
 | [Ben 10 Ultimate Alien: Cosmic Destruction (Cosmic Recomp)](https://github.com/ExtremestoneGG/Cosmic-Recompi) ⚠️ | Xbox 360 | 4.0 | 30 | 2026-10-30 |  | [release](https://github.com/ExtremestoneGG/Cosmic-Recompi/releases/tag/v0.4.0-alpha.4) |
 | [Bleach: Soul Resurrección (bleach-soul-resurreccion-recomp)](https://github.com/xPXavierx/bleach-soul-resurreccion-recomp) ⚠️ | PS3 | 4.0 | 44 | 2026-12-09 |  | [release](https://github.com/xPXavierx/bleach-soul-resurreccion-recomp/releases/tag/v1.4.1) |
 | [BLiNX 2: Masters of Time & Space (blinx2-recomp)](https://github.com/apexJCL/blinx2-recomp) ⚠️ | og xbox | 4.0 | 35 | 2026-12-10 |  | [release](https://github.com/apexJCL/blinx2-recomp/releases/tag/v2026.12.2) |
@@ -664,33 +666,34 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Blitz: The League (Blitz-TheLeague-Recomp)](https://github.com/nacholuver1/Blitz-TheLeague-Recomp) | Xbox 360 | 4.0 | 12 | 2026-12-12 |  | [release](https://github.com/nacholuver1/Blitz-TheLeague-Recomp/releases/tag/v1.2.7) |
 | [Blitz: The League II (Blitz-TheLeague-II-Recomp)](https://github.com/nacholuver1/Blitz-TheLeague-II-Recomp) | Xbox 360 | 4.0 | 12 | 2026-12-20 |  | [release](https://github.com/nacholuver1/Blitz-TheLeague-II-Recomp/releases/tag/v1.3.0) |
 | [Blood Omen: Legacy of Kain (blood-omen-legacy-of-kain-recomp)](https://github.com/alexbeavs-ps1-ports/blood-omen-legacy-of-kain-recomp) | PS1 | 4.0 | 15 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/blood-omen-legacy-of-kain-recomp/releases/tag/v0.3.9) |
+| [Blood Wake (Blood Wake Recomp)](https://github.com/minimalice92/bloodwake-recomp) ⚠️ | og xbox | 4.0 | 30 | 2026-11-08 |  | [release](https://github.com/minimalice92/bloodwake-recomp/releases/tag/v0.3.3) |
 | [Bloody Roar Extreme Recomp](https://github.com/bromurok/BloodyRoarExtremeRecomp) ⚠️ | og xbox | 4.0 | 69 | 2026-11-07 |  | [release](https://github.com/bromurok/BloodyRoarExtremeRecomp/releases/tag/v.1.0.5) |
-| [Blue Stinger (BlueStingerRecomp)](https://github.com/DCRecomp/BlueStingerRecomp) ⚠️ | Dreamcast | 4.0 | 31 | 2026-12-22 |  |  |
+| [Blue Stinger (BlueStingerRecomp)](https://github.com/DCRecomp/BlueStingerRecomp) ⚠️ | Dreamcast | 4.0 | 31 | 2026-12-24 |  |  |
 | [Body Harvest (Adam's Ant Farm)](https://github.com/LunarLaurus/adams-ant-farm-recomp) | N64 | 4.0 | 10 | 2026-12-10 |  | [release](https://github.com/LunarLaurus/adams-ant-farm-recomp/releases/tag/v0.11.144) |
 | [Bomberman Hero](https://github.com/RevoSucks/BMHeroRecomp) | N64 | 4.0 | 131 | 2026-05-12 |  |  |
-| [Bookworm Adventures & Vol. 2 (Android)](https://github.com/eendor/bookworm-adventures-android-recomp) | PC | 4.0 | 20 | 2026-12-22 |  | [release](https://github.com/eendor/bookworm-adventures-android-recomp/releases/tag/v1.0.4) |
+| [Bookworm Adventures & Vol. 2 (Android)](https://github.com/eendor/bookworm-adventures-android-recomp) | PC | 4.0 | 21 | 2026-12-22 |  | [release](https://github.com/eendor/bookworm-adventures-android-recomp/releases/tag/v1.0.4) |
 | [Borderlands 2 (Borderlands 2 (Android))](https://github.com/james2doyle/borderlands-2-android-recomp) ⚠️ | Xbox 360 | 4.0 | 32 | 2026-12-18 |  | [release](https://github.com/james2doyle/borderlands-2-android-recomp/releases/tag/v1.8.0) |
 | [Bud Tucker in Double Trouble (DoubleTroubleRecomp)](https://github.com/Linkatplug/DoubleTroubleRecomp) | PC | 4.0 | 11 | 2026-12-14 |  | [release](https://github.com/Linkatplug/DoubleTroubleRecomp/releases/tag/v0.3.3) |
 | [Buriki One](https://github.com/QuietClubGames/ReBuriki) ⚠️ | Arcade | 4.0 | 35 | 2026-12-21 |  | [release](https://github.com/QuietClubGames/ReBuriki/releases/tag/v0.1.9) |
 | [Burnout 2: Point of Impact (Burnout 2: Point of Impact — Static Recompilation)](https://github.com/timftw21/burnout2-recompilation) ⚠️ | og xbox | 4.0 | 59 | 2026-12-22 |  | [release](https://github.com/timftw21/burnout2-recompilation/releases/tag/v1.18.0) |
-| [Burnout Revenge](https://github.com/secretpray/burnout-revenge) | Xbox 360 | 4.0 | 27 | 2026-10-29 |  | [release](https://github.com/secretpray/burnout-revenge/releases/tag/v0.1.29) |
+| [Burnout Revenge](https://github.com/secretpray/burnout-revenge) | Xbox 360 | 4.0 | 28 | 2026-10-29 |  | [release](https://github.com/secretpray/burnout-revenge/releases/tag/v0.1.29) |
 | [Bushido Blade 2 (bushido-blade-2-recomp)](https://github.com/alexbeavs-ps1-ports/bushido-blade-2-recomp) | PS1 | 4.0 | 17 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/bushido-blade-2-recomp/releases/tag/v0.1.4) |
-| [Buzz! Quiz World (Buzz! Quiz World experimental native port)](https://github.com/mario910/buzz-quizworld-recomp) | PS3 | 4.0 | 12 | 2026-12-22 |  | [release](https://github.com/mario910/buzz-quizworld-recomp/releases/tag/v0.3.31) |
+| [Buzz! Quiz World (Buzz! Quiz World experimental native port)](https://github.com/mario910/buzz-quizworld-recomp) | PS3 | 4.0 | 13 | 2026-12-23 |  | [release](https://github.com/mario910/buzz-quizworld-recomp/releases/tag/v0.3.31-1) |
 | [Cadence of Hyrule (Hylian Melodies)](https://github.com/Dewey-Wilkerson/Hylian-Melodies) | Switch | 4.0 | 14 | 2026-11-22 |  | [release](https://github.com/Dewey-Wilkerson/Hylian-Melodies/releases/tag/v0.4.0) |
-| [Call of Duty: Advanced Warfare (aw-nx)](https://github.com/yassinsolim/aw-nx) | Xbox 360 | 4.0 | 18 | 2026-12-23 |  | [release](https://github.com/yassinsolim/aw-nx/releases/tag/v0.3.5) |
+| [Call of Duty: Advanced Warfare (aw-nx)](https://github.com/yassinsolim/aw-nx) | Xbox 360 | 4.0 | 18 | 2026-12-24 |  | [release](https://github.com/yassinsolim/aw-nx/releases/tag/v0.3.5) |
 | [Castlevania: Curse of Darkness (Castlevania: Curse of Darkness - XBE Recomp)](https://github.com/jmafort/CastlevaniaCOD-PC) ⚠️ | og xbox | 4.0 | 101 | 2026-12-22 |  | [release](https://github.com/jmafort/CastlevaniaCOD-PC/releases/tag/v1.20.0) |
 | [Castlevania: Curse of Darkness (Castlevania: Curse of Darkness Recomp)](https://github.com/fasipe/Castlevania-COD-QOL) ⚠️ | PS2 | 4.0 | 36 | 2026-11-17 |  | [release](https://github.com/fasipe/Castlevania-COD-QOL/releases/tag/v1.6.1) |
 | [Castlevania: Curse of Darkness (Noble Archimedes)](https://github.com/sergiomanzur/noble-archimedes) ⚠️ | og xbox | 4.0 | 57 | 2026-11-24 |  | [release](https://github.com/sergiomanzur/noble-archimedes/releases/tag/v1.2.0) |
 | [Castlevania: Harmony of Despair (HarmonyRecomp)](https://github.com/Wrexxial/HarmonyRecomp) ⚠️ | Xbox 360 | 4.0 | 140 | 2026-11-09 |  | [release](https://github.com/Wrexxial/HarmonyRecomp/releases/tag/v0.6.0) |
 | [Castlevania: Legacy of Darkness (Castlevania: Legacy of Darkness Recompilation)](https://github.com/fliperama86/cvlod_recomp) ⚠️ | N64 | 4.0 | 153 | 2026-10-23 |  | [release](https://github.com/fliperama86/cvlod_recomp/releases/tag/v0.2.29) |
 | [Castlevania: Rondo of Blood (RondoRecomp)](https://github.com/gminustwo/RondoRecomp) ⚠️ | Other | 4.0 | 110 | 2026-12-13 |  | [release](https://github.com/gminustwo/RondoRecomp/releases/tag/v1.6) |
-| [Championship Manager: Season 01/02 (02: Bosman Edition)](https://github.com/maxevans60/cm0102-bosman-edition) ⚠️ | PC | 4.0 | 125 | 2026-12-22 |  |  |
-| [Chrono Trigger (Egg of Time)](https://github.com/power-pudu/egg-of-time) ⚠️ | DS | 4.0 | 178 | 2026-12-22 |  | [release](https://github.com/power-pudu/egg-of-time/releases/tag/v1.9.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xgbymy/ "u/TheCrach · 54 upvotes · 19 comments") |
+| [Championship Manager: Season 01/02 (02: Bosman Edition)](https://github.com/maxevans60/cm0102-bosman-edition) ⚠️ | PC | 4.0 | 125 | 2026-12-24 |  |  |
+| [Chrono Trigger (Egg of Time)](https://github.com/power-pudu/egg-of-time) ⚠️ | DS | 4.0 | 187 | 2026-12-22 |  | [release](https://github.com/power-pudu/egg-of-time/releases/tag/v1.9.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xgbymy/ "u/TheCrach · 54 upvotes · 19 comments") |
 | [Colin McRae Rally 2.0 (colin-mcrae-rally-2-0-recomp)](https://github.com/alexbeavs-ps1-ports/colin-mcrae-rally-2-0-recomp) | PS1 | 4.0 | 13 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/colin-mcrae-rally-2-0-recomp/releases/tag/v0.3.9) |
 | [Condemned 2: Bloodshot (Condemned 2 Bloodshot: Bloodier Edition)](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition) ⚠️ | Xbox 360 | 4.0 | 69 | 2026-12-22 |  | [release](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/tag/v0.4.6) |
 | [Conker: Live & Reloaded (Conker: Live & Recompiled)](https://github.com/cdetv/conker-live-recompiled) ⚠️ | og xbox | 4.0 | 49 | 2026-12-18 |  | [release](https://github.com/cdetv/conker-live-recompiled/releases/tag/v1.1.0) |
-| [Conker: Live & Reloaded (Live & Recompiled)](https://github.com/giacomozama/live-and-recompiled) ⚠️ | og xbox | 4.0 | 83 | 2026-12-21 |  | [release](https://github.com/giacomozama/live-and-recompiled/releases/tag/v8.0.1) |
-| [Crackdown (Crackdown - PC Port)](https://github.com/saulob/crackdown-xbox360-recompiled) ⚠️ | Xbox 360 | 4.0 | 181 | 2026-12-20 |  | [release](https://github.com/saulob/crackdown-xbox360-recompiled/releases/tag/v1.1.0) |
+| [Conker: Live & Reloaded (Live & Recompiled)](https://github.com/giacomozama/live-and-recompiled) ⚠️ | og xbox | 4.0 | 85 | 2026-12-21 |  | [release](https://github.com/giacomozama/live-and-recompiled/releases/tag/v8.0.1) |
+| [Crackdown (Crackdown - PC Port)](https://github.com/saulob/crackdown-xbox360-recompiled) ⚠️ | Xbox 360 | 4.0 | 182 | 2026-12-20 |  | [release](https://github.com/saulob/crackdown-xbox360-recompiled/releases/tag/v1.1.0) |
 | [Crash Bandicoot 3: Warped (crash-bandicoot-3-warped-recomp)](https://github.com/alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp) | PS1 | 4.0 | 28 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp/releases/tag/v0.1.5) |
 | [Crash Tag Team Racing (Crash Tag Team Racing PC)](https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC) | PS2 | 4.0 | 22 | 2026-11-14 |  | [release](https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC/releases/tag/v1.4.1) |
 | [Crash: Mind over Mutant (Mind over Recomp)](https://github.com/Maxilure/MindOver-Recomp) ⚠️ | og xbox | 4.0 | 62 | 2026-12-23 |  | [release](https://github.com/Maxilure/MindOver-Recomp/releases/tag/v0.2.2-alpha.5) |
@@ -703,37 +706,37 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Dead or Alive Xtreme 2 (DOAX2 Recomp)](https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation) ⚠️ | Xbox 360 | 4.0 | 111 | 2026-12-01 |  | [release](https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation/releases/tag/v1.2.4) |
 | [Dead Rising 2: Case West (Dead Rising 2: Case West Xenon Recomp)](https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp) ⚠️ | Xbox 360 | 4.0 | 122 | 2026-10-20 |  | [release](https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp/releases/tag/v1.1.2) |
 | [Dead Rising 2: Case Zero (Dead Rising 2: Case Zero Xenon Recomp)](https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp) ⚠️ | Xbox 360 | 4.0 | 127 | 2026-10-20 |  | [release](https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp/releases/tag/v1.1.3) |
-| [Destroy All Humans: Path of the Furon](https://github.com/masterspike52/reDAHM) | Xbox 360 | 4.0 | 63 | 2026-09-21 |  | [release](https://github.com/masterspike52/reDAHM/releases/tag/new) |
+| [Destroy All Humans: Path of the Furon](https://github.com/masterspike52/reDAHM) | Xbox 360 | 4.0 | 64 | 2026-09-21 |  | [release](https://github.com/masterspike52/reDAHM/releases/tag/new) |
 | [Destruction Derby 2 (destruction-derby-2-recomp)](https://github.com/alexbeavs-ps1-ports/destruction-derby-2-recomp) | PS1 | 4.0 | 12 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/destruction-derby-2-recomp/releases/tag/v0.3.9) |
 | [Destruction Derby Raw (destruction-derby-raw-recomp)](https://github.com/alexbeavs-ps1-ports/destruction-derby-raw-recomp) | PS1 | 4.0 | 12 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/destruction-derby-raw-recomp/releases/tag/v0.1.4) |
 | [Diablo (diablo-recomp)](https://github.com/alexbeavs-ps1-ports/diablo-recomp) | PC | 4.0 | 11 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/diablo-recomp/releases/tag/v0.1.7) |
-| [Diablo III: Eternal Collection (Diablo III Switch Recomp)](https://github.com/retrogameworld/Diablo3Recomp) ⚠️ | Switch | 4.0 | 126 | 2026-12-19 |  | [release](https://github.com/retrogameworld/Diablo3Recomp/releases/tag/v1.10.1) |
+| [Diablo III: Eternal Collection (Diablo III Switch Recomp)](https://github.com/retrogameworld/Diablo3Recomp) ⚠️ | Switch | 4.0 | 126 | 2026-12-24 |  | [release](https://github.com/retrogameworld/Diablo3Recomp/releases/tag/v1.11.1) |
 | [Die Hard Trilogy (die-hard-trilogy-recomp)](https://github.com/alexbeavs-ps1-ports/die-hard-trilogy-recomp) | PS1 | 4.0 | 27 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/die-hard-trilogy-recomp/releases/tag/v0.3.9) |
 | [Digimon World 2003 (dw2003recomp)](https://github.com/gascarcella/dw2003recomp) ⚠️ | PS1 | 4.0 | 34 | 2026-10-29 |  | [release](https://github.com/gascarcella/dw2003recomp/releases/tag/v0.6.1) |
 | [Digimon World 3 (digimon-world-2003-recomp)](https://github.com/alexbeavs-ps1-ports/digimon-world-2003-recomp) | PS1 | 4.0 | 26 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/digimon-world-2003-recomp/releases/tag/v0.3.9) |
 | [Dinosaur Planet (DinoPad)](https://github.com/chrissotraidis/dinopad) | N64 | 4.0 | 12 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/dinopad/releases/tag/v0.3.3) |
-| [Disney's Hercules (Hercules Recompiled)](https://github.com/obaidr1/hercules-recompiled) ⚠️ | PS1 | 4.0 | 138 | 2026-12-16 |  | [release](https://github.com/obaidr1/hercules-recompiled/releases/tag/v0.5.9) |
-| [Dissidia 012 Duodecim Final Fantasy (Dissidia012-PC)](https://github.com/VCKing101/Dissidia012-pc) ⚠️ | PSP | 4.0 | 129 | 2026-12-21 |  | [release](https://github.com/VCKing101/Dissidia012-pc/releases/tag/v1.0.0) |
+| [Disney's Hercules (Hercules Recompiled)](https://github.com/obaidr1/hercules-recompiled) ⚠️ | PS1 | 4.0 | 138 | 2026-12-23 |  | [release](https://github.com/obaidr1/hercules-recompiled/releases/tag/v0.5.10) |
+| [Dissidia 012 Duodecim Final Fantasy (Dissidia012-PC)](https://github.com/VCKing101/Dissidia012-pc) ⚠️ | PSP | 4.0 | 130 | 2026-12-21 |  | [release](https://github.com/VCKing101/Dissidia012-pc/releases/tag/v1.0.0) |
 | [Donkey Kong 64 (BananaPad)](https://github.com/chrissotraidis/bananapad) | N64 | 4.0 | 14 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/bananapad/releases/tag/v0.3.2) |
-| [Donkey Kong Bananza (dkb-ps5-recomp)](https://github.com/Cloudiny/dkb-ps5-recomp) | Switch 2 | 4.0 | 25 | 2026-12-23 |  | [release](https://github.com/Cloudiny/dkb-ps5-recomp/releases/tag/v0.6.0) |
-| [Donkey Kong Bananza (Donkey Kong Bananza PC Recompilation (Low-Spec Edition))](https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec) | Switch 2 | 4.0 | 11 | 2026-12-20 |  | [release](https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec/releases/tag/v1.4.0) |
+| [Donkey Kong Bananza (dkb-ps5-recomp)](https://github.com/Cloudiny/dkb-ps5-recomp) | Switch 2 | 4.0 | 25 | 2026-12-24 |  | [release](https://github.com/Cloudiny/dkb-ps5-recomp/releases/tag/v0.6.0) |
+| [Donkey Kong Bananza (Donkey Kong Bananza PC Recompilation (Low-Spec Edition))](https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec) | Switch 2 | 4.0 | 12 | 2026-12-20 |  | [release](https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec/releases/tag/v1.4.0) |
 | [Donkey Kong Country (DKC1Recomp)](https://github.com/elliotttate/DKC1Recomp) ⚠️ | SNES | 4.0 | 327 | 2026-09-15 |  | [release](https://github.com/elliotttate/DKC1Recomp/releases/tag/v0.0.17) |
 | [Donkey Kong Country 2: Diddy's Kong Quest (DKC2Recomp)](https://github.com/elliotttate/DKC2Recomp) ⚠️ | SNES | 4.0 | 214 | 2026-09-13 |  | [release](https://github.com/elliotttate/DKC2Recomp/releases/tag/v0.0.8) |
 | [DonPachi (Donpachi Arcade port)](https://github.com/CapsLock4284/DonPachi-Recomp) ⚠️ | Arcade | 4.0 | 48 | 2026-12-13 |  | [release](https://github.com/CapsLock4284/DonPachi-Recomp/releases/tag/v0.19.2) |
 | [DQ8 Recompiled](https://github.com/Sinan-Karakaya/DQ8-Recompiled) ⚠️ | PS2 | 4.0 | 161 | 2026-12-07 |  | [release](https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/tag/9042b5c) |
-| [Dragon Age: Origins (Dragon Age Origins Recomp Android Duo)](https://github.com/mabencs/Dragon-Age-Origins-Recomp-Android-Duo) ⚠️ | Xbox 360 | 4.0 | 38 | 2026-12-18 |  |  |
+| [Dragon Age: Origins (Dragon Age Origins Recomp Android Duo)](https://github.com/mabencs/Dragon-Age-Origins-Recomp-Android-Duo) ⚠️ | Xbox 360 | 4.0 | 37 | 2026-12-18 |  |  |
 | [Dragon Age: Origins (Dragon Age: Origins — Recompiled)](https://github.com/96dot/Dragon-Age-Origins-Recomp) ⚠️ | Xbox 360 | 4.0 | 94 | 2026-12-23 |  |  |
 | [Dragon Ball Z: Budokai Tenkaichi 3 (DBZ BT4 Recomp)](https://github.com/recomp-code/dbz-bt4-recomp) ⚠️ | PS2 | 4.0 | 40 | 2026-10-28 |  | [release](https://github.com/recomp-code/dbz-bt4-recomp/releases/tag/v2.5.6) |
 | [Dragon Ball Z: Burst Limit (Dragon Ball Z: Burst Limit Recompiled)](https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled) ⚠️ | Xbox 360 | 4.0 | 145 | 2026-12-17 |  | [release](https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled/releases/tag/v0.8.5) |
-| [Dragon Ball Z: Buu's Fury (Dragon Ball Z: Buu's Fury Recomp)](https://github.com/mstan/DragonBallZBuusFuryRecomp) ⚠️ | GBA | 4.0 | 41 | 2026-12-05 |  | [release](https://github.com/mstan/DragonBallZBuusFuryRecomp/releases/tag/v0.0.12) |
+| [Dragon Ball Z: Buu's Fury (Dragon Ball Z: Buu's Fury Recomp)](https://github.com/mstan/DragonBallZBuusFuryRecomp) ⚠️ | GBA | 4.0 | 42 | 2026-12-05 |  | [release](https://github.com/mstan/DragonBallZBuusFuryRecomp/releases/tag/v0.0.12) |
 | [Dragon Ball Z: Super Saiya Densetsu](https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust) ⚠️ | SNES | 4.0 | 51 | 2026-12-22 |  | [reddit](https://www.reddit.com/r/decomps/comments/1x6fj6g/ "u/Jackrushante · 42 upvotes · 17 comments") |
 | [Dragon Quest IX: Sentinels of the Starry Skies](https://github.com/dq9-remastered/DQ9-Remastered) | DS | 4.0 | 22 | 2026-10-30 |  |  |
 | [Driver (Driver Recompiled (driver-recomp))](https://github.com/alexbeavs-ps1-ports/driver-recomp) | PS1 | 4.0 | 16 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/driver-recomp/releases/tag/v0.3.9) |
 | [Duke Nukem: Land of the Babes (duke-nukem-land-of-the-babes-recomp)](https://github.com/alexbeavs-ps1-ports/duke-nukem-land-of-the-babes-recomp) | PS1 | 4.0 | 10 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/duke-nukem-land-of-the-babes-recomp/releases/tag/v0.3.9) |
 | [Duke Nukem: Time to Kill (duke-nukem-time-to-kill-recomp)](https://github.com/alexbeavs-ps1-ports/duke-nukem-time-to-kill-recomp) | PS1 | 4.0 | 14 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/duke-nukem-time-to-kill-recomp/releases/tag/v0.3.9) |
 | [Dynasty Warriors: Gundam 2 (DWG2Recomp)](https://github.com/Adeelshah001/DWG2Recomp) ⚠️ | Xbox 360 | 4.0 | 49 | 2026-12-23 |  | [release](https://github.com/Adeelshah001/DWG2Recomp/releases/tag/v0.9.7) |
-| [Earthbound Companion](https://github.com/rages4calm/earthbound-companion) ⚠️ | SNES | 4.0 | 71 | 2026-12-23 |  | [release](https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.45) |
-| [Earthworm Jim HD Recompiled](https://github.com/TekRantGaming/earthworm-jim-hd-recompiled) ⚠️ | Xbox 360 | 4.0 | 158 | 2026-12-21 |  | [release](https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/releases/tag/v2.1.0) |
+| [Earthbound Companion](https://github.com/rages4calm/earthbound-companion) ⚠️ | SNES | 4.0 | 73 | 2026-12-23 |  | [release](https://github.com/rages4calm/earthbound-companion/releases/tag/v1.0.47) |
+| [Earthworm Jim HD Recompiled](https://github.com/TekRantGaming/earthworm-jim-hd-recompiled) ⚠️ | Xbox 360 | 4.0 | 159 | 2026-12-21 |  | [release](https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/releases/tag/v2.1.0) |
 | [Eat Lead: The Return of Matt Hazard (Eat Lead: PC recompilation)](https://github.com/thegh0sts/EAT-LEAD-X360-PORT) | Xbox 360 | 4.0 | 13 | 2026-12-12 |  | [release](https://github.com/thegh0sts/EAT-LEAD-X360-PORT/releases/tag/v0.2.1) |
 | [Enchanted Arms (EnchantedArmsPC)](https://github.com/IAndrewJJ/EnchantedArmsRecomp) ⚠️ | Xbox 360 | 4.0 | 43 | 2026-12-22 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xdfygn/ "u/heyitsfishGaming · 17 upvotes · 5 comments") |
 | [F-Zero (F-Zero Recomp)](https://github.com/craigshaw/FZeroRecomp) ⚠️ | SNES | 4.0 | 50 | 2026-10-18 |  | [release](https://github.com/craigshaw/FZeroRecomp/releases/tag/v0.6.0) |
@@ -744,50 +747,51 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Far Cry Instincts: Predator (Far Cry Instincts Predator Recomp)](https://github.com/bugcoder00/FarCryInstinctsPredatorRecomp) ⚠️ | Xbox 360 | 4.0 | 37 | 2026-12-03 |  | [release](https://github.com/bugcoder00/FarCryInstinctsPredatorRecomp/releases/tag/v1.0.2) |
 | [Far Cry Instincts: Predator (Far Cry Instincts Predator: static recompilation for Windows)](https://github.com/bassobr/Far-Cry-Instincts-Predator-Recomp) | Xbox 360 | 4.0 | 27 | 2026-11-16 |  | [release](https://github.com/bassobr/Far-Cry-Instincts-Predator-Recomp/releases/tag/v0.9.1) |
 | [Faxanadu (FaxanaduRecomp)](https://github.com/mstan/FaxanaduRecomp) | NES | 4.0 | 26 | 2026-12-02 |  | [release](https://github.com/mstan/FaxanaduRecomp/releases/tag/v2.5.1) |
-| [FIFA Street 3 (FIFA Street 3 PC port)](https://github.com/Simon3Sarkis/fifa-street-3-pc-recomp) | Xbox 360 | 4.0 | 19 | 2026-12-22 |  | [release](https://github.com/Simon3Sarkis/fifa-street-3-pc-recomp/releases/tag/v1.0.1) |
-| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) ⚠️ | Saturn | 4.0 | 66 | 2026-12-23 |  | [release](https://github.com/tmcleroy/fighters-megamix-recomp/releases/tag/v0.4.0) |
+| [FIFA Street 3 (FIFA Street 3 PC port)](https://github.com/Simon3Sarkis/fifa-street-3-pc-recomp) | Xbox 360 | 4.0 | 19 | 2026-12-24 |  | [release](https://github.com/Simon3Sarkis/fifa-street-3-pc-recomp/releases/tag/v1.0.1) |
+| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) ⚠️ | Saturn | 4.0 | 66 | 2026-12-24 |  | [release](https://github.com/tmcleroy/fighters-megamix-recomp/releases/tag/v0.4.0) |
 | [Final Fantasy Crystal Chronicles: Echoes of Time (FFCCEOT Recomp)](https://github.com/JonathanDC64/FFCCEOT-Recomp) ⚠️ | DS | 4.0 | 42 | 2026-12-16 |  |  |
-| [FINAL FANTASY IX (FF9Recomp)](https://github.com/bhuiyah/ff9-recomp-android) ⚠️ | Mobile | 4.0 | 107 | 2026-12-22 |  | [release](https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.66) |
+| [FINAL FANTASY IX (FF9Recomp)](https://github.com/bhuiyah/ff9-recomp-android) ⚠️ | Mobile | 4.0 | 107 | 2026-12-24 |  | [release](https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.67) |
 | [Final Fantasy IX (final-fantasy-ix-recomp)](https://github.com/alexbeavs-ps1-ports/final-fantasy-ix-recomp) | PS1 | 4.0 | 25 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/final-fantasy-ix-recomp/releases/tag/v0.1.5) |
-| [Final Fantasy Tactics Advance (FFTA Recomp)](https://github.com/james2doyle/ffta-recomp) ⚠️ | GBA | 4.0 | 75 | 2026-12-16 |  | [release](https://github.com/james2doyle/ffta-recomp/releases/tag/v2.4.1) |
-| [Final Fantasy VI (AtmaRecomp)](https://github.com/GeigeeTech/AtmaRecomp) | SNES | 4.0 | 22 | 2026-12-20 |  | [release](https://github.com/GeigeeTech/AtmaRecomp/releases/tag/v0.5.3) |
-| [FINAL FANTASY VII (FF7Recomp)](https://github.com/bhuiyah/ff7-recomp-android) ⚠️ | Mobile | 4.0 | 173 | 2026-12-22 |  | [release](https://github.com/bhuiyah/ff7-recomp-android/releases/tag/v2.0.72) |
+| [Final Fantasy Tactics Advance (FFTA Recomp)](https://github.com/james2doyle/ffta-recomp) ⚠️ | GBA | 4.0 | 76 | 2026-12-16 |  | [release](https://github.com/james2doyle/ffta-recomp/releases/tag/v2.4.1) |
+| [Final Fantasy VI (AtmaRecomp)](https://github.com/GeigeeTech/AtmaRecomp) | SNES | 4.0 | 23 | 2026-12-20 |  | [release](https://github.com/GeigeeTech/AtmaRecomp/releases/tag/v0.5.3) |
+| [FINAL FANTASY VII (FF7Recomp)](https://github.com/bhuiyah/ff7-recomp-android) ⚠️ | Mobile | 4.0 | 174 | 2026-12-23 |  | [release](https://github.com/bhuiyah/ff7-recomp-android/releases/tag/v2.0.73) |
 | [FINAL FANTASY VIII (FF8Recomp)](https://github.com/bhuiyah/ff8-recomp-android) ⚠️ | Mobile | 4.0 | 49 | 2026-12-22 |  | [release](https://github.com/bhuiyah/ff8-recomp-android/releases/tag/v0.4.35) |
-| [FINAL FANTASY XIII-2 (AlbaRecomp)](https://github.com/ps4star/AlbaRecomp) ⚠️ | PC | 4.0 | 106 | 2026-12-21 |  | [release](https://github.com/ps4star/AlbaRecomp/releases/tag/v22) |
+| [Final Fantasy X (FFX Recomp)](https://github.com/Squall1904/ffx-recomp) | PS2 | 4.0 | 10 | 2026-12-24 |  | [release](https://github.com/Squall1904/ffx-recomp/releases/tag/v1.0.12) |
+| [FINAL FANTASY XIII-2 (AlbaRecomp)](https://github.com/ps4star/AlbaRecomp) ⚠️ | PC | 4.0 | 108 | 2026-12-21 |  | [release](https://github.com/ps4star/AlbaRecomp/releases/tag/v22) |
 | [Fire Emblem Awakening (EmblemDS)](https://github.com/teton-dev/EmblemDS) ⚠️ | DS | 4.0 | 52 | 2026-12-15 |  | [release](https://github.com/teton-dev/EmblemDS/releases/tag/v1.2.0) |
-| [Fire Emblem Engage (Engage PC Recomp)](https://github.com/imalti0r/Rengage) | Switch | 4.0 | 17 | 2026-12-22 |  | [release](https://github.com/imalti0r/Rengage/releases/tag/v0.1.2) |
-| [Fire Emblem Fates (Haiku)](https://github.com/tyle-beep/Haiku) ⚠️ | 3DS | 4.0 | 110 | 2026-12-05 |  | [release](https://github.com/tyle-beep/Haiku/releases/tag/v1.4.4) |
+| [Fire Emblem Engage (Engage PC Recomp)](https://github.com/imalti0r/Rengage) | Switch | 4.0 | 17 | 2026-12-23 |  | [release](https://github.com/imalti0r/Rengage/releases/tag/v0.1.4) |
+| [Fire Emblem Fates (Haiku)](https://github.com/tyle-beep/Haiku) ⚠️ | 3DS | 4.0 | 112 | 2026-12-05 |  | [release](https://github.com/tyle-beep/Haiku/releases/tag/v1.4.4) |
 | [Fire Emblem: Awakening (fe-awakening-recomp)](https://github.com/Zelkin1/fe-awakening-recomp) ⚠️ | 3DS | 4.0 | 73 | 2026-11-13 |  | [release](https://github.com/Zelkin1/fe-awakening-recomp/releases/tag/v1.0.17) |
 | [Fire Emblem: Path of Radiance (fepor-recomp)](https://github.com/haegemonia76/fepor-recomp) | GameCube | 4.0 | 15 | 2026-12-14 |  | [release](https://github.com/haegemonia76/fepor-recomp/releases/tag/v0.3.5) |
-| [Fire Emblem: The Sacred Stones (SacredStonesRecomp)](https://github.com/Lordingard/SacredStonesRecomp) ⚠️ | GBA | 4.0 | 35 | 2026-10-17 |  | [release](https://github.com/Lordingard/SacredStonesRecomp/releases/tag/v0.1.20) |
+| [Fire Emblem: The Sacred Stones (SacredStonesRecomp)](https://github.com/Lordingard/SacredStonesRecomp) ⚠️ | GBA | 4.0 | 36 | 2026-10-17 |  | [release](https://github.com/Lordingard/SacredStonesRecomp/releases/tag/v0.1.20) |
 | [Five Nights at Freddy's 1–4 (Xbox 360)](https://github.com/Sergey004/FNAF1-Recomp-proj) | Xbox 360 | 4.0 | 15 | 2026-12-23 |  |  |
-| [FlatOut 2 (FlatOut 2 for ARM64 handhelds (PortMaster-style))](https://github.com/badcats72/flatout2-portmaster) | PC | 4.0 | 22 | 2026-12-21 |  | [release](https://github.com/badcats72/flatout2-portmaster/releases/tag/v2.4.1) |
+| [FlatOut 2 (FlatOut 2 for ARM64 handhelds (PortMaster-style))](https://github.com/badcats72/flatout2-portmaster) | PC | 4.0 | 22 | 2026-12-24 |  | [release](https://github.com/badcats72/flatout2-portmaster/releases/tag/v2.5.0) |
 | [Folklore (Folklore Recomp)](https://github.com/Mava-b/folklore-decomp) ⚠️ | PS3 | 4.0 | 109 | 2026-11-30 |  | [release](https://github.com/Mava-b/folklore-decomp/releases/tag/v0.65) |
 | [Formula One 06 (F1 06 PC)](https://github.com/KevinL50-sysadmin/F1-06-PC) | PS2 | 4.0 | 12 | 2026-12-23 |  | [release](https://github.com/KevinL50-sysadmin/F1-06-PC/releases/tag/v1.4.0) |
 | [Forza Motorsport 2 (Forza Motorsport 2 ReGPU)](https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU) ⚠️ | Xbox 360 | 4.0 | 97 | 2026-12-22 |  | [release](https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU/releases/tag/v0.15.2) |
 | [Frostpunk (Frostpunk for Android)](https://github.com/phys-winner/pc_decomp_frstp) | PC | 4.0 | 15 | 2026-12-14 |  | [release](https://github.com/phys-winner/pc_decomp_frstp/releases/tag/0.5.1-dev) |
-| [Futurama: The Game (Futurama: The Game: The Recomp)](https://github.com/hiburn8/Futurama-The-Game-The-Recomp) ⚠️ | og xbox | 4.0 | 77 | 2026-11-08 |  | [release](https://github.com/hiburn8/Futurama-The-Game-The-Recomp/releases/tag/v1.8.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xf8q7t/ "u/hbrn8 · 56 upvotes · 10 comments") |
+| [Futurama: The Game (Futurama: The Game: The Recomp)](https://github.com/hiburn8/Futurama-The-Game-The-Recomp) ⚠️ | og xbox | 4.0 | 78 | 2026-11-08 |  | [release](https://github.com/hiburn8/Futurama-The-Game-The-Recomp/releases/tag/v1.8.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xf8q7t/ "u/hbrn8 · 56 upvotes · 10 comments") |
 | [Future Cop: L.A.P.D. (future-cop-lapd-recomp)](https://github.com/alexbeavs-ps1-ports/future-cop-lapd-recomp) | PS1 | 4.0 | 12 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/future-cop-lapd-recomp/releases/tag/v0.1.4) |
 | [Gears of War 3 (Gears of War 3 — native PC recompilation)](https://github.com/Flippage/gears-of-war-3-recomp) ⚠️ | Xbox 360 | 4.0 | 94 | 2026-10-30 |  | [release](https://github.com/Flippage/gears-of-war-3-recomp/releases/tag/v0.3.1) |
-| [Geometry Wars: Retro Evolved 2 (Geometry Wars: Retro Evolved 2 - PC Port)](https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled) ⚠️ | Xbox 360 | 4.0 | 83 | 2026-10-27 |  | [release](https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled/releases/tag/v0.6.1) |
+| [Geometry Wars: Retro Evolved 2 (Geometry Wars: Retro Evolved 2 - PC Port)](https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled) ⚠️ | Xbox 360 | 4.0 | 84 | 2026-10-27 |  | [release](https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled/releases/tag/v0.6.1) |
 | [Ghost in the Shell (ghost-in-the-shell-recomp)](https://github.com/alexbeavs-ps1-ports/ghost-in-the-shell-recomp) | PS1 | 4.0 | 10 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/ghost-in-the-shell-recomp/releases/tag/v0.1.5) |
-| [Ghostbusters: The Video Game (Ghostbusters Reconnected)](https://github.com/mrnecromancer247/ghostbusters-reconnected) | Xbox 360 | 4.0 | 10 | 2026-12-22 |  | [release](https://github.com/mrnecromancer247/ghostbusters-reconnected/releases/tag/v1.1.9) |
-| [Ghosts 'n Goblins (gng-recomp)](https://github.com/patxetes/gng-recomp) | Arcade | 4.0 | 11 | 2026-12-22 |  | [release](https://github.com/patxetes/gng-recomp/releases/tag/v2026.12.22-4) |
+| [Ghostbusters: The Video Game (Ghostbusters Reconnected)](https://github.com/mrnecromancer247/ghostbusters-reconnected) | Xbox 360 | 4.0 | 10 | 2026-12-23 |  | [release](https://github.com/mrnecromancer247/ghostbusters-reconnected/releases/tag/v1.2.4) |
+| [Ghosts 'n Goblins (gng-recomp)](https://github.com/patxetes/gng-recomp) | Arcade | 4.0 | 13 | 2026-12-22 |  | [release](https://github.com/patxetes/gng-recomp/releases/tag/v2026.12.22-4) |
 | [God of War: Ghost of Sparta](https://github.com/arnaldolima1/gow-ghost-of-sparta-pc) ⚠️ | PSP | 4.0 | 104 | 2026-10-16 |  |  |
 | [Golden Sun (Android)](https://github.com/wootbeer/gsrandroid) | GBA | 4.0 | 22 | 2026-11-26 |  | [release](https://github.com/wootbeer/gsrandroid/releases/tag/0.7.1) |
-| [GoldenEye 007 (GoldenEye 007 XBLA PC Recomp)](https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp) ⚠️ | Xbox 360 | 4.0 | 145 | 2026-12-20 |  | [release](https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/tag/v0.9.8e) · [reddit](https://www.reddit.com/r/decomps/comments/1x6fo2x/ "u/CaiusSmokes · 19 upvotes · 2 comments") |
-| [GoldenEye 007 (XBLA) (GoldenEye 007 PC Recompilation)](https://github.com/SunJaycy/GoldenEye-Recomp) ⚠️ | Xbox 360 | 4.0 | 945 | 2026-06-18 |  | [release](https://github.com/SunJaycy/GoldenEye-Recomp/releases/tag/Goldeneye1.2.4) |
-| [Gran Turismo 5 Prologue (Tourline Prologue)](https://github.com/mathewdouglas/Tourline-Prologue) ⚠️ | PS3 | 4.0 | 56 | 2026-11-10 |  | [release](https://github.com/mathewdouglas/Tourline-Prologue/releases/tag/v0.2.5) |
+| [GoldenEye 007 (GoldenEye 007 XBLA PC Recomp)](https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp) ⚠️ | Xbox 360 | 4.0 | 145 | 2026-12-24 |  | [release](https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/tag/v0.9.9) · [reddit](https://www.reddit.com/r/decomps/comments/1x6fo2x/ "u/CaiusSmokes · 19 upvotes · 2 comments") |
+| [GoldenEye 007 (XBLA) (GoldenEye 007 PC Recompilation)](https://github.com/SunJaycy/GoldenEye-Recomp) ⚠️ | Xbox 360 | 4.0 | 946 | 2026-06-18 |  | [release](https://github.com/SunJaycy/GoldenEye-Recomp/releases/tag/Goldeneye1.2.4) |
+| [Gran Turismo 5 Prologue (Tourline Prologue)](https://github.com/mathewdouglas/Tourline-Prologue) ⚠️ | PS3 | 4.0 | 57 | 2026-11-10 |  | [release](https://github.com/mathewdouglas/Tourline-Prologue/releases/tag/v0.2.5) |
 | [Grand Theft Auto: Chinatown Wars (Chinatown Wars PSP recomp)](https://github.com/highcmd/chinatown-wars-psp-recomp) | DS | 4.0 | 18 | 2026-10-23 |  | [release](https://github.com/highcmd/chinatown-wars-psp-recomp/releases/tag/v0.1.5) |
 | [Grand Theft Auto: Liberty City Stories (LCS-Recomp)](https://github.com/theurbanninja1993-sketch/lcs-recomp) | PSP | 4.0 | 14 | 2026-12-05 |  | [release](https://github.com/theurbanninja1993-sketch/lcs-recomp/releases/tag/v0.1.15) |
 | [Grand Theft Auto: Liberty City Stories (PSPRecomp-LCS-Android)](https://github.com/codepdbh/PSPRecomp-LCS-Android) | PSP | 4.0 | 25 | 2026-12-02 |  |  |
-| [Grand Theft Auto: Liberty City Stories / Vice City Stories (GTA Stories Recompiled)](https://github.com/batinium/gta-stories-recompiled) ⚠️ | PS2 | 4.0 | 160 | 2026-12-22 |  | [release](https://github.com/batinium/gta-stories-recompiled/releases/tag/v0.3.4) |
+| [Grand Theft Auto: Liberty City Stories / Vice City Stories (GTA Stories Recompiled)](https://github.com/batinium/gta-stories-recompiled) ⚠️ | PS2 | 4.0 | 161 | 2026-12-22 |  | [release](https://github.com/batinium/gta-stories-recompiled/releases/tag/v0.3.4) |
 | [GTI Club: Corso Italiano (Konami Viper Recomp)](https://github.com/spita90/konami-viper-recomp) ⚠️ | Arcade | 4.0 | 94 | 2026-12-16 |  | [release](https://github.com/spita90/konami-viper-recomp/releases/tag/v0.24.10) |
 | [Guardian Heroes (Guardian Heroes recompilation)](https://github.com/rashevskyv/guardian-heroes-recomp-public) | Xbox 360 | 4.0 | 25 | 2026-11-26 |  | [release](https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/tag/v0.118.8c36d23) |
-| [Guitar Hero II (GH Classic)](https://github.com/noahbaxter/GHClassic) ⚠️ | PS2 | 4.0 | 71 | 2026-11-26 |  | [release](https://github.com/noahbaxter/GHClassic/releases/tag/v0.9.2) |
+| [Guitar Hero II (GH Classic)](https://github.com/noahbaxter/GHClassic) ⚠️ | PS2 | 4.0 | 73 | 2026-11-26 |  | [release](https://github.com/noahbaxter/GHClassic/releases/tag/v0.9.2) |
 | [Guitar Hero II (reGH2)](https://github.com/jillsandwich1998/reGH2) ⚠️ | PS2 | 4.0 | 36 | 2026-12-07 |  |  |
-| [Guitar Hero: Metallica (GHMetalRecomp)](https://github.com/ElGuslml/GHMetalRecomp) ⚠️ | Xbox 360 | 4.0 | 35 | 2026-11-28 |  | [release](https://github.com/ElGuslml/GHMetalRecomp/releases/tag/v1.0.0) |
-| [Guitar Hero: Warriors of Rock (GHWoR: Ultimate Edition)](https://github.com/ElGuslml/GHWoR-Ultimate-Edition) ⚠️ | Xbox 360 | 4.0 | 123 | 2026-12-22 |  | [release](https://github.com/ElGuslml/GHWoR-Ultimate-Edition/releases/tag/v2.2.0) |
+| [Guitar Hero: Metallica (GHMetalRecomp)](https://github.com/ElGuslml/GHMetalRecomp) ⚠️ | Xbox 360 | 4.0 | 37 | 2026-11-28 |  | [release](https://github.com/ElGuslml/GHMetalRecomp/releases/tag/v1.0.0) |
+| [Guitar Hero: Warriors of Rock (GHWoR: Ultimate Edition)](https://github.com/ElGuslml/GHWoR-Ultimate-Edition) ⚠️ | Xbox 360 | 4.0 | 152 | 2026-12-22 |  | [release](https://github.com/ElGuslml/GHWoR-Ultimate-Edition/releases/tag/v2.2.0) |
 | [GunValkyrie (GunValkyrie Recomp)](https://github.com/wootbeer/gvrecomp) ⚠️ | og xbox | 4.0 | 37 | 2026-12-21 |  | [release](https://github.com/wootbeer/gvrecomp/releases/tag/v0.1.4) |
 | [Halo: Combat Evolved (HaloPad)](https://github.com/chrissotraidis/projectreach) ⚠️ | Xbox | 4.0 | 147 | 2026-12-05 |  | [release](https://github.com/chrissotraidis/projectreach/releases/tag/v0.3.18) |
 | [Hard Corps: Uprising (Hard Corps: Uprising PC Port)](https://github.com/saulob/hard-corps-uprising-recompiled) ⚠️ | Xbox 360 | 4.0 | 99 | 2026-10-26 |  | [release](https://github.com/saulob/hard-corps-uprising-recompiled/releases/tag/v0.7.1) |
@@ -795,9 +799,9 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Harvest Moon: Animal Parade (HarvestMoonAnimalParadeRecomp)](https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp) | Wii | 4.0 | 19 | 2026-12-23 |  | [release](https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp/releases/tag/v0.4.0) |
 | [Haze (Haze Recomp)](https://github.com/zdiemer/haze-recomp) ⚠️ | PS3 | 4.0 | 36 | 2026-12-15 |  | [release](https://github.com/zdiemer/haze-recomp/releases/tag/v0.1.23) |
 | [Hydro Thunder Hurricane (HydroThunderPORT)](https://github.com/monscriser/HydroThunderPORT) ⚠️ | Xbox 360 | 4.0 | 51 | 2026-11-24 |  | [release](https://github.com/monscriser/HydroThunderPORT/releases/tag/v1.3.0-finalbuild) |
-| [Hyrule Warriors: Definitive Edition (HWDER)](https://github.com/blocker-3/HWDER) ⚠️ | Switch | 4.0 | 160 | 2026-11-21 |  | [release](https://github.com/blocker-3/HWDER/releases/tag/v0.3.6) |
-| [Import Tuner Challenge (Import Tuner Challenge Static Recompilation)](https://github.com/Spooky098529/ITC-Recomp) ⚠️ | Xbox 360 | 4.0 | 31 | 2026-12-23 |  | [release](https://github.com/Spooky098529/ITC-Recomp/releases/tag/v0.9.20) |
-| [inFAMOUS 2 (infamous2-recomp)](https://github.com/erikomis/infamous2-recomp) | PS3 | 4.0 | 24 | 2026-12-23 |  | [release](https://github.com/erikomis/infamous2-recomp/releases/tag/v0.2.24) |
+| [Hyrule Warriors: Definitive Edition (HWDER)](https://github.com/blocker-3/HWDER) ⚠️ | Switch | 4.0 | 161 | 2026-11-21 |  | [release](https://github.com/blocker-3/HWDER/releases/tag/v0.3.6) |
+| [Import Tuner Challenge (Import Tuner Challenge Static Recompilation)](https://github.com/Spooky098529/ITC-Recomp) ⚠️ | Xbox 360 | 4.0 | 33 | 2026-12-24 |  | [release](https://github.com/Spooky098529/ITC-Recomp/releases/tag/v0.9.23) |
+| [inFAMOUS 2 (infamous2-recomp)](https://github.com/erikomis/infamous2-recomp) | PS3 | 4.0 | 24 | 2026-12-24 |  | [release](https://github.com/erikomis/infamous2-recomp/releases/tag/v0.2.24) |
 | [International Superstar Soccer Deluxe (ISSD Native)](https://github.com/sergiomanzur/issd-native) ⚠️ | SNES | 4.0 | 52 | 2026-12-15 |  |  |
 | [Jet Force Gemini (Jet Force Gemini Recomp)](https://github.com/TK22-26/JetForceGemini-Recomp) ⚠️ | N64 | 4.0 | 97 | 2026-12-06 |  | [release](https://github.com/TK22-26/JetForceGemini-Recomp/releases/tag/v1.5.2) |
 | [Jet Set Radio Future (JSRF Unleashed NX)](https://github.com/Eladerino/jsrf-encore-nx) | Xbox | 4.0 | 21 | 2026-12-22 |  | [release](https://github.com/Eladerino/jsrf-encore-nx/releases/tag/v0.5.7-switch) |
@@ -806,23 +810,24 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [kart (kart-recomp)](https://github.com/MIXIDtheSilly/kart-recomp) ⚠️ | switch2 | 4.0 | 126 | 2026-11-17 |  | [release](https://github.com/MIXIDtheSilly/kart-recomp/releases/tag/v0.2.1) |
 | [Killer Instinct 1 & 2 (UltraCombo)](https://github.com/thefixinhixon/UltraCombo) ⚠️ | Arcade | 4.0 | 103 | 2026-11-19 |  | [release](https://github.com/thefixinhixon/UltraCombo/releases/tag/v1.2.8) · [reddit](https://www.reddit.com/r/decomps/comments/1xc4kgj/ "u/HBum187 · 107 upvotes · 32 comments") |
 | [Killer Instinct Gold (kigold-recomp)](https://github.com/geno55/kigold-recomp) ⚠️ | N64 | 4.0 | 50 | 2026-11-17 |  | [release](https://github.com/geno55/kigold-recomp/releases/tag/v0.4.1) |
-| [Killzone HD (Project Vekta)](https://github.com/gustavomorinaga/project-vekta) ⚠️ | PS3 | 4.0 | 186 | 2026-12-08 |  |  |
+| [Killzone HD (Project Vekta)](https://github.com/gustavomorinaga/project-vekta) ⚠️ | PS3 | 4.0 | 193 | 2026-12-08 |  |  |
+| [Kingdoms of Amalur: Re-Reckoning (Open Amalur)](https://github.com/Mokomis/open-amalur-android) | PC | 4.0 | 27 | 2026-12-12 |  | [release](https://github.com/Mokomis/open-amalur-android/releases/tag/v0.1.46) |
 | [Kirby Star Allies (Dreamstar Recomp)](https://github.com/pixelnorth/DreamstarRecomp) | Switch | 4.0 | 22 | 2026-11-30 |  | [release](https://github.com/pixelnorth/DreamstarRecomp/releases/tag/v1.0.4) |
-| [Knuckles' Chaotix (Chaotix Recompiled)](https://github.com/YuutaTsubasa/ChaotixRecompiled) ⚠️ | 32X | 4.0 | 86 | 2026-12-20 |  | [release](https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.20.0) |
+| [Knuckles' Chaotix (Chaotix Recompiled)](https://github.com/YuutaTsubasa/ChaotixRecompiled) ⚠️ | 32X | 4.0 | 86 | 2026-12-24 |  | [release](https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.20.0) |
 | [Koudelka (koudelka-recomp)](https://github.com/alexbeavs-ps1-ports/koudelka-recomp) | PS1 | 4.0 | 10 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/koudelka-recomp/releases/tag/v0.3.9) |
 | [Landstalker: The Treasures of King Nole](https://github.com/CmdrLucid/Project-Friday) ⚠️ | Genesis | 4.0 | 31 | 2026-12-20 |  | [release](https://github.com/CmdrLucid/Project-Friday/releases/tag/v2.3.0) |
 | [Lord of Apocalypse (Lord of Apocalypse Recompiled)](https://github.com/Khagatai/Lord-of-Apocalypse-Recompiled) | PSP | 4.0 | 11 | 2026-12-09 |  | [release](https://github.com/Khagatai/Lord-of-Apocalypse-Recompiled/releases/tag/v1.2.0) |
-| [Luigi's Mansion 2 HD (LM2-Recomp)](https://github.com/williamlavant7-dev/LM2-Recomp) ⚠️ | Switch | 4.0 | 126 | 2026-12-06 |  | [release](https://github.com/williamlavant7-dev/LM2-Recomp/releases/tag/v0.1.5) |
-| [MAG (mag-recomp)](https://github.com/tekulvw/mag-recomp) | PS3 | 4.0 | 14 | 2026-12-23 |  | [release](https://github.com/tekulvw/mag-recomp/releases/tag/v0.19.0) |
-| [Mario Kart 7 (Mario Kart 7 Recompiled)](https://github.com/nvd123-YT/MK7Recomp) ⚠️ | 3DS | 4.0 | 131 | 2026-12-17 |  | [release](https://github.com/nvd123-YT/MK7Recomp/releases/tag/v1.2.7) |
-| [Mario Kart 8 Deluxe (Racing 8 DX Recomp)](https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp) ⚠️ | Switch | 4.0 | 159 | 2026-12-18 |  | [release](https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp/releases/tag/v0.2.8) |
-| [Mario Kart Arcade GP (OpenGP)](https://github.com/OpenGP-dev/OpenGP) ⚠️ | Arcade | 4.0 | 129 | 2026-12-22 |  | [release](https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.3) |
+| [Luigi's Mansion 2 HD (LM2-Recomp)](https://github.com/williamlavant7-dev/LM2-Recomp) ⚠️ | Switch | 4.0 | 128 | 2026-12-06 |  | [release](https://github.com/williamlavant7-dev/LM2-Recomp/releases/tag/v0.1.5) |
+| [MAG (mag-recomp)](https://github.com/tekulvw/mag-recomp) | PS3 | 4.0 | 15 | 2026-12-24 |  | [release](https://github.com/tekulvw/mag-recomp/releases/tag/v0.20.0) |
+| [Mario Kart 7 (Mario Kart 7 Recompiled)](https://github.com/nvd123-YT/MK7Recomp) ⚠️ | 3DS | 4.0 | 132 | 2026-12-24 |  | [release](https://github.com/nvd123-YT/MK7Recomp/releases/tag/v1.2.9) |
+| [Mario Kart 8 Deluxe (Racing 8 DX Recomp)](https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp) ⚠️ | Switch | 4.0 | 159 | 2026-12-24 |  | [release](https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp/releases/tag/v0.2.8) |
+| [Mario Kart Arcade GP (OpenGP)](https://github.com/OpenGP-dev/OpenGP) ⚠️ | Arcade | 4.0 | 129 | 2026-12-23 |  | [release](https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.3) |
 | [Mario Kart DS (DS Kart Recompiled)](https://github.com/AlonsoTlol/DS-Kart-Recompiled) ⚠️ | DS | 4.0 | 94 | 2026-12-03 |  | [release](https://github.com/AlonsoTlol/DS-Kart-Recompiled/releases/tag/v1.1.2) |
 | [Mario Kart World (MKW-THWOMP)](https://github.com/STS78721/MKW-THWOMP) ⚠️ | switch2 | 4.0 | 163 | 2026-12-15 |  | [release](https://github.com/STS78721/MKW-THWOMP/releases/tag/0.4.0) |
 | [Mario Kart: Super Circuit (Mario Kart: Super Circuit Recompiled)](https://github.com/mstan/MarioKartSuperCircuitRecomp) ⚠️ | GBA | 4.0 | 94 | 2026-12-05 |  | [release](https://github.com/mstan/MarioKartSuperCircuitRecomp/releases/tag/v0.1.14) |
-| [Mario Party (Mario Party: Recompiled)](https://github.com/n64hub/mario-party-recomp) ⚠️ | N64 | 4.0 | 56 | 2026-12-23 |  | [release](https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.110) |
-| [Mario Party 2 (Mario Party 2: Recompiled)](https://github.com/n64hub/mario-party-2-recomp) ⚠️ | N64 | 4.0 | 40 | 2026-12-23 |  | [release](https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.105) |
-| [Mario Party 3 (Mario Party 3: Recompiled)](https://github.com/n64hub/mario-party-3-recomp) ⚠️ | N64 | 4.0 | 40 | 2026-12-23 |  | [release](https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.127) |
+| [Mario Party (Mario Party: Recompiled)](https://github.com/n64hub/mario-party-recomp) ⚠️ | N64 | 4.0 | 57 | 2026-12-23 |  | [release](https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.114) |
+| [Mario Party 2 (Mario Party 2: Recompiled)](https://github.com/n64hub/mario-party-2-recomp) ⚠️ | N64 | 4.0 | 41 | 2026-12-23 |  | [release](https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.110) |
+| [Mario Party 3 (Mario Party 3: Recompiled)](https://github.com/n64hub/mario-party-3-recomp) ⚠️ | N64 | 4.0 | 41 | 2026-12-23 |  | [release](https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.132) |
 | [Mario Strikers: Battle League (strikers-recomp)](https://github.com/MTG9T4/strikers-recomp) | Switch | 4.0 | 28 | 2026-12-17 |  | [release](https://github.com/MTG9T4/strikers-recomp/releases/tag/v0.3.0) |
 | [Max Payne 3 (Max Payne 3 RePrescribed)](https://github.com/ChaosTheory1075/mp3-ps5) | Xbox 360 | 4.0 | 22 | 2026-11-01 |  | [release](https://github.com/ChaosTheory1075/mp3-ps5/releases/tag/1.0.5) |
 | [MechAssault 2: Lone Wolf (MechAssault 2 PC Recomp)](https://github.com/Mazillion/MechAssault2-PC-Recomp) | Xbox | 4.0 | 28 | 2026-12-14 |  | [release](https://github.com/Mazillion/MechAssault2-PC-Recomp/releases/tag/v1.2.7) |
@@ -835,71 +840,69 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Mega Man X5 (MegaManX5Recomp)](https://github.com/mstan/MegaManX5Recomp) ⚠️ | PS1 | 4.0 | 72 | 2026-12-08 |  | [release](https://github.com/mstan/MegaManX5Recomp/releases/tag/v1.0.4) |
 | [Mega Man X6](https://github.com/mstan/MegaManX6Recomp) ⚠️ | PS1 | 4.0 | 93 | 2026-12-08 |  | [release](https://github.com/mstan/MegaManX6Recomp/releases/tag/v1.2.0) |
 | [Mega Man Zero (MegaManZeroRecomp)](https://github.com/mstan/MegaManZeroRecomp) ⚠️ | GBA | 4.0 | 30 | 2026-12-05 |  | [release](https://github.com/mstan/MegaManZeroRecomp/releases/tag/v0.0.14) |
-| [MekHQ](https://github.com/MegaMek/mekhq) ⚠️ | PC | 4.0 | 174 | 2026-12-21 |  | [release](https://github.com/MegaMek/mekhq/releases/tag/v0.51.01.16) |
+| [MekHQ](https://github.com/MegaMek/mekhq) ⚠️ | PC | 4.0 | 174 | 2026-12-24 |  | [release](https://github.com/MegaMek/mekhq/releases/tag/v0.51.01.17) |
 | [Metal Gear Solid (metal-gear-solid-recomp)](https://github.com/alexbeavs-ps1-ports/metal-gear-solid-recomp) ⚠️ | PS1 | 4.0 | 49 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/metal-gear-solid-recomp/releases/tag/v0.1.5) |
 | [Metroid (MetroidNESRecomp)](https://github.com/mstan/MetroidNESRecomp) ⚠️ | NES | 4.0 | 34 | 2026-12-02 |  | [release](https://github.com/mstan/MetroidNESRecomp/releases/tag/v0.2.7) |
 | [Metroid II: Return of Samus (SR388 Recharted)](https://github.com/Mysterion3201/SR388-Recharted) | Game Boy | 4.0 | 22 | 2026-12-13 |  | [release](https://github.com/Mysterion3201/SR388-Recharted/releases/tag/1.06) |
-| [Metroid Prime 4: Beyond (Metroid Prime 4 PC Recomp)](https://github.com/jaigner-hub/metroid-prime-4-recomp) ⚠️ | Switch | 4.0 | 70 | 2026-11-16 |  | [release](https://github.com/jaigner-hub/metroid-prime-4-recomp/releases/tag/v0.4.23) |
-| [Metropolis Street Racer (MetropolisStreetRacer--QilinRecomp)](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp) | Dreamcast | 4.0 | 14 | 2026-12-22 |  | [release](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/tag/v0.14.4) |
-| [Midtown Madness 3 (Midtown Madness 3 Recomp)](https://github.com/lakshya16157/midtown-madness-3-PC-Native) ⚠️ | og xbox | 4.0 | 129 | 2026-12-21 |  | [release](https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/tag/v2.8.11) |
+| [Metroid Prime 4: Beyond (Metroid Prime 4 PC Recomp)](https://github.com/jaigner-hub/metroid-prime-4-recomp) ⚠️ | Switch | 4.0 | 72 | 2026-11-16 |  | [release](https://github.com/jaigner-hub/metroid-prime-4-recomp/releases/tag/v0.4.23) |
+| [Metropolis Street Racer (MetropolisStreetRacer--QilinRecomp)](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp) | Dreamcast | 4.0 | 14 | 2026-12-24 |  | [release](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/tag/v0.14.4) |
+| [Midtown Madness 3 (Midtown Madness 3 Recomp)](https://github.com/lakshya16157/midtown-madness-3-PC-Native) ⚠️ | og xbox | 4.0 | 130 | 2026-12-21 |  | [release](https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/tag/v2.8.11) |
 | [Mischief Makers (trouble-makers-pc-recomp)](https://github.com/ThiagoLira/trouble-makers-pc-recomp) ⚠️ | N64 | 4.0 | 111 | 2026-10-05 |  |  |
 | [Monster Hunter 3 Ultimate (Cha-Cha)](https://github.com/BoyClinton/Cha-Cha) ⚠️ | Wii U | 4.0 | 99 | 2026-12-18 |  | [release](https://github.com/BoyClinton/Cha-Cha/releases/tag/v0.2.1) |
-| [Monster Hunter Freedom Unite (MHForever)](https://github.com/Mango77x/MHForever) ⚠️ | PSP | 4.0 | 133 | 2026-12-23 |  | [release](https://github.com/Mango77x/MHForever/releases/tag/v0.19.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xbv3o9/ "u/Mango420x · 103 upvotes · 22 comments") |
+| [Monster Hunter Freedom Unite (MHForever)](https://github.com/Mango77x/MHForever) ⚠️ | PSP | 4.0 | 134 | 2026-12-23 |  | [release](https://github.com/Mango77x/MHForever/releases/tag/v0.20.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xbv3o9/ "u/Mango420x · 103 upvotes · 22 comments") |
 | [Mortal Kombat: Shaolin Monks (Shaolin Monks NX)](https://github.com/Thorhax/ShaolinMonks-NX) | PS2 | 4.0 | 21 | 2026-11-22 |  | [release](https://github.com/Thorhax/ShaolinMonks-NX/releases/tag/v0.5.0) |
 | [MOTHER 3 (MOTHER 3 Recomp)](https://github.com/josiahg2502-glitch/Mother3Recomp) ⚠️ | GBA | 4.0 | 141 | 2026-10-28 |  | [release](https://github.com/josiahg2502-glitch/Mother3Recomp/releases/tag/v1.0.8) |
 | [Mushihimesama Futari (futari_recomp)](https://github.com/springah/futari_recomp) | Arcade | 4.0 | 17 | 2026-12-19 |  | [release](https://github.com/springah/futari_recomp/releases/tag/v1.5.15) |
 | [Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst](https://github.com/Masterllgod/naruto-storm-3-full-burst-port-nativo) ⚠️ | Xbox 360 | 4.0 | 121 | 2026-11-03 |  | [release](https://github.com/Masterllgod/naruto-storm-3-full-burst-port-nativo/releases/tag/v0.6.16) |
 | [NBA Street V3](https://github.com/recomp-code/street-recomp-v3) ⚠️ | GameCube | 4.0 | 42 | 2026-10-23 |  | [release](https://github.com/recomp-code/street-recomp-v3/releases/tag/v1.4.1) |
-| [Need for Speed III: Hot Pursuit (NFS III: Hot Pursuit — Android)](https://github.com/ZloiKILLER/nfs3recompiled-android) ⚠️ | Mobile | 4.0 | 77 | 2026-12-22 |  | [release](https://github.com/ZloiKILLER/nfs3recompiled-android/releases/tag/v0.89) |
-| [Need for Speed III: Hot Pursuit (NFS3)](https://github.com/Buyukcaglar/NFS3) ⚠️ | PC | 4.0 | 97 | 2026-12-22 |  | [release](https://github.com/Buyukcaglar/NFS3/releases/tag/v1.3.8) |
-| [Need for Speed: Carbon (NFS Carbon Native)](https://github.com/elforeign/nfs-carbon-mac) | PC | 4.0 | 12 | 2026-12-12 |  | [release](https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.8.0) |
+| [Need for Speed III: Hot Pursuit (NFS III: Hot Pursuit — Android)](https://github.com/ZloiKILLER/nfs3recompiled-android) ⚠️ | Mobile | 4.0 | 77 | 2026-12-24 |  | [release](https://github.com/ZloiKILLER/nfs3recompiled-android/releases/tag/v0.90) |
+| [Need for Speed III: Hot Pursuit (NFS3)](https://github.com/Buyukcaglar/NFS3) ⚠️ | PC | 4.0 | 98 | 2026-12-22 |  | [release](https://github.com/Buyukcaglar/NFS3/releases/tag/v1.3.8) |
+| [Need for Speed: Carbon (NFS Carbon Native)](https://github.com/elforeign/nfs-carbon-mac) | PC | 4.0 | 12 | 2026-12-23 |  | [release](https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.8.2) |
 | [Need for Speed: Carbon (nfs-carbon-mac)](https://github.com/vasist15-source/nfs-carbon-mac) ⚠️ | PC | 4.0 | 48 | 2026-12-05 |  | [release](https://github.com/vasist15-source/nfs-carbon-mac/releases/tag/v1.1.0) |
 | [Need for Speed: High Stakes (nfs4-recomp)](https://github.com/mayhemdotcpp/nfs4-recomp) | PS1 | 4.0 | 11 | 2026-10-23 |  | [release](https://github.com/mayhemdotcpp/nfs4-recomp/releases/tag/v0.1.4) |
 | [Need for Speed: Most Wanted (Need for Speed Most Wanted Mac)](https://github.com/elforeign/nfs-most-wanted-mac) ⚠️ | PC | 4.0 | 192 | 2026-12-22 |  | [release](https://github.com/elforeign/nfs-most-wanted-mac/releases/tag/v4.15.2) |
 | [Need for Speed: Porsche Unleashed (ReNFS5: Recomp Unleashed)](https://github.com/rzrbld/ReNFS5) | PC | 4.0 | 13 | 2026-11-13 |  | [release](https://github.com/rzrbld/ReNFS5/releases/tag/portmaster-v20261113-lan-fixes-alpha) |
 | [Need for Speed: Underground (reUndr)](https://github.com/bystritskiy/reUndr-ps5) | GameCube | 4.0 | 10 | 2026-11-26 |  | [release](https://github.com/bystritskiy/reUndr-ps5/releases/tag/01.003.000) |
-| [Neo Geo Launcher](https://github.com/vornoff/neogeo-launcher) ⚠️ | Arcade | 4.0 | 139 | 2026-12-22 |  | [release](https://github.com/vornoff/neogeo-launcher/releases/tag/v0.20.1) |
-| [New Pokémon Snap (Snap Recomp (New Poke Snap Switch Recomp))](https://github.com/finalpantasy/new-pokemon-snap-recomp) | Switch | 4.0 | 16 | 2026-12-10 |  | [release](https://github.com/finalpantasy/new-pokemon-snap-recomp/releases/tag/v1.5.0) |
+| [Neo Geo Launcher](https://github.com/vornoff/neogeo-launcher) ⚠️ | Arcade | 4.0 | 140 | 2026-12-23 |  | [release](https://github.com/vornoff/neogeo-launcher/releases/tag/v0.21) |
+| [New Pokémon Snap (Snap Recomp (New Poke Snap Switch Recomp))](https://github.com/finalpantasy/new-pokemon-snap-recomp) | Switch | 4.0 | 17 | 2026-12-10 |  | [release](https://github.com/finalpantasy/new-pokemon-snap-recomp/releases/tag/v1.5.0) |
 | [New Super Mario Bros. Wii (NSMBW NX (New Super Mario Bros. Wii for Nintendo Switch))](https://github.com/timschneeb/nsmbw-nx) | Wii | 4.0 | 21 | 2026-12-14 |  | [release](https://github.com/timschneeb/nsmbw-nx/releases/tag/v1.4.0) |
-| [New Super Mario Bros. Wii (NSMBWiicompiled)](https://github.com/ral1009/NSMBWiicompiled) ⚠️ | Wii | 4.0 | 196 | 2026-12-21 |  | [release](https://github.com/ral1009/NSMBWiicompiled/releases/tag/v0.4.0) |
 | [NFL Blitz 2000 (New Blitz 2027)](https://github.com/blitzrecomp/newblitz) | Arcade | 4.0 | 12 | 2026-12-18 |  | [release](https://github.com/blitzrecomp/newblitz/releases/tag/v1.1.1) |
 | [NHL 14 (bardown)](https://github.com/griby-man/bardown) | Xbox 360 | 4.0 | 10 | 2026-12-08 |  | [release](https://github.com/griby-man/bardown/releases/tag/v0.3.8) |
 | [NHL Legacy Edition (NHL Legacy Native)](https://github.com/csrpfivem/PS3NHLLegacyRecomp) | Xbox 360 | 4.0 | 27 | 2026-12-10 |  | [release](https://github.com/csrpfivem/PS3NHLLegacyRecomp/releases/tag/v1.0.7) |
 | [Nightmare Creatures II (nightmare-creatures-ii-recomp)](https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp) | PS1 | 4.0 | 19 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp/releases/tag/v0.1.4) |
 | [Ninja Gaiden II (openNG2)](https://github.com/KamiTK2/openNG2) ⚠️ | Xbox 360 | 4.0 | 34 | 2026-11-05 |  | [release](https://github.com/KamiTK2/openNG2/releases/tag/v1.1.0) |
-| [Ogre Battle 64: Person of Lordly Caliber](https://github.com/lfarroco/ogre-battle-64-recomp) ⚠️ | N64 | 4.0 | 107 | 2026-12-22 |  | [release](https://github.com/lfarroco/ogre-battle-64-recomp/releases/tag/v0.10.0) |
+| [Ogre Battle 64: Person of Lordly Caliber](https://github.com/lfarroco/ogre-battle-64-recomp) ⚠️ | N64 | 4.0 | 108 | 2026-12-22 |  | [release](https://github.com/lfarroco/ogre-battle-64-recomp/releases/tag/v0.10.0) |
 | [Onimusha: Warlords (Onimusha_Recomp)](https://github.com/TheBozos/Onimusha_Recomp) | PS2 | 4.0 | 11 | 2026-12-06 |  | [release](https://github.com/TheBozos/Onimusha_Recomp/releases/tag/v0.5.0) |
-| [ONScripter-EN](https://github.com/Galladite27/ONScripter-EN) | PC | 4.0 | 130 | 2026-01-26 |  | [release](https://github.com/Galladite27/ONScripter-EN/releases/tag/2025-06-08) |
-| [OpenSpideyPS1](https://github.com/GTTeancum/SpideyPS1recomp) ⚠️ | PS1 | 4.0 | 75 | 2026-11-25 |  | [release](https://github.com/GTTeancum/SpideyPS1recomp/releases/tag/sm2-v1.2) |
-| [Orbitals (Orbitals PS5-Port)](https://github.com/Cloudiny/orb-ps5-recomp) | Switch 2 | 4.0 | 24 | 2026-12-19 |  | [release](https://github.com/Cloudiny/orb-ps5-recomp/releases/tag/v0.3.1-ps5) |
-| [Orbitals (Starfall)](https://github.com/asomimlrxd/Starfall) | Switch 2 | 4.0 | 13 | 2026-12-22 |  | [release](https://github.com/asomimlrxd/Starfall/releases/tag/v0.2.0) |
+| [OpenSpideyPS1](https://github.com/GTTeancum/SpideyPS1recomp) ⚠️ | PS1 | 4.0 | 74 | 2026-11-25 |  | [release](https://github.com/GTTeancum/SpideyPS1recomp/releases/tag/sm2-v1.2) |
+| [Orbitals (Orbitals PS5-Port)](https://github.com/Cloudiny/orb-ps5-recomp) | Switch 2 | 4.0 | 25 | 2026-12-23 |  | [release](https://github.com/Cloudiny/orb-ps5-recomp/releases/tag/v0.3.1-ps5) |
+| [Orbitals (Starfall)](https://github.com/asomimlrxd/Starfall) | Switch 2 | 4.0 | 13 | 2026-12-23 |  | [release](https://github.com/asomimlrxd/Starfall/releases/tag/v0.2.1) |
 | [Outtrigger (8bitplus recompilation)](https://github.com/8bitplusUK/outtrigger-recomp) | Dreamcast | 4.0 | 10 | 2026-12-15 |  | [release](https://github.com/8bitplusUK/outtrigger-recomp/releases/tag/v1.1.2) |
 | [Pac-Man (NES)](https://github.com/Mr-Shizzy/PacManRecomp) | NES | 4.0 | 19 | 2026-10-06 |  | [release](https://github.com/Mr-Shizzy/PacManRecomp/releases/tag/v1.1.1) |
 | [Painkiller (Painkiller Black Edition for Android)](https://github.com/phys-winner/pc_decomp_pk) | PC | 4.0 | 11 | 2026-12-21 |  | [release](https://github.com/phys-winner/pc_decomp_pk/releases/tag/v1.0.3-release) |
 | [Panzer Dragoon Orta (Orta Recompiled)](https://github.com/almost-drowned-rat/Orta-Recompiled) | Xbox | 4.0 | 24 | 2026-12-21 |  | [release](https://github.com/almost-drowned-rat/Orta-Recompiled/releases/tag/v1.3.3) |
 | [Panzer Dragoon Orta (SeveerJ)](https://github.com/SeveerJ/Orta_PC_Recomp) ⚠️ | Xbox | 4.0 | 48 | 2026-11-06 |  | [release](https://github.com/SeveerJ/Orta_PC_Recomp/releases/tag/v0.8_Experimental) |
-| [Panzer Dragoon Orta (wootbeer)](https://github.com/wootbeer/ortarecomp) ⚠️ | Xbox | 4.0 | 103 | 2026-12-20 |  | [release](https://github.com/wootbeer/ortarecomp/releases/tag/v0.1.21) |
+| [Panzer Dragoon Orta (wootbeer)](https://github.com/wootbeer/ortarecomp) ⚠️ | Xbox | 4.0 | 105 | 2026-12-23 |  | [release](https://github.com/wootbeer/ortarecomp/releases/tag/v0.1.22) |
 | [Paper Mario: The Origami King (OrigamiKingRecomp)](https://github.com/WenVil/OrigamiKingRecomp) | Switch | 4.0 | 26 | 2026-12-08 |  | [release](https://github.com/WenVil/OrigamiKingRecomp/releases/tag/v0.1.0-beta.6) |
 | [Peggle 2 (Peggle 2 for Mac)](https://github.com/macprotips/peggle2-mac) | Xbox 360 | 4.0 | 13 | 2026-11-13 |  |  |
-| [Perfect Dark (Perfect Dark XBLA PC Recomp)](https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp) ⚠️ | N64 | 4.0 | 75 | 2026-12-20 |  | [release](https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp/releases/tag/v0.9.3a) |
+| [Perfect Dark (Perfect Dark XBLA PC Recomp)](https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp) ⚠️ | N64 | 4.0 | 75 | 2026-12-24 |  | [release](https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp/releases/tag/v0.9.3b) |
 | [Phantasy Star Online Episode 3 C.A.R.D. Revolution (Caelum)](https://github.com/theanine3D/Caelum) | GameCube | 4.0 | 11 | 2026-12-16 |  | [release](https://github.com/theanine3D/Caelum/releases/tag/v1.1.1) |
 | [Phantasy Star Zero (Phantasy Star Zero Recompiled)](https://github.com/kion-dgl/psz-decomp) | DS | 4.0 | 17 | 2026-12-22 |  | [release](https://github.com/kion-dgl/psz-decomp/releases/tag/v0.9.4) |
-| [Pokemon Emerald (EmeraldRecomp)](https://github.com/mstan/EmeraldRecomp) ⚠️ | GBA | 4.0 | 73 | 2026-12-05 |  | [release](https://github.com/mstan/EmeraldRecomp/releases/tag/v0.1.9) |
-| [Pokemon FireRed (FireRedLeafGreenRecomp)](https://github.com/mstan/FireRedLeafGreenRecomp) ⚠️ | GBA | 4.0 | 44 | 2026-12-05 |  | [release](https://github.com/mstan/FireRedLeafGreenRecomp/releases/tag/v0.0.9) |
-| [Pokemon Scarlet & Violet (KarPur)](https://github.com/Grunttanamo/KarPur) ⚠️ | Switch | 4.0 | 121 | 2026-12-05 |  | [release](https://github.com/Grunttanamo/KarPur/releases/tag/v0.4.6.10) |
+| [Pokemon Emerald (EmeraldRecomp)](https://github.com/mstan/EmeraldRecomp) ⚠️ | GBA | 4.0 | 74 | 2026-12-05 |  | [release](https://github.com/mstan/EmeraldRecomp/releases/tag/v0.1.9) |
+| [Pokemon FireRed (FireRedLeafGreenRecomp)](https://github.com/mstan/FireRedLeafGreenRecomp) ⚠️ | GBA | 4.0 | 45 | 2026-12-05 |  | [release](https://github.com/mstan/FireRedLeafGreenRecomp/releases/tag/v0.0.9) |
+| [Pokemon Scarlet & Violet (KarPur)](https://github.com/Grunttanamo/KarPur) ⚠️ | Switch | 4.0 | 122 | 2026-12-05 |  | [release](https://github.com/Grunttanamo/KarPur/releases/tag/v0.4.6.10) |
 | [Pokemon Snap](https://github.com/JackandBeans/Snap64Recomp) ⚠️ | N64 | 4.0 | 152 | 2026-11-30 |  | [release](https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9) |
-| [Pokémon FireRed and LeafGreen (PokeRecomp)](https://github.com/sonsegajp/PokeRecomp) | GBA | 4.0 | 18 | 2026-10-14 |  | [release](https://github.com/sonsegajp/PokeRecomp/releases/tag/v2.1.3) |
-| [Pokémon HeartGold and SoulSilver (ssrecomp)](https://github.com/ClickingMaster/ssrecomp) ⚠️ | DS | 4.0 | 152 | 2026-10-22 |  | [release](https://github.com/ClickingMaster/ssrecomp/releases/tag/v0.4.2) |
-| [Pokémon Pokopia (Pokopia PS5)](https://github.com/CallMeBrado/Pokopia-PS5-Recomp) | Switch 2 | 4.0 | 12 | 2026-12-23 |  | [release](https://github.com/CallMeBrado/Pokopia-PS5-Recomp/releases/tag/v1.5.1) |
-| [Pokémon Ruby and Sapphire (RubySapphireRecomp)](https://github.com/mstan/RubySapphireRecomp) ⚠️ | GBA | 4.0 | 32 | 2026-12-05 |  | [release](https://github.com/mstan/RubySapphireRecomp/releases/tag/v0.0.12) |
-| [Pokémon Scarlet and Violet (Tera Recomp)](https://github.com/tukidev-lgtm/Tera-recomp) ⚠️ | Switch | 4.0 | 97 | 2026-11-27 |  | [release](https://github.com/tukidev-lgtm/Tera-recomp/releases/tag/v0.5.1) |
+| [Pokémon FireRed and LeafGreen (PokeRecomp)](https://github.com/sonsegajp/PokeRecomp) | GBA | 4.0 | 19 | 2026-10-14 |  | [release](https://github.com/sonsegajp/PokeRecomp/releases/tag/v2.1.3) |
+| [Pokémon HeartGold and SoulSilver (ssrecomp)](https://github.com/ClickingMaster/ssrecomp) ⚠️ | DS | 4.0 | 153 | 2026-10-22 |  | [release](https://github.com/ClickingMaster/ssrecomp/releases/tag/v0.4.2) |
+| [Pokémon Pokopia (Pokopia PS5)](https://github.com/CallMeBrado/Pokopia-PS5-Recomp) | Switch 2 | 4.0 | 12 | 2026-12-23 |  | [release](https://github.com/CallMeBrado/Pokopia-PS5-Recomp/releases/tag/v1.5.2) |
+| [Pokémon Ruby and Sapphire (RubySapphireRecomp)](https://github.com/mstan/RubySapphireRecomp) ⚠️ | GBA | 4.0 | 34 | 2026-12-05 |  | [release](https://github.com/mstan/RubySapphireRecomp/releases/tag/v0.0.12) |
+| [Pokémon Scarlet and Violet (Tera Recomp)](https://github.com/tukidev-lgtm/Tera-recomp) ⚠️ | Switch | 4.0 | 98 | 2026-11-27 |  | [release](https://github.com/tukidev-lgtm/Tera-recomp/releases/tag/v0.5.1) |
 | [Pokémon Snap (SnapPad)](https://github.com/chrissotraidis/snappad) | N64 | 4.0 | 13 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/snappad/releases/tag/v0.2.5) |
 | [Pokémon Stadium](https://github.com/chrissotraidis/annepad) | N64 | 4.0 | 28 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/annepad/releases/tag/v0.2.6) |
-| [Pokémon Sword and Shield (SwSh Recomp)](https://github.com/voerasdotcom/swsh-recomp) | Switch | 4.0 | 21 | 2026-11-08 |  | [release](https://github.com/voerasdotcom/swsh-recomp/releases/tag/1.0.1) |
+| [Pokémon Sword and Shield (SwSh Recomp)](https://github.com/voerasdotcom/swsh-recomp) | Switch | 4.0 | 22 | 2026-11-08 |  | [release](https://github.com/voerasdotcom/swsh-recomp/releases/tag/1.0.1) |
 | [Pokémon Yellow (PokemonYellowRecomp)](https://github.com/mstan/PokemonYellowRecomp) | Game Boy | 4.0 | 11 | 2026-12-13 |  | [release](https://github.com/mstan/PokemonYellowRecomp/releases/tag/v0.1.0) |
 | [PokéPark 2: Wonders Beyond (WondersBeyondRecomp)](https://github.com/eliasm4r/WondersBeyondRecomp) ⚠️ | Wii | 4.0 | 35 | 2026-12-22 |  | [release](https://github.com/eliasm4r/WondersBeyondRecomp/releases/tag/v0.8.2-alpha) |
 | [Populous: The Beginning (OpenPopTB-MacOS)](https://github.com/iagodemacedo/OpenPopTB-MacOS) | PC | 4.0 | 17 | 2026-10-21 |  | [release](https://github.com/iagodemacedo/OpenPopTB-MacOS/releases/tag/v0.2.1) |
-| [Portal 2 (portal2-recomp)](https://github.com/kanapitsas/source-recomp) ⚠️ | PC | 4.0 | 178 | 2026-12-22 |  | [release](https://github.com/kanapitsas/source-recomp/releases/tag/v0.5.2) · [reddit](https://www.reddit.com/r/decomps/comments/1xgoc5n/ "u/kanapitsas · 25 upvotes · 1 comments") |
+| [Portal 2 (portal2-recomp)](https://github.com/kanapitsas/source-recomp) ⚠️ | PC | 4.0 | 179 | 2026-12-22 |  | [release](https://github.com/kanapitsas/source-recomp/releases/tag/v0.5.2) · [reddit](https://www.reddit.com/r/decomps/comments/1xgoc5n/ "u/kanapitsas · 25 upvotes · 1 comments") |
 | [Predator: Concrete Jungle (Concrete Jungle PC)](https://github.com/Adolini1715/Concrete-Jungle-PC) ⚠️ | og xbox | 4.0 | 60 | 2026-11-25 |  | [release](https://github.com/Adolini1715/Concrete-Jungle-PC/releases/tag/v0.2.3) |
 | [Prince of Persia: The Sands of Time (reSOT)](https://github.com/FulGerNet/rePOP) ⚠️ | Xbox | 4.0 | 147 | 2026-11-03 |  | [release](https://github.com/FulGerNet/rePOP/releases/tag/reSOTv0.5.0) |
 | [Prince of Persia: The Two Thrones (pop-t2t-android)](https://github.com/Cleverdee/pop-t2t-android) | PC | 4.0 | 18 | 2026-11-21 |  | [release](https://github.com/Cleverdee/pop-t2t-android/releases/tag/v0.1.8) |
@@ -909,22 +912,21 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Project Gotham Racing 3 (PGR3-ReGPU recomp)](https://github.com/braaap-stututu/PGR3-ReGPU-recomp) | Xbox 360 | 4.0 | 18 | 2026-12-14 |  |  |
 | [RalliSport Challenge 2 (RalliSport Challenge 2 static recompilation)](https://github.com/Mortify7612/RallisportChallenge2-decomp) ⚠️ | Xbox | 4.0 | 102 | 2026-10-28 |  | [release](https://github.com/Mortify7612/RallisportChallenge2-decomp/releases/tag/v0.7.0) |
 | [Ratchet & Clank (Ratchet-and-Clank-Recomp)](https://github.com/MarcPique/Ratchet-and-Clank-Recomp) | PS2 | 4.0 | 16 | 2026-10-18 |  | [release](https://github.com/MarcPique/Ratchet-and-Clank-Recomp/releases/tag/v1.3.0-hotfix-windows) |
-| [Raw Danger! (rawdanger-recomp (Raw Danger! PC))](https://github.com/rams95blue/rawdanger-recomp) | PS2 | 4.0 | 12 | 2026-12-22 |  | [release](https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.29) |
+| [Raw Danger! (rawdanger-recomp (Raw Danger! PC))](https://github.com/rams95blue/rawdanger-recomp) | PS2 | 4.0 | 12 | 2026-12-24 |  | [release](https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.29) |
 | [Rayman 2: The Great Escape (n64hub)](https://github.com/n64hub/rayman-2-recomp) | N64 | 4.0 | 16 | 2026-12-11 |  | [release](https://github.com/n64hub/rayman-2-recomp/releases/tag/v0.1.23) |
 | [Resident Evil 3: Nemesis (re3-recomp)](https://github.com/RetroWave64/re3-recomp) | PS1 | 4.0 | 13 | 2026-12-18 |  | [release](https://github.com/RetroWave64/re3-recomp/releases/tag/v1.4.1) |
 | [Resident Evil Gaiden (regaiden-recomp)](https://github.com/sergiomanzur/regaiden-recomp) ⚠️ | Game Boy Color | 4.0 | 70 | 2026-11-07 |  | [release](https://github.com/sergiomanzur/regaiden-recomp/releases/tag/v0.4.2) |
-| [Resistance 2 (miroslavdanutalexandru-alt)](https://github.com/miroslavdanutalexandru-alt/Resistance2Port) ⚠️ | PS3 | 4.0 | 104 | 2026-12-17 |  | [release](https://github.com/miroslavdanutalexandru-alt/Resistance2Port/releases/tag/v0.4.3-beta) |
-| [Resistance: Fall of Man (miroslavdanutalexandru-alt)](https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp) ⚠️ | PS3 | 4.0 | 180 | 2026-12-17 |  | [release](https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp/releases/tag/v0.4.4-beta) |
-| [Rhythm Heaven Fever (RhythmHeavenFever--QilinRecomp)](https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp) | Wii | 4.0 | 11 | 2026-12-23 |  | [release](https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp/releases/tag/v0.22.8) |
+| [Resistance 2 (miroslavdanutalexandru-alt)](https://github.com/miroslavdanutalexandru-alt/Resistance2Port) ⚠️ | PS3 | 4.0 | 103 | 2026-12-17 |  | [release](https://github.com/miroslavdanutalexandru-alt/Resistance2Port/releases/tag/v0.4.3-beta) |
+| [Resistance: Fall of Man (miroslavdanutalexandru-alt)](https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp) ⚠️ | PS3 | 4.0 | 179 | 2026-12-17 |  | [release](https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp/releases/tag/v0.4.4-beta) |
 | [Ridge Racer (PSP) (Ridge-Racer-PSP-Static-Recomp)](https://github.com/SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp) ⚠️ | PSP | 4.0 | 44 | 2026-11-10 |  | [release](https://github.com/SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp/releases/tag/beta1.4) · [reddit](https://www.reddit.com/r/decomps/comments/1xgd3hi/ "u/GarfieldOdie69 · 25 upvotes · 12 comments") |
 | [Ridge Racer 6 (RidgeRacer6-Recompilation)](https://github.com/Sirhalo23/RidgeRacer6-Recompilation) ⚠️ | Xbox 360 | 4.0 | 138 | 2026-10-11 |  | [release](https://github.com/Sirhalo23/RidgeRacer6-Recompilation/releases/tag/v0.1.5) |
 | [Ridge Racer 6 (rr6-nx)](https://github.com/ChanseyIsTheBest/rr6-nx) | Xbox 360 | 4.0 | 17 | 2026-12-02 |  | [release](https://github.com/ChanseyIsTheBest/rr6-nx/releases/tag/v1.0.3.1) |
-| [Ridge Racer 7 (RidgeRacer7--QilinRecomp)](https://github.com/Qilin1066/RidgeRacer7--QilinRecomp) | PS3 | 4.0 | 25 | 2026-12-22 |  | [release](https://github.com/Qilin1066/RidgeRacer7--QilinRecomp/releases/tag/v0.17.7) |
-| [Road Rash 64](https://github.com/linkssy2/RoadRash64Recompiled) ⚠️ | N64 | 4.0 | 115 | 2026-12-20 |  | [release](https://github.com/linkssy2/RoadRash64Recompiled/releases/tag/v1.5.2) |
+| [Ridge Racer 7 (RidgeRacer7--QilinRecomp)](https://github.com/Qilin1066/RidgeRacer7--QilinRecomp) | PS3 | 4.0 | 27 | 2026-12-24 |  | [release](https://github.com/Qilin1066/RidgeRacer7--QilinRecomp/releases/tag/v0.17.7) |
+| [Road Rash 64](https://github.com/linkssy2/RoadRash64Recompiled) ⚠️ | N64 | 4.0 | 114 | 2026-12-20 |  | [release](https://github.com/linkssy2/RoadRash64Recompiled/releases/tag/v1.5.2) |
 | [Road Trip Adventure (RoadTripAdventure-recomp)](https://github.com/silentsudin/RoadTripAdventure-recomp) ⚠️ | PS2 | 4.0 | 34 | 2026-10-11 |  | [release](https://github.com/silentsudin/RoadTripAdventure-recomp/releases/tag/v0.2.3) |
 | [Rock Band (Rock Band Recomp)](https://github.com/kelvin-quida/rock-band-recomp) | Xbox 360 | 4.0 | 29 | 2026-12-14 |  | [release](https://github.com/kelvin-quida/rock-band-recomp/releases/tag/v0.7.0) |
 | [Rogue Galaxy (Rogue Galaxy Recompiled)](https://github.com/victor-takai/rogue-galaxy-recomp) ⚠️ | PS2 | 4.0 | 118 | 2026-12-23 |  |  |
-| [Rugrats: Search for Reptar (Rugrats: Search for Reptar native PC port)](https://github.com/wbalmung/Rugrats-Search-for-Reptar-Recomp) | PS1 | 4.0 | 13 | 2026-12-23 |  |  |
+| [Rugrats: Search for Reptar (Rugrats: Search for Reptar native PC port)](https://github.com/wbalmung/Rugrats-Search-for-Reptar-Recomp) | PS1 | 4.0 | 13 | 2026-12-24 |  |  |
 | [Rush 2: Extreme Racing USA (rush2recompiled)](https://github.com/bryantmh/rush2recompiled) ⚠️ | N64 | 4.0 | 83 | 2026-12-11 |  | [release](https://github.com/bryantmh/rush2recompiled/releases/tag/v1.0.65) |
 | [Saw II: Flesh & Blood](https://github.com/Matt-code-d/Saw2Recomp) | Xbox 360 | 4.0 | 23 | 2026-11-04 |  | [release](https://github.com/Matt-code-d/Saw2Recomp/releases/tag/v0.1.10) |
 | [Scarface: The World Is Yours (LittleRecomp)](https://github.com/erickgxbriel/littlerecomp) | Mobile | 4.0 | 13 | 2026-12-13 |  |  |
@@ -933,121 +935,121 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Shinobido: Way of the Ninja (Shinobido_WOTN_Recomp)](https://github.com/TheBozos/Shinobido_WOTN_Recomp) | PS2 | 4.0 | 21 | 2026-12-21 |  | [release](https://github.com/TheBozos/Shinobido_WOTN_Recomp/releases/tag/v0.1.11) |
 | [Silent Hill 3 (sh3-nx, Switch)](https://github.com/cutarev/sh3-nx) ⚠️ | PC | 4.0 | 49 | 2026-10-22 |  | [release](https://github.com/cutarev/sh3-nx/releases/tag/v0.06) · [reddit](https://www.reddit.com/r/decomps/comments/1x18i88/ "u/DiscordFul · 308 upvotes · 31 comments") |
 | [Silent Hill 3 (Silent Hill 3 Quest VR)](https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR) | PS2 | 4.0 | 20 | 2026-12-18 |  | [release](https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.18) |
-| [Silent Hill 4: The Room (Silent Hill 4: The Room PC (sh4-pc))](https://github.com/phoenixd123/sh4-pc) | PC | 4.0 | 13 | 2026-12-19 |  | [release](https://github.com/phoenixd123/sh4-pc/releases/tag/v0.6.0) |
+| [Silent Hill 4: The Room (Silent Hill 4: The Room PC (sh4-pc))](https://github.com/phoenixd123/sh4-pc) | PC | 4.0 | 14 | 2026-12-23 |  | [release](https://github.com/phoenixd123/sh4-pc/releases/tag/v0.7.0) |
 | [Silent Hill: Downpour (DownpourRecomp)](https://github.com/LittleBitUA/DownpourRecomp) ⚠️ | Xbox 360 | 4.0 | 385 | 2026-09-02 |  | [release](https://github.com/LittleBitUA/DownpourRecomp/releases/tag/v1.1.8) |
 | [Sin and Punishment (SnP Recompiled)](https://github.com/wootbeer/snprecomp) ⚠️ | N64 | 4.0 | 116 | 2026-12-11 |  | [release](https://github.com/wootbeer/snprecomp/releases/tag/0.2.13) · [reddit](https://www.reddit.com/r/decomps/comments/1xc531r/ "u/DarkDigital · 52 upvotes · 24 comments") |
-| [Skylanders: Spyro's Adventure (SSARecomp)](https://github.com/tsapZ/SSARecomp) | Xbox 360 | 4.0 | 11 | 2026-12-22 |  |  |
+| [Skylanders: Spyro's Adventure (SSARecomp)](https://github.com/tsapZ/SSARecomp) | Xbox 360 | 4.0 | 11 | 2026-12-24 |  |  |
 | [Snatcher (Snatcher Recomp (MegaCD-Recomp))](https://github.com/aitorcachero/Snatcher-Recomp) | PC-98/PC-88 | 4.0 | 12 | 2026-11-09 |  | [release](https://github.com/aitorcachero/Snatcher-Recomp/releases/tag/v1.0.6) |
 | [Snoopy Flying Ace](https://github.com/BTr-RJ/RedBaron_Recomp) | Xbox 360 | 4.0 | 19 | 2026-11-15 |  | [release](https://github.com/BTr-RJ/RedBaron_Recomp/releases/tag/v0.30) |
-| [Sonic 3 & Knuckles (Sonic3AndKnucklesRecomp)](https://github.com/mstan/Sonic3AndKnucklesRecomp) ⚠️ | Genesis | 4.0 | 41 | 2026-12-17 |  | [release](https://github.com/mstan/Sonic3AndKnucklesRecomp/releases/tag/v0.8.24) |
-| [Sonic Free Riders (Free Riders Recompiled)](https://github.com/YuutaTsubasa/Free-Riders-Recompiled) ⚠️ | Xbox 360 | 4.0 | 143 | 2026-12-23 |  | [release](https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.82) |
-| [Sonic Heroes (HeroesRecomp)](https://github.com/projectarchangelrecomped/RecompHeroes) ⚠️ | GameCube | 4.0 | 98 | 2026-12-22 |  | [release](https://github.com/projectarchangelrecomped/RecompHeroes/releases/tag/v0.9.83) |
-| [Sonic the Hedgehog (2006) (MarathonRecomp-Android)](https://github.com/SansNope/MarathonRecomp-Android) ⚠️ | Mobile | 4.0 | 33 | 2026-12-12 |  | [release](https://github.com/SansNope/MarathonRecomp-Android/releases/tag/v0.3.8) |
-| [Sonic the Hedgehog (SonicTheHedgehogRecomp)](https://github.com/mstan/SonicTheHedgehogRecomp) ⚠️ | Genesis | 4.0 | 36 | 2026-12-17 |  | [release](https://github.com/mstan/SonicTheHedgehogRecomp/releases/tag/v1.2.5) |
-| [Sonic the Hedgehog 2 (SonicTheHedgehog2Recomp)](https://github.com/mstan/SonicTheHedgehog2Recomp) ⚠️ | Genesis | 4.0 | 49 | 2026-12-17 |  | [release](https://github.com/mstan/SonicTheHedgehog2Recomp/releases/tag/v1.2.9) |
+| [Sonic 3 & Knuckles (Sonic3AndKnucklesRecomp)](https://github.com/mstan/Sonic3AndKnucklesRecomp) ⚠️ | Genesis | 4.0 | 41 | 2026-12-23 |  | [release](https://github.com/mstan/Sonic3AndKnucklesRecomp/releases/tag/v0.9.0) |
+| [Sonic Free Riders (Free Riders Recompiled)](https://github.com/YuutaTsubasa/Free-Riders-Recompiled) ⚠️ | Xbox 360 | 4.0 | 144 | 2026-12-24 |  | [release](https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.83) |
+| [Sonic Heroes (HeroesRecomp)](https://github.com/projectarchangelrecomped/RecompHeroes) ⚠️ | GameCube | 4.0 | 99 | 2026-12-22 |  | [release](https://github.com/projectarchangelrecomped/RecompHeroes/releases/tag/v0.9.83) |
+| [Sonic Riders: Zero Gravity (SRGZ-PC)](https://github.com/TheFunHero/SRGZ-PC) | Wii | 4.0 | 13 | 2026-12-03 |  | [release](https://github.com/TheFunHero/SRGZ-PC/releases/tag/v1.4.0) |
+| [Sonic the Hedgehog (2006) (MarathonRecomp-Android)](https://github.com/SansNope/MarathonRecomp-Android) ⚠️ | Mobile | 4.0 | 35 | 2026-12-12 |  | [release](https://github.com/SansNope/MarathonRecomp-Android/releases/tag/v0.3.8) |
+| [Sonic the Hedgehog (SonicTheHedgehogRecomp)](https://github.com/mstan/SonicTheHedgehogRecomp) ⚠️ | Genesis | 4.0 | 36 | 2026-12-23 |  | [release](https://github.com/mstan/SonicTheHedgehogRecomp/releases/tag/v1.3.0) |
+| [Sonic the Hedgehog 2 (SonicTheHedgehog2Recomp)](https://github.com/mstan/SonicTheHedgehog2Recomp) ⚠️ | Genesis | 4.0 | 50 | 2026-12-23 |  | [release](https://github.com/mstan/SonicTheHedgehog2Recomp/releases/tag/v1.3.1) |
 | [Sonic the Hedgehog 4: Episode I (Sonic 4 Recomp)](https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled) | Multi | 4.0 | 12 | 2026-12-21 |  |  |
-| [Soul Sacrifice Delta](https://github.com/vita-recomps/ss-delta) ⚠️ | PS Vita | 4.0 | 128 | 2026-12-22 |  | [release](https://github.com/vita-recomps/ss-delta/releases/tag/v0.9.0) |
+| [Soul Sacrifice Delta](https://github.com/vita-recomps/ss-delta) ⚠️ | PS Vita | 4.0 | 129 | 2026-12-22 |  | [release](https://github.com/vita-recomps/ss-delta/releases/tag/v0.9.0) |
 | [Soulcalibur (Voldorium)](https://github.com/enrique363/voldorium) ⚠️ | Arcade | 4.0 | 118 | 2026-12-18 |  | [release](https://github.com/enrique363/voldorium/releases/tag/v1.2.6) |
 | [Soulcalibur V (SCV Online)](https://github.com/Jstackzz/scv-recomp) | Xbox 360 | 4.0 | 17 | 2026-11-26 |  | [release](https://github.com/Jstackzz/scv-recomp/releases/tag/v0.1.8) |
 | [Space Station Silicon Valley (Space Station Silicon Valley: Recompiled)](https://github.com/Cellenseres/SSSV_Recomp) | N64 | 4.0 | 112 | 2026-04-26 |  | [release](https://github.com/Cellenseres/SSSV_Recomp/releases/tag/v0.2.0) |
 | [Spider-Man 2 (Spider-Man 2 (Xbox) for Nintendo Switch)](https://github.com/SantiBros/SpiderMan2-2004-NX) | PS2 | 4.0 | 26 | 2026-12-15 |  | [release](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/tag/v0.5.1) |
 | [Spider-Man 2: Enter Electro (spider-man-2-enter-electro-recomp)](https://github.com/alexbeavs-ps1-ports/spider-man-2-enter-electro-recomp) | PS1 | 4.0 | 11 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/spider-man-2-enter-electro-recomp/releases/tag/v0.1.4) |
 | [Splatoon Raiders (SPR Recomp)](https://github.com/Elie-0066/SPR-Recomp-Project) ⚠️ | Switch 2 | 4.0 | 134 | 2026-12-17 |  | [release](https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.3.1) |
-| [Splinter Cell: Blacklist (scbl-nx)](https://github.com/itouchdennis/scbl-nx) | Xbox 360 | 4.0 | 10 | 2026-12-23 |  | [release](https://github.com/itouchdennis/scbl-nx/releases/tag/v0.7.4) |
 | [SpongeBob SquarePants: Revenge of the Flying Dutchman (SpongeBobRecomp)](https://github.com/Spaced1127/SpongeBobRecomp) | GameCube | 4.0 | 11 | 2026-11-17 |  | [release](https://github.com/Spaced1127/SpongeBobRecomp/releases/tag/v0.1.8) |
 | [Star Fox: Assault](https://github.com/xSNAIRZx/star-fox-assault-recomp) | GameCube | 4.0 | 23 | 2026-11-29 |  | [release](https://github.com/xSNAIRZx/star-fox-assault-recomp/releases/tag/v0.2.0-rc.9) |
-| [Starfox Recomp](https://github.com/mstan/StarFoxSNESRecomp) ⚠️ | SNES | 4.0 | 44 | 2026-12-17 |  | [release](https://github.com/mstan/StarFoxSNESRecomp/releases/tag/v0.3.4) |
+| [Starfox Recomp](https://github.com/mstan/StarFoxSNESRecomp) ⚠️ | SNES | 4.0 | 45 | 2026-12-17 |  | [release](https://github.com/mstan/StarFoxSNESRecomp/releases/tag/v0.3.4) |
 | [Steambot Chronicles (Steambot_Chronicles_Recomp)](https://github.com/TheBozos/Steambot_Chronicles_Recomp) | PS2 | 4.0 | 11 | 2026-12-22 |  | [release](https://github.com/TheBozos/Steambot_Chronicles_Recomp/releases/tag/v0.1.4) |
 | [Street Fighter Alpha 3 (SFA3 Native)](https://github.com/irnutsmurt/Street-Alpha-3-Dreamcast-Recomp) | Arcade | 4.0 | 11 | 2026-12-12 |  | [release](https://github.com/irnutsmurt/Street-Alpha-3-Dreamcast-Recomp/releases/tag/v0.2.20) |
 | [Street Fighter Alpha 3 (Street-Fighter-Alpha-3-Recomp)](https://github.com/TechnicallyComputers/Street-Fighter-Alpha-3-Recomp) ⚠️ | Arcade | 4.0 | 88 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/Street-Fighter-Alpha-3-Recomp/releases/tag/v0.2.16) |
-| [Streets of Rage (StreetsOfRageProject)](https://github.com/RuiNelson/StreetsOfRageProject) ⚠️ | Genesis | 4.0 | 48 | 2026-12-17 |  | [release](https://github.com/RuiNelson/StreetsOfRageProject/releases/tag/0.10.1) |
+| [Streets of Rage (StreetsOfRageProject)](https://github.com/RuiNelson/StreetsOfRageProject) ⚠️ | Genesis | 4.0 | 49 | 2026-12-17 |  | [release](https://github.com/RuiNelson/StreetsOfRageProject/releases/tag/0.10.1) |
 | [Strike Remastered Collection HD](https://github.com/Icedomega13/StrikeHDCollection) ⚠️ | Genesis | 4.0 | 78 | 2026-12-01 |  | [release](https://github.com/Icedomega13/StrikeHDCollection/releases/tag/v1.0.0) |
-| [Stronghold (pc_decomp_strhld)](https://github.com/phys-winner/pc_decomp_strhld) | PC | 4.0 | 28 | 2026-12-04 |  | [release](https://github.com/phys-winner/pc_decomp_strhld/releases/tag/v1.2.1-release) |
-| [Stunts (Stunts HD)](https://github.com/mr-finster/stunts-hd) ⚠️ | DOS | 4.0 | 55 | 2026-12-12 |  | [release](https://github.com/mr-finster/stunts-hd/releases/tag/v1.5.24) |
+| [Stronghold (pc_decomp_strhld)](https://github.com/phys-winner/pc_decomp_strhld) | PC | 4.0 | 27 | 2026-12-04 |  | [release](https://github.com/phys-winner/pc_decomp_strhld/releases/tag/v1.2.1-release) |
+| [Stunts (Stunts HD)](https://github.com/mr-finster/stunts-hd) ⚠️ | DOS | 4.0 | 55 | 2026-12-24 |  | [release](https://github.com/mr-finster/stunts-hd/releases/tag/v1.5.24) |
 | [Suikoden (suikoden-recomp)](https://github.com/alexbeavs-ps1-ports/suikoden-recomp) | PS1 | 4.0 | 12 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/suikoden-recomp/releases/tag/v0.1.5) |
 | [Suikoden II (suikoden-ii-recomp)](https://github.com/alexbeavs-ps1-ports/suikoden-ii-recomp) | PS1 | 4.0 | 14 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/suikoden-ii-recomp/releases/tag/v0.1.4) |
-| [Super Castlevania IV (Super Castlevania IV Recomp)](https://github.com/mpolizel/SCIVRecomp) | SNES | 4.0 | 16 | 2026-12-21 |  | [release](https://github.com/mpolizel/SCIVRecomp/releases/tag/v0.2.3) |
+| [Super Castlevania IV (Super Castlevania IV Recomp)](https://github.com/mpolizel/SCIVRecomp) | SNES | 4.0 | 17 | 2026-12-23 |  | [release](https://github.com/mpolizel/SCIVRecomp/releases/tag/v0.2.4) |
 | [Super Mario Advance 2: Super Mario World (SuperMarioAdvance2Recomp)](https://github.com/mstan/SuperMarioAdvance2Recomp) ⚠️ | GBA | 4.0 | 34 | 2026-12-05 |  |  |
 | [Super Mario Advance 4: Super Mario Bros. 3 (SuperMarioAdvance4Recomp)](https://github.com/mstan/SuperMarioAdvance4Recomp) ⚠️ | GBA | 4.0 | 31 | 2026-12-08 |  |  |
 | [Super Mario Bros. (SuperMarioBrosNESRecomp)](https://github.com/mstan/SuperMarioBrosNESRecomp) ⚠️ | NES | 4.0 | 69 | 2026-12-17 |  | [release](https://github.com/mstan/SuperMarioBrosNESRecomp/releases/tag/v1.12.15) |
 | [Super Mario Bros. 35 (SM35 Recomp)](https://github.com/sm35recomp/sm35recomp) ⚠️ | Switch | 4.0 | 31 | 2026-12-09 |  | [release](https://github.com/sm35recomp/sm35recomp/releases/tag/v0.4.0) |
-| [Super Mario Odyssey (OdysseyRecomp)](https://github.com/rwwo8/OdysseyRecomp) ⚠️ | Switch | 4.0 | 136 | 2026-12-17 |  | [release](https://github.com/rwwo8/OdysseyRecomp/releases/tag/0.3.1) |
+| [Super Mario Odyssey (Odyssey Recomp)](https://github.com/rwwo8/OdysseyRecomp) ⚠️ | Switch | 4.0 | 136 | 2026-12-17 |  | [release](https://github.com/rwwo8/OdysseyRecomp/releases/tag/0.3.1) |
 | [Super Mario RPG (Switch) (SMRPG Recomp for Android)](https://github.com/ElKiro1311/smrpg-recompiled-android) | Switch | 4.0 | 18 | 2026-12-18 |  | [release](https://github.com/ElKiro1311/smrpg-recompiled-android/releases/tag/0.17.1-alpha) |
-| [Super Mario RPG: Legend of the Seven Stars (SuperMarioRPGRecomp)](https://github.com/mstan/SuperMarioRPGRecomp) ⚠️ | SNES | 4.0 | 31 | 2026-12-16 |  | [release](https://github.com/mstan/SuperMarioRPGRecomp/releases/tag/v0.0.7) |
-| [Super Mario World 2: Yoshi's Island (Super Mario World 2: Yoshi's Island Recomp)](https://github.com/mpolizel/SMW2Recomp) | SNES | 4.0 | 20 | 2026-12-19 |  | [release](https://github.com/mpolizel/SMW2Recomp/releases/tag/v0.2.8) |
-| [Super Metroid (SuperMetroidRecomp)](https://github.com/mstan/SuperMetroidRecomp) ⚠️ | SNES | 4.0 | 195 | 2026-12-23 |  | [release](https://github.com/mstan/SuperMetroidRecomp/releases/tag/v0.4.21) |
-| [Super Monkey Ball Deluxe (Super Monkey Ball Deluxe - Static Recompilation)](https://github.com/timftw21/smbd-recompilation) | Xbox | 4.0 | 24 | 2026-12-22 |  | [release](https://github.com/timftw21/smbd-recompilation/releases/tag/v1.2.0) |
+| [Super Mario RPG: Legend of the Seven Stars (SuperMarioRPGRecomp)](https://github.com/mstan/SuperMarioRPGRecomp) ⚠️ | SNES | 4.0 | 32 | 2026-12-16 |  | [release](https://github.com/mstan/SuperMarioRPGRecomp/releases/tag/v0.0.7) |
+| [Super Mario World 2: Yoshi's Island (Super Mario World 2: Yoshi's Island Recomp)](https://github.com/mpolizel/SMW2Recomp) | SNES | 4.0 | 20 | 2026-12-23 |  | [release](https://github.com/mpolizel/SMW2Recomp/releases/tag/v0.2.9) |
+| [Super Metroid (SuperMetroidRecomp)](https://github.com/mstan/SuperMetroidRecomp) ⚠️ | SNES | 4.0 | 196 | 2026-12-23 |  | [release](https://github.com/mstan/SuperMetroidRecomp/releases/tag/v0.4.21) |
+| [Super Monkey Ball Deluxe (Super Monkey Ball Deluxe - Static Recompilation)](https://github.com/timftw21/smbd-recompilation) | Xbox | 4.0 | 25 | 2026-12-24 |  | [release](https://github.com/timftw21/smbd-recompilation/releases/tag/v1.2.0) |
 | [Super Paper Mario (spm-nx)](https://github.com/Eladerino/spm-nx) | Wii | 4.0 | 12 | 2026-12-21 |  | [release](https://github.com/Eladerino/spm-nx/releases/tag/v0.5.6) |
-| [Super Robot Taisen 64 (Marchwind 64)](https://github.com/dyzz/srw64-recomp) ⚠️ | N64 | 4.0 | 62 | 2026-12-20 |  | [release](https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.5) |
+| [Super Robot Taisen 64 (Marchwind 64)](https://github.com/dyzz/srw64-recomp) ⚠️ | N64 | 4.0 | 62 | 2026-12-24 |  | [release](https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.5.1) |
 | [Super Smash Bros. Brawl (Project Nexus)](https://github.com/760hdz-creator/Project-Nexus) | Wii | 4.0 | 11 | 2026-12-20 |  | [release](https://github.com/760hdz-creator/Project-Nexus/releases/tag/v0.1.24) |
 | [Super Street Fighter II Turbo HD Remix](https://github.com/saulob/ssf2t-hd-remix-recompiled) ⚠️ | Xbox 360 | 4.0 | 136 | 2026-11-07 |  | [release](https://github.com/saulob/ssf2t-hd-remix-recompiled/releases/tag/v0.4.0) |
 | [Syphon Filter 2 (syphon-filter-2-recomp)](https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp) ⚠️ | PS1 | 4.0 | 53 | 2026-09-30 |  | [release](https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp/releases/tag/v0.2.0) |
 | [Tactics Ogre: The Knight of Lodis (Knight of Lodis Recomp)](https://github.com/lucdubois/KnightOfLodisRecomp) ⚠️ | GBA | 4.0 | 68 | 2026-12-16 |  | [release](https://github.com/lucdubois/KnightOfLodisRecomp/releases/tag/v1.5.0) |
 | [Tales of the Abyss (Tales of the Abyss: Rebirth PC)](https://github.com/LostTheCodeInside/tales-of-the-abyss-rebirth-pc) | PS2 | 4.0 | 26 | 2026-12-23 |  | [release](https://github.com/LostTheCodeInside/tales-of-the-abyss-rebirth-pc/releases/tag/v0.8.0) |
 | [Teenage Mutant Ninja Turtles IV: Turtles in Time (TMNT IV: Turtles in Time PC Recomp)](https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp) | SNES | 4.0 | 14 | 2026-12-15 |  | [release](https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp/releases/tag/v1.0.3) |
-| [Tekken 3 (Tekken3Recompiled)](https://github.com/FishB0nes98/Tekken3Recompiled) ⚠️ | Arcade | 4.0 | 97 | 2026-09-23 |  |  |
+| [Tekken 3 (Tekken3Recompiled)](https://github.com/FishB0nes98/Tekken3Recompiled) ⚠️ | Arcade | 4.0 | 98 | 2026-09-23 |  |  |
 | [Tekken 5: Dark Resurrection Online (T5DROnline)](https://github.com/TheWishin/T5DROnline) ⚠️ | PS3 | 4.0 | 135 | 2026-12-05 |  | [release](https://github.com/TheWishin/T5DROnline/releases/tag/v1.2.5) · [reddit](https://www.reddit.com/r/decomps/comments/1x98vgt/ "None · None upvotes · None comments") |
 | [Tekken Tag Tournament 2 (TTT2 Recomp)](https://github.com/760hdz-creator/TTT2-Recomp) | Xbox 360 | 4.0 | 14 | 2026-12-21 |  | [release](https://github.com/760hdz-creator/TTT2-Recomp/releases/tag/v0.2.26) |
 | [Tenchu Z (Tenchu Z Recomp)](https://github.com/8bitninja64/TenchuZ-PC) ⚠️ | Xbox 360 | 4.0 | 82 | 2026-12-20 |  | [release](https://github.com/8bitninja64/TenchuZ-PC/releases/tag/v0.5.3) |
 | [The Binding of Isaac (IsaacRecomp)](https://github.com/whylurking/IsaacRecomp) ⚠️ | PC | 4.0 | 114 | 2026-12-04 |  | [release](https://github.com/whylurking/IsaacRecomp/releases/tag/v1.8.0) |
-| [The Bourne Conspiracy (bourne-conspiracy-x360-recomp)](https://github.com/thegh0sts/bourne-conspiracy-x360-recomp) ⚠️ | Xbox 360 | 4.0 | 62 | 2026-12-19 |  | [release](https://github.com/thegh0sts/bourne-conspiracy-x360-recomp/releases/tag/v0.4.2) |
+| [The Bourne Conspiracy (bourne-conspiracy-x360-recomp)](https://github.com/thegh0sts/bourne-conspiracy-x360-recomp) ⚠️ | Xbox 360 | 4.0 | 63 | 2026-12-24 |  | [release](https://github.com/thegh0sts/bourne-conspiracy-x360-recomp/releases/tag/v0.4.3) |
 | [The Darkness (Estacado-The-Darkness-Recomp)](https://github.com/invinceble55-wq/Estacado-The-Darkness-Recomp) ⚠️ | Xbox 360 | 4.0 | 175 | 2026-11-06 |  |  |
 | [The Final Fantasy Legend (SawGod)](https://github.com/projectsawgod/sawgod) | Game Boy | 4.0 | 25 | 2026-11-27 |  | [release](https://github.com/projectsawgod/sawgod/releases/tag/v1.1.4) |
-| [The House of the Dead EX (HOTD EX-recomp)](https://github.com/davidptrssvea/HOTD-EX-recomp) | Arcade | 4.0 | 22 | 2026-12-22 |  | [release](https://github.com/davidptrssvea/HOTD-EX-recomp/releases/tag/v1.1.17) |
+| [The House of the Dead EX (HOTD EX-recomp)](https://github.com/davidptrssvea/HOTD-EX-recomp) | Arcade | 4.0 | 23 | 2026-12-23 |  | [release](https://github.com/davidptrssvea/HOTD-EX-recomp/releases/tag/v1.1.18) |
 | [The Incredible Hulk: Ultimate Destruction (Hulk Recompiled)](https://github.com/lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-) ⚠️ | Xbox | 4.0 | 89 | 2026-12-09 |  | [release](https://github.com/lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-/releases/tag/v0.5.9) |
 | [The Legend of Spyro: A New Beginning (spyro-anb-pc)](https://github.com/Starkka15/spyro-anb-pc) | Xbox | 4.0 | 19 | 2026-12-02 |  | [release](https://github.com/Starkka15/spyro-anb-pc/releases/tag/v1.1.0) |
 | [The Legend of Zelda (LegendOfZeldaNESRecomp)](https://github.com/mstan/LegendOfZeldaNESRecomp) ⚠️ | NES | 4.0 | 79 | 2026-12-21 |  | [release](https://github.com/mstan/LegendOfZeldaNESRecomp/releases/tag/v1.12.6) |
-| [The Legend of Zelda: A Link Between Worlds (ALBW PC Recomp)](https://github.com/LinkFarore/ALBW-PC-Recomp) | 3DS | 4.0 | 11 | 2026-12-23 |  | [release](https://github.com/LinkFarore/ALBW-PC-Recomp/releases/tag/v0.9.9) |
+| [The Legend of Zelda: A Link Between Worlds (ALBW PC Recomp)](https://github.com/LinkFarore/ALBW-PC-Recomp) | 3DS | 4.0 | 12 | 2026-12-23 |  | [release](https://github.com/LinkFarore/ALBW-PC-Recomp/releases/tag/v0.9.9) |
 | [The Legend of Zelda: A Link to the Past (ZeldaAlttPSNESRecomp)](https://github.com/mstan/ZeldaAlttPSNESRecomp) ⚠️ | SNES | 4.0 | 114 | 2026-12-23 |  | [release](https://github.com/mstan/ZeldaAlttPSNESRecomp/releases/tag/v0.6.9) |
 | [The Legend of Zelda: Breath of the Wild (BOTW VR Recomp)](https://github.com/guideahon/BOTW-VR-RECOMP) | Switch | 4.0 | 19 | 2026-12-18 |  |  |
 | [The Legend of Zelda: Breath of the Wild (BOTWRecomp)](https://github.com/vasist15-source/BOTWRecomp) ⚠️ | Wii U | 4.0 | 45 | 2026-12-22 |  | [release](https://github.com/vasist15-source/BOTWRecomp/releases/tag/v0.5.0) |
 | [The Legend of Zelda: Echoes of Wisdom (peiikai)](https://github.com/peiikai/ReTri) ⚠️ | Switch | 4.0 | 188 | 2026-12-11 |  | [release](https://github.com/peiikai/ReTri/releases/tag/v0.2.2) |
-| [The Legend of Zelda: Link's Awakening (LAS Recomp for Android)](https://github.com/mamcjr/LASRecompAndroid) ⚠️ | Switch | 4.0 | 137 | 2026-12-16 |  |  |
+| [The Legend of Zelda: Link's Awakening (LAS Recomp for Android)](https://github.com/mamcjr/LASRecompAndroid) ⚠️ | Switch | 4.0 | 138 | 2026-12-16 |  |  |
 | [The Legend of Zelda: Majora's Mask (MMRecompRando)](https://github.com/RecompRando/MMRecompRando) | N64 | 4.0 | 49 | 2026-08-04 |  | [release](https://github.com/RecompRando/MMRecompRando/releases/tag/v0.9.5a) |
-| [The Legend of Zelda: Ocarina of Time (Switch 2) (Longshot Xbox)](https://github.com/Yeetbot159/Yeetshot) | Switch 2 | 4.0 | 14 | 2026-12-15 |  | [release](https://github.com/Yeetbot159/Yeetshot/releases/tag/v4.0.31.0-xbox-5gb) |
-| [The Legend of Zelda: Ocarina of Time (Switch 2) (TOoT:R)](https://github.com/Unkn0wnAli4n/TOoT-R) | Switch 2 | 4.0 | 22 | 2026-11-21 |  | [release](https://github.com/Unkn0wnAli4n/TOoT-R/releases/tag/v0.3.7) |
-| [The Legend of Zelda: Tears of the Kingdom (PS5 Tears of the Kingdom Recomp)](https://github.com/Cloudiny/totk-ps5-recomp) | Switch | 4.0 | 25 | 2026-12-22 |  | [release](https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.16) |
+| [The Legend of Zelda: Ocarina of Time (Switch 2) (Longshot Xbox)](https://github.com/Yeetbot159/Yeetshot) | Switch 2 | 4.0 | 14 | 2026-12-15 |  | [release](https://github.com/Yeetbot159/Yeetshot/releases/tag/v4.0.33.0-xbox-5gb) |
+| [The Legend of Zelda: Ocarina of Time (Switch 2) (TOoT:R)](https://github.com/Unkn0wnAli4n/TOoT-R) | Switch 2 | 4.0 | 21 | 2026-12-23 |  | [release](https://github.com/Unkn0wnAli4n/TOoT-R/releases/tag/v0.3.7) |
+| [The Legend of Zelda: Tears of the Kingdom (PS5 Tears of the Kingdom Recomp)](https://github.com/Cloudiny/totk-ps5-recomp) | Switch | 4.0 | 27 | 2026-12-22 |  | [release](https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.16) |
 | [The Legend of Zelda: The Minish Cap (MinishCapRecomp)](https://github.com/mstan/MinishCapRecomp) ⚠️ | GBA | 4.0 | 53 | 2026-12-21 |  | [release](https://github.com/mstan/MinishCapRecomp/releases/tag/v0.0.14) |
 | [The Lion King (TLKRecomp)](https://github.com/kinduff/TLKRecomp) | NES | 4.0 | 18 | 2026-11-02 |  | [release](https://github.com/kinduff/TLKRecomp/releases/tag/v0.3.5) |
 | [The Lord of the Rings: The Third Age (TLOTR_TTA_Recomp)](https://github.com/TheBozos/TLOTR_TTA_Recomp) | Xbox | 4.0 | 16 | 2026-12-22 |  | [release](https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/tag/v0.1.13) |
 | [The Lord of the Rings: The Two Towers (Gumpolas)](https://github.com/Gumpolas/TooTawersRecomp) ⚠️ | Xbox | 4.0 | 121 | 2026-12-23 |  | [release](https://github.com/Gumpolas/TooTawersRecomp/releases/tag/2.0.5) |
 | [The Lost World: Jurassic Park Special Edition (the-lost-world-jurassic-park-special-edition-recomp)](https://github.com/alexbeavs-ps1-ports/the-lost-world-jurassic-park-special-edition-recomp) | PS1 | 4.0 | 17 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/the-lost-world-jurassic-park-special-edition-recomp/releases/tag/v0.3.9) |
-| [The Matrix: Path of Neo (XBE Recomp)](https://github.com/jeremybris/PathOfNeo-Recomp) | Xbox | 4.0 | 19 | 2026-12-17 |  | [release](https://github.com/jeremybris/PathOfNeo-Recomp/releases/tag/v0.1.12) |
+| [The Matrix: Path of Neo (XBE Recomp)](https://github.com/jeremybris/PathOfNeo-Recomp) | Xbox | 4.0 | 22 | 2026-12-23 |  | [release](https://github.com/jeremybris/PathOfNeo-Recomp/releases/tag/v0.1.12) |
 | [The Nightmare Before Christmas: Oogie's Revenge (Project Oogie)](https://github.com/Pallypots/ProjectOogie) ⚠️ | Xbox | 4.0 | 33 | 2026-11-14 |  | [release](https://github.com/Pallypots/ProjectOogie/releases/tag/v0.3.1) |
 | [The Witcher 2: Assassins of Kings (tw2de_nx)](https://github.com/recomp-nx/tw2de_nx) | Xbox 360 | 4.0 | 24 | 2026-12-19 |  | [release](https://github.com/recomp-nx/tw2de_nx/releases/tag/0.3.0) |
 | [The World Is Not Enough (I Could Have Given You the World)](https://github.com/riseio/TWIPE_00Sheven) ⚠️ | N64 | 4.0 | 105 | 2026-10-27 |  | [release](https://github.com/riseio/TWIPE_00Sheven/releases/tag/ICHGYTW_0.1.96) |
-| [Theme Park (themepark-recomp)](https://github.com/sp00nznet/themepark-recomp) ⚠️ | DOS | 4.0 | 41 | 2026-11-28 |  | [release](https://github.com/sp00nznet/themepark-recomp/releases/tag/v0.7.1) |
+| [Theme Park (themepark-recomp)](https://github.com/sp00nznet/themepark-recomp) ⚠️ | DOS | 4.0 | 42 | 2026-11-28 |  | [release](https://github.com/sp00nznet/themepark-recomp/releases/tag/v0.7.1) |
 | [TimeSplitters 2 ( Split-Again-Recomp (XBOX version))](https://github.com/phobos665/split2-recomp) ⚠️ | PS2 | 4.0 | 91 | 2026-12-19 |  | [release](https://github.com/phobos665/split2-recomp/releases/tag/v0.5.2) |
 | [TimeSplitters: Future Perfect (TSFP-XBE)](https://github.com/navasemanuel-lab/TSFP-XBE) | Xbox | 4.0 | 19 | 2026-11-13 |  | [release](https://github.com/navasemanuel-lab/TSFP-XBE/releases/tag/0.1.19) |
 | [Titanic: Adventure Out of Time](https://github.com/itskenny0/titanic-godot) |  | 4.0 | 20 | 2026-12-16 |  | [release](https://github.com/itskenny0/titanic-godot/releases/tag/v0.8.1) |
 | [ToeJam & Earl III: Mission to Earth (tje3-recomp)](https://github.com/orkosoftware/tje3-recomp) | Xbox | 4.0 | 11 | 2026-12-22 |  | [release](https://github.com/orkosoftware/tje3-recomp/releases/tag/v2.1.2) |
-| [Tom Clancy's Splinter Cell: Double Agent (scda-nx)](https://github.com/itouchdennis/scda-nx) | Xbox | 4.0 | 16 | 2026-12-22 |  | [release](https://github.com/itouchdennis/scda-nx/releases/tag/v0.4.10) |
-| [Tomba! (TombaRecomp)](https://github.com/mstan/TombaRecomp) ⚠️ | PS1 | 4.0 | 90 | 2026-12-17 |  | [release](https://github.com/mstan/TombaRecomp/releases/tag/v1.0.1) |
+| [Tom Clancy's Splinter Cell: Double Agent (scda-nx)](https://github.com/itouchdennis/scda-nx) | Xbox | 4.0 | 16 | 2026-12-24 |  | [release](https://github.com/itouchdennis/scda-nx/releases/tag/v0.5.0) |
+| [Tomba! (TombaRecomp)](https://github.com/mstan/TombaRecomp) ⚠️ | PS1 | 4.0 | 91 | 2026-12-17 |  | [release](https://github.com/mstan/TombaRecomp/releases/tag/v1.0.1) |
 | [Tomba! 2: The Evil Swine Return (Tomba2Recomp)](https://github.com/mstan/Tomba2Recomp) ⚠️ | PS1 | 4.0 | 35 | 2026-12-17 |  | [release](https://github.com/mstan/Tomba2Recomp/releases/tag/v0.3.7) |
 | [Tomodachi Life: Living the Dream (Tomodachi Life PC port)](https://github.com/josiahg2502-glitch/TomodachiLife-recomp) ⚠️ | Switch | 4.0 | 133 | 2026-11-06 |  | [release](https://github.com/josiahg2502-glitch/TomodachiLife-recomp/releases/tag/v1.0.3) |
 | [Tony Hawk's Pro Skater (tony-hawk-s-pro-skater-recomp)](https://github.com/alexbeavs-ps1-ports/tony-hawk-s-pro-skater-recomp) | PS1 | 4.0 | 11 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/tony-hawk-s-pro-skater-recomp/releases/tag/v0.1.6) |
 | [Tony Hawk's Pro Skater 3 (tony-hawk-s-pro-skater-3-recomp)](https://github.com/alexbeavs-ps1-ports/tony-hawk-s-pro-skater-3-recomp) | PS1 | 4.0 | 11 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/tony-hawk-s-pro-skater-3-recomp/releases/tag/v0.1.6) |
 | [Top Gear](https://github.com/Junior-Jones/Top-Gear-SNES-Static-Recomp) | SNES | 4.0 | 26 | 2026-11-10 |  | [release](https://github.com/Junior-Jones/Top-Gear-SNES-Static-Recomp/releases/tag/v2.2.0) |
-| [Torchlight (torchlight-recomp)](https://github.com/YaPeL/torchlight-recomp) | PC | 4.0 | 21 | 2026-11-21 |  | [release](https://github.com/YaPeL/torchlight-recomp/releases/tag/v1.1.0) |
-| [Transformers (2004) (Transformers (PS2): PC Port)](https://github.com/kayliox/transformers-armada-recomp) ⚠️ | PS2 | 4.0 | 82 | 2026-12-18 |  | [release](https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.8) |
+| [Torchlight (torchlight-recomp)](https://github.com/YaPeL/torchlight-recomp) | PC | 4.0 | 20 | 2026-11-21 |  | [release](https://github.com/YaPeL/torchlight-recomp/releases/tag/v1.1.0) |
+| [Transformers (2004) (Transformers (PS2): PC Port)](https://github.com/kayliox/transformers-armada-recomp) ⚠️ | PS2 | 4.0 | 82 | 2026-12-23 |  | [release](https://github.com/kayliox/transformers-armada-recomp/releases/tag/setup-v1.0.9) |
 | [Trauma Center: Second Opinion (Trauma Center: Second Opinion Recompiled)](https://github.com/RodoLy/TraumaCenterSORecomp) | Wii | 4.0 | 20 | 2026-12-20 |  | [release](https://github.com/RodoLy/TraumaCenterSORecomp/releases/tag/v0.2.4) |
-| [Treasure Planet (PS1) (Treasure Planet Recompiled)](https://github.com/kingTaven/TreasurePlanetRecomp) | PS1 | 4.0 | 10 | 2026-12-20 |  | [release](https://github.com/kingTaven/TreasurePlanetRecomp/releases/tag/v0.1.5) |
+| [Treasure Planet (PS1) (Treasure Planet Recompiled)](https://github.com/kingTaven/TreasurePlanetRecomp) | PS1 | 4.0 | 10 | 2026-12-24 |  | [release](https://github.com/kingTaven/TreasurePlanetRecomp/releases/tag/v0.1.6) |
 | [Tropico (Tropico1Recomp)](https://github.com/twitchplayskh/Tropico1Recomp) | PC | 4.0 | 15 | 2026-12-13 |  | [release](https://github.com/twitchplayskh/Tropico1Recomp/releases/tag/1.6.0) |
-| [Turok: Evolution (EvolutionRecomp)](https://github.com/MarkPremier/EvolutionRecomp) ⚠️ | og xbox | 4.0 | 34 | 2026-10-29 |  |  |
+| [Turok: Evolution (EvolutionRecomp)](https://github.com/MarkPremier/EvolutionRecomp) ⚠️ | og xbox | 4.0 | 35 | 2026-10-29 |  |  |
 | [Twisted Metal 4 (TechnicallyComputers)](https://github.com/TechnicallyComputers/TwistedMetal4Recomp) ⚠️ | PS1 | 4.0 | 38 | 2026-10-11 |  | [release](https://github.com/TechnicallyComputers/TwistedMetal4Recomp/releases/tag/v0.3.37) |
-| [Twisted Metal: Black (TMB_Recomp)](https://github.com/TheBozos/TMB_Recomp) ⚠️ | PS2 | 4.0 | 59 | 2026-12-23 |  | [release](https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.12.3) |
-| [UFC Undisputed 3 (UFC Undisputed 3 Recomp)](https://github.com/360recomper/UFC3ReX) ⚠️ | Xbox 360 | 4.0 | 47 | 2026-12-08 |  | [release](https://github.com/360recomper/UFC3ReX/releases/tag/v1.3.1) |
-| [Ultima 7 Decomp](https://github.com/Kitrinx/Ultima7_Decomp) ⚠️ | DOS | 4.0 | 114 | 2026-12-21 |  | [release](https://github.com/Kitrinx/Ultima7_Decomp/releases/tag/v0.5.1) |
+| [Twisted Metal: Black (TMB_Recomp)](https://github.com/TheBozos/TMB_Recomp) ⚠️ | PS2 | 4.0 | 59 | 2026-12-24 |  | [release](https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.12.3) |
+| [UFC Undisputed 3 (UFC Undisputed 3 Recomp)](https://github.com/360recomper/UFC3ReX) ⚠️ | Xbox 360 | 4.0 | 48 | 2026-12-08 |  | [release](https://github.com/360recomper/UFC3ReX/releases/tag/v1.3.1) |
+| [Ultima 7 Decomp](https://github.com/Kitrinx/Ultima7_Decomp) ⚠️ | DOS | 4.0 | 114 | 2026-12-24 |  | [release](https://github.com/Kitrinx/Ultima7_Decomp/releases/tag/v0.5.1) |
 | [Unreal Tournament 3 (pc_decomp_ut3)](https://github.com/phys-winner/pc_decomp_ut3) | PC | 4.0 | 22 | 2026-12-21 |  | [release](https://github.com/phys-winner/pc_decomp_ut3/releases/tag/v1.0.1-release) |
-| [Until Dawn](https://github.com/SuperCatElvis/UntilDawn_PC) ⚠️ | PS4 | 4.0 | 88 | 2026-12-22 |  | [release](https://github.com/SuperCatElvis/UntilDawn_PC/releases/tag/v0.5.0) |
+| [Until Dawn](https://github.com/SuperCatElvis/UntilDawn_PC) ⚠️ | PS4 | 4.0 | 90 | 2026-12-24 |  | [release](https://github.com/SuperCatElvis/UntilDawn_PC/releases/tag/v0.5.0) |
 | [Urban Reign](https://github.com/thiagordsfx/urban-reign-recomp) ⚠️ | PS2 | 4.0 | 98 | 2026-11-04 |  | [release](https://github.com/thiagordsfx/urban-reign-recomp/releases/tag/v1.4.1) |
-| [Vagrant Story (Vagrant Story Recompiled)](https://github.com/riotashley81-jpg/vagrantstory_recomp) ⚠️ | PS1 | 4.0 | 37 | 2026-11-03 |  | [release](https://github.com/riotashley81-jpg/vagrantstory_recomp/releases/tag/v0.1.11) |
-| [Viewtiful Joe (Recompful Joe)](https://github.com/IlluminaeX/Recompful-Joe) | GameCube | 4.0 | 17 | 2026-12-12 |  | [release](https://github.com/IlluminaeX/Recompful-Joe/releases/tag/v1.3) |
-| [Virtua Fighter (Virtua Fighter Recomp)](https://github.com/mr-finster/vf1-recomp) ⚠️ | Arcade | 4.0 | 113 | 2026-12-23 |  | [release](https://github.com/mr-finster/vf1-recomp/releases/tag/v1.10.1) |
-| [Virtua Fighter 2 (arcade recompilation)](https://github.com/mr-finster/vf2-recomp) ⚠️ | Arcade | 4.0 | 131 | 2026-12-23 |  | [release](https://github.com/mr-finster/vf2-recomp/releases/tag/v1.0.1) |
-| [Virtua Fighter 3 (vf3-recomp)](https://github.com/mr-finster/vf3-recomp) ⚠️ | Arcade | 4.0 | 147 | 2026-12-23 |  | [release](https://github.com/mr-finster/vf3-recomp/releases/tag/v1.0.1) · [reddit](https://www.reddit.com/r/decomps/comments/1x9mwqp/ "None · None upvotes · None comments") |
+| [Vagrant Story (Vagrant Story Recompiled)](https://github.com/riotashley81-jpg/vagrantstory_recomp) ⚠️ | PS1 | 4.0 | 38 | 2026-11-03 |  | [release](https://github.com/riotashley81-jpg/vagrantstory_recomp/releases/tag/v0.1.11) |
+| [Viewtiful Joe (Recompful Joe)](https://github.com/IlluminaeX/Recompful-Joe) | GameCube | 4.0 | 17 | 2026-12-24 |  | [release](https://github.com/IlluminaeX/Recompful-Joe/releases/tag/v1.4) |
+| [Virtua Fighter (Virtua Fighter Recomp)](https://github.com/mr-finster/vf1-recomp) ⚠️ | Arcade | 4.0 | 113 | 2026-12-24 |  | [release](https://github.com/mr-finster/vf1-recomp/releases/tag/v1.10.2) |
+| [Virtua Fighter 2 (arcade recompilation)](https://github.com/mr-finster/vf2-recomp) ⚠️ | Arcade | 4.0 | 131 | 2026-12-24 |  | [release](https://github.com/mr-finster/vf2-recomp/releases/tag/v1.0.2) |
+| [Virtua Fighter 3 (vf3-recomp)](https://github.com/mr-finster/vf3-recomp) ⚠️ | Arcade | 4.0 | 147 | 2026-12-24 |  | [release](https://github.com/mr-finster/vf3-recomp/releases/tag/v1.0.2) · [reddit](https://www.reddit.com/r/decomps/comments/1x9mwqp/ "None · None upvotes · None comments") |
 | [Virtua Fighter 4: Final Tuned (VF4 Final Tuned (Ver. B): native recomp)](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp) ⚠️ | Arcade | 4.0 | 68 | 2026-12-21 |  | [release](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/tag/v0.5.67) |
-| [Wanted: Weapons of Fate (Wanted: Weapons of Fate Xbox 360 recompilation)](https://github.com/thegh0sts/wwof-x360-port) | Xbox 360 | 4.0 | 17 | 2026-12-23 |  | [release](https://github.com/thegh0sts/wwof-x360-port/releases/tag/v0.1.7) |
+| [Wanted: Weapons of Fate (Wanted: Weapons of Fate Xbox 360 recompilation)](https://github.com/thegh0sts/wwof-x360-port) | Xbox 360 | 4.0 | 17 | 2026-12-24 |  | [release](https://github.com/thegh0sts/wwof-x360-port/releases/tag/v0.2.0) |
 | [Wario Land: Super Mario Land 3 (Bigodão)](https://github.com/GABRIELNNK/Bigodao) ⚠️ | Game Boy | 4.0 | 38 | 2026-12-22 |  | [release](https://github.com/GABRIELNNK/Bigodao/releases/tag/1.8.0) |
 | [WarioWare: Twisted! (WarioWareTwistedRecomp)](https://github.com/mstan/WarioWareTwistedRecomp) ⚠️ | GBA | 4.0 | 31 | 2026-12-05 |  |  |
 | [Wave Race 64 (wave-race-64-recomp)](https://github.com/danielgomesvieira2000/wave-race-64-recomp) ⚠️ | N64 | 4.0 | 105 | 2026-10-15 |  | [release](https://github.com/danielgomesvieira2000/wave-race-64-recomp/releases/tag/v1.0.2) |
@@ -1059,23 +1061,23 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Wild 9 (Wild9Recomp)](https://github.com/plinkr/Wild9Recomp) | PS1 | 4.0 | 26 | 2026-12-01 |  | [release](https://github.com/plinkr/Wild9Recomp/releases/tag/v0.2.4) |
 | [WinBack: Covert Operations](https://github.com/RetroPulse03/WinBackRecomp) | N64 | 4.0 | 25 | 2026-11-09 |  | [release](https://github.com/RetroPulse03/WinBackRecomp/releases/tag/v0.3.0) |
 | [Wipeout XL (wipeout-xl-recomp)](https://github.com/alexbeavs-ps1-ports/wipeout-xl-recomp) | PS1 | 4.0 | 15 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/wipeout-xl-recomp/releases/tag/v0.1.5) |
-| [World Driver Championship](https://github.com/alondero/worlddriverchampionship-recomp) | N64 | 4.0 | 17 | 2026-12-23 |  | [release](https://github.com/alondero/worlddriverchampionship-recomp/releases/tag/v0.3.4) |
+| [World Driver Championship](https://github.com/alondero/worlddriverchampionship-recomp) | N64 | 4.0 | 17 | 2026-12-24 |  | [release](https://github.com/alondero/worlddriverchampionship-recomp/releases/tag/v0.3.4) |
 | [Worms Armageddon (Worms Armageddon Recompiled)](https://github.com/wootbeer/warecomp) | PC | 4.0 | 11 | 2026-12-11 |  | [release](https://github.com/wootbeer/warecomp/releases/tag/0.1.5) |
-| [WWE '12 (wwe12-pc)](https://github.com/iMrBurn/wwe12-pc) ⚠️ | Xbox 360 | 4.0 | 84 | 2026-12-21 |  | [release](https://github.com/iMrBurn/wwe12-pc/releases/tag/v1.5.0) |
+| [WWE '12 (wwe12-pc)](https://github.com/iMrBurn/wwe12-pc) ⚠️ | Xbox 360 | 4.0 | 84 | 2026-12-24 |  | [release](https://github.com/iMrBurn/wwe12-pc/releases/tag/v1.5.0) |
 | [WWE '13 (WWE '13 Recomp for Android)](https://github.com/dzepdzep/wwe13-recomp-android) | Xbox 360 | 4.0 | 15 | 2026-12-03 |  | [release](https://github.com/dzepdzep/wwe13-recomp-android/releases/tag/v1.0.7.2) |
-| [WWE '13 (wwe13-recomp)](https://github.com/PromethenDev/wwe13-recomp) ⚠️ | Xbox 360 | 4.0 | 144 | 2026-10-13 |  | [release](https://github.com/PromethenDev/wwe13-recomp/releases/tag/v1.7.0) |
-| [WWE 2K14 (wwe2k14-recomp)](https://github.com/PromethenDev/wwe2k14-recomp) ⚠️ | Xbox 360 | 4.0 | 125 | 2026-11-28 |  | [release](https://github.com/PromethenDev/wwe2k14-recomp/releases/tag/v1.7.3) |
+| [WWE '13 (wwe13-recomp)](https://github.com/PromethenDev/wwe13-recomp) ⚠️ | Xbox 360 | 4.0 | 145 | 2026-10-13 |  | [release](https://github.com/PromethenDev/wwe13-recomp/releases/tag/v1.7.0) |
+| [WWE 2K14 (wwe2k14-recomp)](https://github.com/PromethenDev/wwe2k14-recomp) ⚠️ | Xbox 360 | 4.0 | 127 | 2026-11-28 |  | [release](https://github.com/PromethenDev/wwe2k14-recomp/releases/tag/v1.7.3) |
 | [WWE 2K14 (wwe2k14-recomp)](https://github.com/Jarrodfeng/wwe2k14-recomp) ⚠️ | Xbox 360 | 4.0 | 77 | 2026-12-07 |  | [release](https://github.com/Jarrodfeng/wwe2k14-recomp/releases/tag/v0.5.4.3) |
 | [WWE All Stars (WWE-AllStars-Recomp)](https://github.com/shaneomac1337/WWE-AllStars-Recomp) ⚠️ | Xbox 360 | 4.0 | 71 | 2026-11-07 |  | [release](https://github.com/shaneomac1337/WWE-AllStars-Recomp/releases/tag/v2.0.0) |
 | [WWE SmackDown vs. Raw 2007 (SVR07-Recomp)](https://github.com/HollywoodAkeem/SVR07-Recomp) | Xbox 360 | 4.0 | 163 | 2026-05-27 |  | [release](https://github.com/HollywoodAkeem/SVR07-Recomp/releases/tag/v1.0) |
-| [X-Men 2: Clone Wars](https://github.com/crabsmack/xmen2-pc) ⚠️ | Genesis | 4.0 | 51 | 2026-12-23 |  | [release](https://github.com/crabsmack/xmen2-pc/releases/tag/v1.9.0) |
-| [X-Men Legends II: Rise of Apocalypse (xmen2)](https://github.com/SomeoneIsWorking/xmen2) | PC | 4.0 | 29 | 2026-12-23 |  | [release](https://github.com/SomeoneIsWorking/xmen2/releases/tag/v0.5.9) |
-| [X-Men Origins: Wolverine (XMOW-nx)](https://github.com/ramonDias07/XMOW-nx) | Xbox 360 | 4.0 | 13 | 2026-12-22 |  | [release](https://github.com/ramonDias07/XMOW-nx/releases/tag/v1.1) |
-| [Yo-kai Watch (Clockwork)](https://github.com/watchmakerers/clockwork) ⚠️ | 3DS | 4.0 | 45 | 2026-12-14 |  | [release](https://github.com/watchmakerers/clockwork/releases/tag/v1.0.1) |
+| [X-Men 2: Clone Wars](https://github.com/crabsmack/xmen2-pc) ⚠️ | Genesis | 4.0 | 51 | 2026-12-24 |  | [release](https://github.com/crabsmack/xmen2-pc/releases/tag/v1.10.0) |
+| [X-Men Origins: Wolverine (XMOW-nx)](https://github.com/ramonDias07/XMOW-nx) | Xbox 360 | 4.0 | 13 | 2026-12-24 |  | [release](https://github.com/ramonDias07/XMOW-nx/releases/tag/v1.1) |
+| [Yo-kai Watch (Clockwork)](https://github.com/watchmakerers/clockwork) ⚠️ | 3DS | 4.0 | 46 | 2026-12-14 |  | [release](https://github.com/watchmakerers/clockwork/releases/tag/v1.0.1) |
 | [Yo-kai Watch 4++ (YW4 Recomp)](https://github.com/ILFforever/YW4Recomp) ⚠️ | Switch | 4.0 | 58 | 2026-12-11 |  | [release](https://github.com/ILFforever/YW4Recomp/releases/tag/launcher-v1.7.1) |
-| [Yoshi's Story (DinoTale)](https://github.com/wootbeer/dinotale) ⚠️ | N64 | 4.0 | 61 | 2026-12-22 |  | [release](https://github.com/wootbeer/dinotale/releases/tag/0.1.10) |
+| [Yoshi's Story (DinoTale)](https://github.com/wootbeer/dinotale) ⚠️ | N64 | 4.0 | 61 | 2026-12-24 |  | [release](https://github.com/wootbeer/dinotale/releases/tag/0.1.10) |
 | [Yu-Gi-Oh! Forbidden Memories (YuGiOhForbiddenMemoriesRecomp)](https://github.com/Unchiga/YuGiOhForbiddenMemoriesRecomp) ⚠️ | PS1 | 4.0 | 153 | 2026-09-26 |  | [release](https://github.com/Unchiga/YuGiOhForbiddenMemoriesRecomp/releases/tag/v0.6.2) |
 | [Yu-Gi-Oh! The Dawn of Destiny (yugioh-tdod-pc)](https://github.com/dennisabalo18-bot/yugioh-tdod-pc) | Xbox | 4.0 | 17 | 2026-12-04 |  | [release](https://github.com/dennisabalo18-bot/yugioh-tdod-pc/releases/tag/v1%2C5) |
+| [Ace Combat Infinity (static recomp)](https://github.com/The-OPERATIONS-Team/Operation-eternal-liberation-recomp) | PS3 | 3.9 | 35 | 2026-12-23 |  | [release](https://github.com/The-OPERATIONS-Team/Operation-eternal-liberation-recomp/releases/tag/v0.9.2) · [reddit](https://www.reddit.com/r/decomps/comments/1xcqams/ "u/NaturalAilment · 8 upvotes · 3 comments") |
 | [Alexbeav's PS1 recomps (psxrecomp-ports)](https://github.com/alexbeavs-ps1-ports/psxrecomp-ports) | PS1 | 3.9 | 146 | 2026-11-29 |  | [release](https://github.com/alexbeavs-ps1-ports/psxrecomp-ports/releases/tag/v0.3.4) · [reddit](https://www.reddit.com/r/decomps/comments/1vxga5x/ "u/Alexbeav · 126 upvotes · 126 comments") |
 | [Asura's Wrath (asura-nx)](https://github.com/BanhMi93P/asura-nx) | Xbox 360 | 3.9 | 31 | 2026-11-30 |  | [release](https://github.com/BanhMi93P/asura-nx/releases/tag/v1.0.2) |
 | [Battlefield: Bad Company (Battlefield: Bad Company PC (ReXGlue recompilation))](https://github.com/erutoruru/Battlefield-Bad-Company-Recomp-Project) | Xbox 360 | 3.9 | 127 | 2026-11-24 |  | [release](https://github.com/erutoruru/Battlefield-Bad-Company-Recomp-Project/releases/tag/v1.4.0) |
@@ -1084,40 +1086,40 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Blur (blur-nx)](https://github.com/ChanseyIsTheBest/blur-nx) | PC | 3.9 | 38 | 2026-11-26 |  | [release](https://github.com/ChanseyIsTheBest/blur-nx/releases/tag/v1.0.2) |
 | [Burnout Dominator (BurnoutDominatorReversed)](https://github.com/literalynn/BurnoutDominatorReversed) | PS2 | 3.9 | 38 | 2026-11-19 |  | [release](https://github.com/literalynn/BurnoutDominatorReversed/releases/tag/v1.6.1) |
 | [Burnout Legends (Burnout Legends for PS Vita)](https://github.com/LAB0ULANGE/BurnoutLegends-Vita) | PSP | 3.9 | 32 | 2026-12-15 |  | [release](https://github.com/LAB0ULANGE/BurnoutLegends-Vita/releases/tag/v1.0.0) |
-| [Castlevania 64 (CV64-Recomp)](https://github.com/spacefarergames/CV64-Recomp) | N64 | 3.9 | 35 | 2026-12-23 |  | [release](https://github.com/spacefarergames/CV64-Recomp/releases/tag/v2.0.3) |
+| [Castlevania 64 (CV64-Recomp)](https://github.com/spacefarergames/CV64-Recomp) | N64 | 3.9 | 36 | 2026-12-23 |  | [release](https://github.com/spacefarergames/CV64-Recomp/releases/tag/v2.0.2) |
 | [Deadpool (deadpool-nx)](https://github.com/BanhMi93P/deadpool-nx) | Xbox 360 | 3.9 | 38 | 2026-12-02 |  | [release](https://github.com/BanhMi93P/deadpool-nx/releases/tag/v1.0.3) |
 | [Devil May Cry 3: Special Edition (Devil May Cry 3 Android recomp)](https://github.com/sindufha/Devil-may-cry-3-recomp) | PC | 3.9 | 54 | 2026-10-30 |  |  |
 | [Doom (DoomSNESRecomp)](https://github.com/Cacodemontube/DoomSNESRecomp) | DOS | 3.9 | 32 | 2026-10-22 |  | [release](https://github.com/Cacodemontube/DoomSNESRecomp/releases/tag/v0.04) |
-| [Fallout: New Vegas (Fallout Android)](https://github.com/ttom795/Fallout_Android) | Mobile | 3.9 | 189 | 2026-12-19 |  | [release](https://github.com/ttom795/Fallout_Android/releases/tag/0.10.8) |
-| [Fallout: New Vegas (FNV-NX)](https://github.com/CypherNoodle/FNV-NX) | PC | 3.9 | 44 | 2026-12-19 |  | [release](https://github.com/CypherNoodle/FNV-NX/releases/tag/v1.3) |
+| [Fallout: New Vegas (Fallout Android)](https://github.com/ttom795/Fallout_Android) | Mobile | 3.9 | 191 | 2026-12-19 |  | [release](https://github.com/ttom795/Fallout_Android/releases/tag/0.10.8) |
+| [Fallout: New Vegas (FNV-NX)](https://github.com/CypherNoodle/FNV-NX) | PC | 3.9 | 46 | 2026-12-19 |  | [release](https://github.com/CypherNoodle/FNV-NX/releases/tag/v1.3) |
 | [FIFA 10 (FIFA 10 PC (recompiled))](https://github.com/Chrs2324/FIFA10Recomp) | Xbox 360 | 3.9 | 31 | 2026-11-30 |  | [release](https://github.com/Chrs2324/FIFA10Recomp/releases/tag/v1.0.3) |
 | [Final Fantasy Tactics Advance (FFTARecomp)](https://github.com/Jorge262007/FFTARecomp) ⚠️ | GBA | 3.9 | 250 | 2026-11-01 |  | [release](https://github.com/Jorge262007/FFTARecomp/releases/tag/3.1) |
 | [God of War Collection (God of War Collection (VitaRT))](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION) | PS Vita | 3.9 | 180 | 2026-11-14 |  | [release](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION/releases/tag/v0.2.1) |
+| [Grand Theft Auto V (gtav-nx)](https://github.com/LoLrD/gtav-nx) | Xbox 360 | 3.9 | 136 | 2026-12-23 |  | [release](https://github.com/LoLrD/gtav-nx/releases/tag/v0.3.0) |
 | [Hydro Thunder Hurricane (Hydro Thunder Hurricane Recompiled)](https://github.com/visibou/htrecomp) | Xbox 360 | 3.9 | 41 | 2026-11-17 |  | [release](https://github.com/visibou/htrecomp/releases/tag/2.2.0) |
-| [inFAMOUS 2 (infamous2-pc)](https://github.com/ThiagoFraga761/infamous2-pc) | PS3 | 3.9 | 61 | 2026-11-30 |  | [release](https://github.com/ThiagoFraga761/infamous2-pc/releases/tag/v0.3.0) |
+| [inFAMOUS 2 (infamous2-pc)](https://github.com/ThiagoFraga761/infamous2-pc) | PS3 | 3.9 | 60 | 2026-11-30 |  | [release](https://github.com/ThiagoFraga761/infamous2-pc/releases/tag/v0.3.0) |
 | [Initial D Arcade Stage 3 (Initial D Arcade Stage 3 Recompiled)](https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-) | Arcade | 3.9 | 182 | 2026-11-07 |  | [release](https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-/releases/tag/v2489-verified-vulkan-checkpoint) |
-| [Killzone 2 (Project Pyrrhus)](https://github.com/undecuple/project-pyrrhus) ⚠️ | PS3 | 3.9 | 226 | 2026-12-21 |  | [release](https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17) |
-| [Killzone 3 (Project Helghast)](https://github.com/undecuple/project-helghast) ⚠️ | PS3 | 3.9 | 220 | 2026-12-21 |  |  |
+| [Killzone 2 (Project Pyrrhus)](https://github.com/undecuple/project-pyrrhus) ⚠️ | PS3 | 3.9 | 226 | 2026-12-24 |  | [release](https://github.com/undecuple/project-pyrrhus/releases/tag/v0.1.17) |
+| [Killzone 3 (Project Helghast)](https://github.com/undecuple/project-helghast) ⚠️ | PS3 | 3.9 | 223 | 2026-12-21 |  |  |
 | [Killzone: Mercenary](https://github.com/TheLostPantheon/nativ) ⚠️ | PS Vita | 3.9 | 357 | 2026-11-25 |  |  |
 | [LEGO Batman: The Videogame (LEGO Batman: The Videogame (Android))](https://github.com/ttom795/LBM_Android) | PC | 3.9 | 31 | 2026-12-10 |  | [release](https://github.com/ttom795/LBM_Android/releases/tag/0.1.9) |
 | [Mega Man 64](https://github.com/MegaMan64Recomp/MegaMan64Recompiled) | N64 | 3.9 | 298 | 2026-04-30 |  | [release](https://github.com/MegaMan64Recomp/MegaMan64Recompiled/releases/tag/v0.9.1) |
 | [Metal Gear Rising: Revengeance (mgr-nx-deko)](https://github.com/tuancapoo/mgr-nx-deko) | Xbox 360 | 3.9 | 61 | 2026-10-23 |  | [release](https://github.com/tuancapoo/mgr-nx-deko/releases/tag/v0.2.2) |
-| [Metal Gear Solid 2: Sons of Liberty (METAL GEAR SOLID 2 Sons of Liberty for Android)](https://github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android) | PS2 | 3.9 | 74 | 2026-10-24 |  | [release](https://github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android/releases/tag/beta3) · [reddit](https://www.reddit.com/r/decomps/comments/1xatuu3/ "u/Entire-Flamingo7406 · 65 upvotes · 12 comments") |
+| [Metal Gear Solid 2: Sons of Liberty (METAL GEAR SOLID 2 Sons of Liberty for Android)](https://github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android) | PS2 | 3.9 | 75 | 2026-10-24 |  | [release](https://github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android/releases/tag/beta3) · [reddit](https://www.reddit.com/r/decomps/comments/1xatuu3/ "u/Entire-Flamingo7406 · 65 upvotes · 12 comments") |
 | [Metal Gear Solid: Portable Ops (Portable Ops Native)](https://github.com/zexk/portable-ops-native) | PSP | 3.9 | 66 | 2026-12-09 |  |  |
-| [Midnight Club: Los Angeles (mzzvxm)](https://github.com/mzzvxm/LARecomp) | Xbox 360 | 3.9 | 428 | 2026-12-23 |  |  |
 | [Mirror's Edge (2008) (macMirror)](https://github.com/captain-courageous/macMirror) | Xbox 360 | 3.9 | 53 | 2026-12-21 |  | [release](https://github.com/captain-courageous/macMirror/releases/tag/v0.3.1) |
 | [Need for Speed: Carbon (NFS-CARBON-360-ANDROID-RECOMP)](https://github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP) | Xbox 360 | 3.9 | 129 | 2026-10-22 |  | [release](https://github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP/releases/tag/v0.3.3) |
-| [New Super Mario Bros. 2 (New Super Mario Bros. 2 Recompiled)](https://github.com/Okxmir/new-super-mario-bros-2-recompiled) | 3DS | 3.9 | 32 | 2026-11-15 |  | [release](https://github.com/Okxmir/new-super-mario-bros-2-recompiled/releases/tag/v1.1.4) |
+| [New Super Mario Bros. 2 (New Super Mario Bros. 2 Recompiled)](https://github.com/Okxmir/new-super-mario-bros-2-recompiled) | 3DS | 3.9 | 33 | 2026-11-15 |  | [release](https://github.com/Okxmir/new-super-mario-bros-2-recompiled/releases/tag/v1.1.4) |
 | [OpenXW](https://github.com/elyosh/OpenXW) | DOS | 3.9 | 147 | 2026-12-20 |  | [release](https://github.com/elyosh/OpenXW/releases/tag/v0.0.3) |
 | [Pandora's Tower (pandora-tower-pc)](https://github.com/RecompPort/pandora-tower-pc) | Wii | 3.9 | 74 | 2026-11-09 |  | [release](https://github.com/RecompPort/pandora-tower-pc/releases/tag/tower) · [reddit](https://www.reddit.com/r/decomps/comments/1xdhul0/ "u/Jane_Gomes · 5 upvotes · 4 comments") |
 | [Persona 2: Eternal Punishment (PersonaRM)](https://github.com/sargon494/PersonaRM) | PS1 | 3.9 | 30 | 2026-12-11 |  | [release](https://github.com/sargon494/PersonaRM/releases/tag/v0.3.7) |
 | [Persona 2: Innocent Sin (Persona 2 on Windows & Android (Persona2-PSP-Recomp))](https://github.com/Saumayd/Persona2-PSP-Recomp) | PS1 | 3.9 | 37 | 2026-12-19 |  | [release](https://github.com/Saumayd/Persona2-PSP-Recomp/releases/tag/v1.1) |
-| [Phantasy Star Nova (Phantasy Star Nova Recomp)](https://github.com/aggc01/phantasy-star-nova-recomp) | PS Vita | 3.9 | 49 | 2026-12-16 |  | [release](https://github.com/aggc01/phantasy-star-nova-recomp/releases/tag/v0.2.0) |
+| [Phantasy Star Nova (Phantasy Star Nova Recomp)](https://github.com/aggc01/phantasy-star-nova-recomp) | PS Vita | 3.9 | 50 | 2026-12-16 |  | [release](https://github.com/aggc01/phantasy-star-nova-recomp/releases/tag/v0.2.0) |
 | [Phantasy Star Portable 2 Infinity (PSP2I_Recomp)](https://github.com/zmbkilla/PSP2I_Recomp) | PSP | 3.9 | 42 | 2026-12-16 |  | [release](https://github.com/zmbkilla/PSP2I_Recomp/releases/tag/setup-0f82d3e) |
 | [Pilotwings Resort (Woohoo! Flight School)](https://github.com/thefixinhixon/woohoo-flight-school) | 3DS | 3.9 | 36 | 2026-12-09 |  | [release](https://github.com/thefixinhixon/woohoo-flight-school/releases/tag/v0.1.3) |
-| [Pro Evolution Soccer 2017 (PES 2017 Android)](https://github.com/dzakyraf/pes2017-recomp) | Xbox 360 | 3.9 | 134 | 2026-10-27 |  | [release](https://github.com/dzakyraf/pes2017-recomp/releases/tag/0.2.0) |
+| [Pro Evolution Soccer 2017 (PES 2017 Android)](https://github.com/dzakyraf/pes2017-recomp) | Xbox 360 | 3.9 | 135 | 2026-10-27 |  | [release](https://github.com/dzakyraf/pes2017-recomp/releases/tag/0.2.0) |
 | [R4: Ridge Racer Type 4 (Ridge Racer Type 4 Remaster)](https://github.com/RidgeRacerForever/RidgeRacerType4Modernized) | PS1 | 3.9 | 52 | 2026-11-27 |  | [release](https://github.com/RidgeRacerForever/RidgeRacerType4Modernized/releases/tag/v0.2.4) |
-| [Real Steel (ReCompiled Steel)](https://github.com/tokeneffortports/ReCompiledSteel) | Xbox 360 | 3.9 | 43 | 2026-10-20 |  | [release](https://github.com/tokeneffortports/ReCompiledSteel/releases/tag/v0.2.0) |
+| [Real Steel (ReCompiled Steel)](https://github.com/tokeneffortports/ReCompiledSteel) | Xbox 360 | 3.9 | 46 | 2026-10-20 |  | [release](https://github.com/tokeneffortports/ReCompiledSteel/releases/tag/v0.2.0) |
 | [Road Rash trilogy](https://github.com/BTr-RJ/RoadRashTrilogy_Recomp) | Genesis | 3.9 | 39 | 2026-11-15 |  | [release](https://github.com/BTr-RJ/RoadRashTrilogy_Recomp/releases/tag/v0.70) |
 | [Rocket: Robot on Wheels](https://github.com/ThatGuyMcd/Rocket-R) | N64 | 3.9 | 51 | 2026-10-06 |  | [release](https://github.com/ThatGuyMcd/Rocket-R/releases/tag/v.1.0.1) |
 | [Snowboard Kids](https://github.com/cdlewis/snowboardkids-recomp) | N64 | 3.9 | 40 | 2026-12-18 |  | [release](https://github.com/cdlewis/snowboardkids-recomp/releases/tag/v1.0.10) |
@@ -1129,11 +1131,11 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Super Smash Bros. for Nintendo 3DS](https://github.com/nvd123-YT/SuperSmashBros3DSRECOMP) | 3DS | 3.9 | 30 | 2026-12-01 |  | [release](https://github.com/nvd123-YT/SuperSmashBros3DSRECOMP/releases/tag/v1.0.2) |
 | [Syndicate (synd: Syndicate Plus 64bit)](https://github.com/Buyukcaglar/synd) | DOS | 3.9 | 34 | 2026-12-07 |  | [release](https://github.com/Buyukcaglar/synd/releases/tag/v1.2) |
 | [Tekken 6 (XEX Recomp)](https://github.com/PotatoRecomp/Tekken6-XEXRecomp) | Xbox 360 | 3.9 | 64 | 2026-12-09 |  | [release](https://github.com/PotatoRecomp/Tekken6-XEXRecomp/releases/tag/V4) |
-| [Tenchu: Return from Darkness (Tenchu: Return from Darkness - HoloCatt Recomp Project)](https://github.com/Llamapixels/TenchuRFDRecomp) | Xbox | 3.9 | 51 | 2026-11-04 |  |  |
+| [Tenchu: Return from Darkness (Tenchu: Return from Darkness - HoloCatt Recomp Project)](https://github.com/Llamapixels/TenchuRFDRecomp) | Xbox | 3.9 | 52 | 2026-11-04 |  |  |
 | [The Binding of Isaac: Rebirth (repentogxm)](https://github.com/0xl0cal/repentogxm) | PC | 3.9 | 55 | 2026-11-13 |  | [release](https://github.com/0xl0cal/repentogxm/releases/tag/v0.2.0-alpha) |
-| [The King of Fighters XII (typex2-recomp)](https://github.com/PabloVSouza/typex2-recomp) | Arcade | 3.9 | 38 | 2026-12-23 |  | [release](https://github.com/PabloVSouza/typex2-recomp/releases/tag/v0.10.5) |
-| [The Simpsons Game](https://github.com/YesterMester/TheSimpsonsGameRecomp) ⚠️ | Xbox 360 | 3.9 | 490 | 2026-11-15 |  | [release](https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/tag/v0.0.7.1) |
-| [Vigilante 8 (Vigilante-8-recomp)](https://github.com/GTTeancum/Vigilante-8-recomp) | PS1 | 3.9 | 32 | 2026-11-28 |  | [release](https://github.com/GTTeancum/Vigilante-8-recomp/releases/tag/v1.1) |
+| [The King of Fighters XII (typex2-recomp)](https://github.com/PabloVSouza/typex2-recomp) | Arcade | 3.9 | 39 | 2026-12-24 |  | [release](https://github.com/PabloVSouza/typex2-recomp/releases/tag/v0.10.6) |
+| [The Simpsons Game](https://github.com/YesterMester/TheSimpsonsGameRecomp) ⚠️ | Xbox 360 | 3.9 | 490 | 2026-12-24 |  | [release](https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/tag/v0.0.7.1) |
+| [Vigilante 8 (Vigilante-8-recomp)](https://github.com/GTTeancum/Vigilante-8-recomp) | PS1 | 3.9 | 31 | 2026-11-28 |  | [release](https://github.com/GTTeancum/Vigilante-8-recomp/releases/tag/v1.1) |
 | [Wipeout XL (Wipeout XL Recompiled)](https://github.com/NJH-1001/Wipeout2K97XL) | PS1 | 3.9 | 67 | 2026-10-23 |  | [release](https://github.com/NJH-1001/Wipeout2K97XL/releases/tag/v0.2.0) |
 | [WWE 2K15 (WWE 2K15 PC)](https://github.com/iMrBurn/wwe2k15-pc) | Xbox 360 | 3.9 | 33 | 2026-12-19 |  | [release](https://github.com/iMrBurn/wwe2k15-pc/releases/tag/v0.6.0-beta) |
 | [Xenoblade Chronicles: Definitive Edition (xc1de-ns2-recomp)](https://github.com/MorpheusCode117/xc1de-ns2-recomp) | Switch | 3.9 | 76 | 2026-12-20 |  | [release](https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/tag/0.0.4) |
@@ -1141,19 +1143,17 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Yu-Gi-Oh! GX Tag Force (Tag Force Recomp (preview))](https://github.com/Artknighty/tagforcerecomp-preview) | PSP | 3.9 | 41 | 2026-11-11 |  | [release](https://github.com/Artknighty/tagforcerecomp-preview/releases/tag/v0.6.0) |
 | [Zone of the Enders (ZOE-Recompiled)](https://github.com/Yaz-Myst/ZOE-Recompiled) | PS2 | 3.9 | 85 | 2026-11-14 |  | [release](https://github.com/Yaz-Myst/ZOE-Recompiled/releases/tag/v1.1.0) |
 | [The Incredible Hulk (The Incredible Hulk Recompiled)](https://github.com/TekRantGaming/incredible-hulk-recompiled) | Xbox 360 | 3.9 | 23 | 2026-12-21 |  | [release](https://github.com/TekRantGaming/incredible-hulk-recompiled/releases/tag/v0.0.1) |
-| [inFamous (inFAMOUSreborn)](https://github.com/whompay/inFAMOUSreborn) ⚠️ | PS3 | 3.8 | 579 | 2026-11-17 |  | [release](https://github.com/whompay/inFAMOUSreborn/releases/tag/1.1) |
-| [007: From Russia with Love (007: From Russia with Love - XBE Recomp)](https://github.com/TGP482/007FRWL-XBERecomp) | og xbox | 3.8 | 217 | 2026-12-22 |  | [release](https://github.com/TGP482/007FRWL-XBERecomp/releases/tag/V2) · [reddit](https://www.reddit.com/r/decomps/comments/1xe5xap/ "u/Flaky_Improvement_84 · 49 upvotes · 14 comments") |
-| [1NSANE](https://github.com/AntAir267/1nsane-recompiled) ⚠️ | PC | 3.8 | 26 | 2026-12-23 |  |  |
-| [Aggressive Inline](https://github.com/AsukaNeo/aggro-royale) ⚠️ | Xbox | 3.8 | 8 | 2026-12-22 |  | [release](https://github.com/AsukaNeo/aggro-royale/releases/tag/v1.2.0) |
+| [inFamous (inFAMOUSreborn)](https://github.com/whompay/inFAMOUSreborn) ⚠️ | PS3 | 3.8 | 578 | 2026-11-17 |  | [release](https://github.com/whompay/inFAMOUSreborn/releases/tag/1.1) |
+| [007: From Russia with Love (007: From Russia with Love - XBE Recomp)](https://github.com/TGP482/007FRWL-XBERecomp) | og xbox | 3.8 | 218 | 2026-12-24 |  | [release](https://github.com/TGP482/007FRWL-XBERecomp/releases/tag/V2) · [reddit](https://www.reddit.com/r/decomps/comments/1xe5xap/ "u/Flaky_Improvement_84 · 49 upvotes · 14 comments") |
+| [1NSANE (1NSANE-recompiled)](https://github.com/AntAir267/1nsane-recompiled) ⚠️ | PC | 3.8 | 26 | 2026-12-23 |  |  |
 | [America's Army: Rise of a Soldier (AARoaS-XBERecomp)](https://github.com/PepperBelly01/AARoaS-XBERecomp) ⚠️ | og xbox | 3.8 | 26 | 2026-12-22 |  | [release](https://github.com/PepperBelly01/AARoaS-XBERecomp/releases/tag/v1.3) |
 | [Animal Crossing: City Folk (Animal Crossing: City Folk Recompiled)](https://github.com/rob646464/city-folk-recompiled) ⚠️ | Wii | 3.8 | 16 | 2026-12-03 |  | [release](https://github.com/rob646464/city-folk-recompiled/releases/tag/v1.0.5) |
-| [APB — All Points Bulletin](https://github.com/Qilin1066/ApbArcade--QilinRecomp) ⚠️ | Arcade | 3.8 | 1 | 2026-12-22 |  | [release](https://github.com/Qilin1066/ApbArcade--QilinRecomp/releases/tag/v0.27.4) |
+| [APB — All Points Bulletin](https://github.com/Qilin1066/ApbArcade--QilinRecomp) ⚠️ | Arcade | 3.8 | 1 | 2026-12-24 |  | [release](https://github.com/Qilin1066/ApbArcade--QilinRecomp/releases/tag/v0.27.4) |
 | [Baroque (Baroque Recompiled (PS1))](https://github.com/goodshepherd23/Baroque-PS1-Recompiled) ⚠️ | PS1 | 3.8 | 10 | 2026-11-28 |  | [release](https://github.com/goodshepherd23/Baroque-PS1-Recompiled/releases/tag/v0.1.7) |
 | [Battle Arena Toshinden (Battle Arena Toshinden Recompiled)](https://github.com/mstan/BattleArenaToshindenRecomp) ⚠️ | PS1 | 3.8 | 25 | 2026-12-08 |  | [release](https://github.com/mstan/BattleArenaToshindenRecomp/releases/tag/v0.1.5) |
-| [BattleTanx: Global Assault (BTGARecomp)](https://github.com/wootbeer/btgarecomp) ⚠️ | N64 | 3.8 | 24 | 2026-11-22 |  | [release](https://github.com/wootbeer/btgarecomp/releases/tag/v0.1.13) |
+| [BattleTanx: Global Assault](https://github.com/wootbeer/btgarecomp) ⚠️ | N64 | 3.8 | 24 | 2026-12-24 |  | [release](https://github.com/wootbeer/btgarecomp/releases/tag/v0.1.14) |
 | [Beetle Adventure Racing! (Beetle Adventure Racing! Recomp)](https://github.com/danielgomesvieira2000/beetle-adventure-racing-recomp) ⚠️ | N64 | 3.8 | 85 | 2026-09-20 |  | [release](https://github.com/danielgomesvieira2000/beetle-adventure-racing-recomp/releases/tag/v0.4.2-alpha) |
-| [Beyond Oasis (Beyond Oasis Recomp)](https://github.com/OriginalSwayze/beyond-oasis-recomp) ⚠️ | SNES | 3.8 | 26 | 2026-12-14 |  | [release](https://github.com/OriginalSwayze/beyond-oasis-recomp/releases/tag/v1.9) |
-| [Blood Wake (Blood Wake Recomp)](https://github.com/minimalice92/bloodwake-recomp) ⚠️ | og xbox | 3.8 | 29 | 2026-11-08 |  | [release](https://github.com/minimalice92/bloodwake-recomp/releases/tag/v0.3.3) |
+| [Beyond Oasis (Beyond Oasis Recomp)](https://github.com/OriginalSwayze/beyond-oasis-recomp) ⚠️ | SNES | 3.8 | 27 | 2026-12-14 |  | [release](https://github.com/OriginalSwayze/beyond-oasis-recomp/releases/tag/v1.9) |
 | [Bomberman Online (Bomberman Online Recompiled)](https://github.com/nvd123-YT/BombermanOnlineRecomp) ⚠️ | Dreamcast | 3.8 | 20 | 2026-11-15 |  |  |
 | [Bomberman Party Edition (Bomberman Party Edition Recomp)](https://github.com/TechnicallyComputers/BombermanPartyEditionRecomp) ⚠️ | PS1 | 3.8 | 12 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/BombermanPartyEditionRecomp/releases/tag/v0.3.18) |
 | [Bomberman World (Bomberman World Recompiled)](https://github.com/TechnicallyComputers/Bomberman-World-Recomp) ⚠️ | PS1 | 3.8 | 16 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/Bomberman-World-Recomp/releases/tag/v0.1.21) |
@@ -1164,12 +1164,12 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Dark Cloud (DC_Recomp)](https://github.com/TheBozos/DC_Recomp) ⚠️ | PS2 | 3.8 | 28 | 2026-12-22 |  | [release](https://github.com/TheBozos/DC_Recomp/releases/tag/v0.9.0) |
 | [Def Jam: Fight for NY (vh-ssantos)](https://github.com/vh-ssantos/DefJam-xbox-RE) ⚠️ | Xbox | 3.8 | 11 | 2026-10-21 |  | [release](https://github.com/vh-ssantos/DefJam-xbox-RE/releases/tag/v0.5.0) |
 | [deSPIRIA (deSPIRIA reBIRTH)](https://github.com/goodshepherd23/deSPIRIA-DreamRecomp) ⚠️ | Dreamcast | 3.8 | 10 | 2026-12-23 |  | [release](https://github.com/goodshepherd23/deSPIRIA-DreamRecomp/releases/tag/v0.1.10) |
-| [Destruction Derby 2 (DD2 Enhanced)](https://github.com/Stormy1701/dd2enhanced) ⚠️ | PS1 | 3.8 | 22 | 2026-12-03 |  | [release](https://github.com/Stormy1701/dd2enhanced/releases/tag/v0.1.6) |
+| [Destruction Derby 2 (DD2 Enhanced)](https://github.com/Stormy1701/dd2enhanced) ⚠️ | PS1 | 3.8 | 23 | 2026-12-03 |  | [release](https://github.com/Stormy1701/dd2enhanced/releases/tag/v0.1.6) |
 | [Devil's Third (Devil's Third Recomp)](https://github.com/SideKickSpam/devils-third-recomp) ⚠️ | Wii U | 3.8 | 19 | 2026-12-20 |  | [release](https://github.com/SideKickSpam/devils-third-recomp/releases/tag/v0.2.6) |
 | [Dino Crisis (Dino Crisis Recompiled)](https://github.com/alexbeavs-ps1-ports/dino-crisis-recomp) ⚠️ | PS1 | 3.8 | 25 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/dino-crisis-recomp/releases/tag/v0.1.5) |
 | [Donkey Kong (DK94 Recomp)](https://github.com/gnome41/DK94-SGB) ⚠️ | Game Boy | 3.8 | 13 | 2026-10-27 |  | [release](https://github.com/gnome41/DK94-SGB/releases/tag/v1.3.0) |
-| [Donkey Kong Country (Donkey Kong Country Recomp)](https://github.com/mpolizel/DK1SNESRecomp) ⚠️ | SNES | 3.8 | 11 | 2026-12-19 |  | [release](https://github.com/mpolizel/DK1SNESRecomp/releases/tag/v0.2.3) |
-| [Donkey Kong Country 2 (Donkey Kong Country 2 Recomp)](https://github.com/mpolizel/DK2SNSRecomp) ⚠️ | SNES | 3.8 | 11 | 2026-12-19 |  | [release](https://github.com/mpolizel/DK2SNSRecomp/releases/tag/v0.2.4) |
+| [Donkey Kong Country (Donkey Kong Country Recomp)](https://github.com/mpolizel/DK1SNESRecomp) ⚠️ | SNES | 3.8 | 11 | 2026-12-23 |  | [release](https://github.com/mpolizel/DK1SNESRecomp/releases/tag/v0.2.4) |
+| [Donkey Kong Country 2 (Donkey Kong Country 2 Recomp)](https://github.com/mpolizel/DK2SNSRecomp) ⚠️ | SNES | 3.8 | 11 | 2026-12-23 |  | [release](https://github.com/mpolizel/DK2SNSRecomp/releases/tag/v0.2.5) |
 | [Donkey Kong Country 3: Dixie Kong's Double Trouble! (DKC3Recomp)](https://github.com/elliotttate/DKC3Recomp) ⚠️ | SNES | 3.8 | 169 | 2026-09-13 |  | [release](https://github.com/elliotttate/DKC3Recomp/releases/tag/v0.0.6) |
 | [Dr. Mario (DrMarioNesRecomp)](https://github.com/mstan/DrMarioNesRecomp) ⚠️ | NES | 3.8 | 22 | 2026-12-02 |  | [release](https://github.com/mstan/DrMarioNesRecomp/releases/tag/v1.4.0) |
 | [Dragon Ball Z: Budokai HD Collection (DBZ-Budokai-1-HD-Collection)](https://github.com/novapowers0/DBZ-Budokai-1-HD-Collection) | PS3 | 3.8 | 14 | 2026-09-11 |  | [release](https://github.com/novapowers0/DBZ-Budokai-1-HD-Collection/releases/tag/v1.0.0) |
@@ -1177,32 +1177,32 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Dragon Ball Z: The Legacy of Goku II (Dragon Ball Z: The Legacy of Goku II Recomp)](https://github.com/mstan/DragonBallZLegacyofGokuIIRecomp) ⚠️ | GBA | 3.8 | 21 | 2026-12-05 |  | [release](https://github.com/mstan/DragonBallZLegacyofGokuIIRecomp/releases/tag/v0.0.7) |
 | [Dragon Valor (Dragon Valor Recompiled)](https://github.com/victor-takai/dragon-valor-recomp) ⚠️ | PS1 | 3.8 | 17 | 2026-11-30 |  |  |
 | [Duck Hunt (DuckHuntNESRecomp)](https://github.com/mstan/DuckHuntNESRecomp) ⚠️ | NES | 3.8 | 22 | 2026-12-02 |  | [release](https://github.com/mstan/DuckHuntNESRecomp/releases/tag/v1.3.0) |
-| [Dynasty Warriors 5: Xtreme Legends](https://github.com/TheSlackbringer/dw5xl-recomp) ⚠️ | PS2 | 3.8 | 17 | 2026-11-13 |  | [release](https://github.com/TheSlackbringer/dw5xl-recomp/releases/tag/v0.1.0-beta.11) |
-| [F-117A Nighthawk Stealth Fighter 2.0 (OpenNighthawk)](https://github.com/TideGear/OpenNighthawk) ⚠️ | DOS | 3.8 | 12 | 2026-12-23 |  | [release](https://github.com/TideGear/OpenNighthawk/releases/tag/v2026.12.22) |
+| [Dynasty Warriors 5: Xtreme Legends](https://github.com/TheSlackbringer/dw5xl-recomp) ⚠️ | PS2 | 3.8 | 17 | 2026-12-23 |  | [release](https://github.com/TheSlackbringer/dw5xl-recomp/releases/tag/v0.1.0-beta.12) |
+| [F-117A Nighthawk Stealth Fighter 2.0 (OpenNighthawk)](https://github.com/TideGear/OpenNighthawk) ⚠️ | DOS | 3.8 | 12 | 2026-12-24 |  | [release](https://github.com/TideGear/OpenNighthawk/releases/tag/v2026.12.22) |
 | [Fight Night Champion (Fight Night Champion Recompiled)](https://github.com/zonehammer/fightnight-recomp) ⚠️ | Xbox 360 | 3.8 | 12 | 2026-12-18 |  | [release](https://github.com/zonehammer/fightnight-recomp/releases/tag/v0.1.14) |
-| [Fight Night Round 3 (Fight Night Round 3 Recomp)](https://github.com/djultra64/Fight-Night-Round-3-Recomp) ⚠️ | Xbox 360 | 3.8 | 29 | 2026-12-16 |  | [release](https://github.com/djultra64/Fight-Night-Round-3-Recomp/releases/tag/v1.0.9) |
-| [Fighting Vipers (fighting-vipers-recomp)](https://github.com/tmcleroy/fighting-vipers-recomp) ⚠️ | Saturn | 3.8 | 10 | 2026-12-23 |  | [release](https://github.com/tmcleroy/fighting-vipers-recomp/releases/tag/v0.4.0) |
+| [Fight Night Round 3 (Fight Night Round 3 Recomp)](https://github.com/djultra64/Fight-Night-Round-3-Recomp) ⚠️ | Xbox 360 | 3.8 | 29 | 2026-12-23 |  | [release](https://github.com/djultra64/Fight-Night-Round-3-Recomp/releases/tag/v1.0.10) |
+| [Fighting Vipers (fighting-vipers-recomp)](https://github.com/tmcleroy/fighting-vipers-recomp) ⚠️ | Saturn | 3.8 | 10 | 2026-12-24 |  | [release](https://github.com/tmcleroy/fighting-vipers-recomp/releases/tag/v0.4.0) |
 | [Final Fantasy VII (GJ Materia)](https://github.com/goodjoeth/gj-materia) ⚠️ | PC | 3.8 | 13 | 2026-12-04 |  | [release](https://github.com/goodjoeth/gj-materia/releases/tag/v1.4) |
 | [Fire Emblem: Fortune's Weave (fefw-recomp)](https://github.com/GregorioRuiz98/fefw-recomp) ⚠️ | switch2 | 3.8 | 17 | 2026-11-23 |  |  |
-| [Forza Motorsport 3 (FM3 ReGPU recomp)](https://github.com/braaap-stututu/FM3-ReGPU) ⚠️ | Xbox 360 | 3.8 | 15 | 2026-12-20 |  |  |
+| [Forza Motorsport 3 (FM3 ReGPU recomp)](https://github.com/braaap-stututu/FM3-ReGPU) ⚠️ | Xbox 360 | 3.8 | 16 | 2026-12-20 |  |  |
 | [Geist (Geist-Recompiled)](https://github.com/LegendarySavageGamer/Geist-Recomp) ⚠️ | GameCube | 3.8 | 12 | 2026-11-30 |  | [release](https://github.com/LegendarySavageGamer/Geist-Recomp/releases/tag/v2.12) |
 | [Godzilla: Save the Earth (Godzilla-Save-the-Earth-Xbox-static-recompilation)](https://github.com/JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation) ⚠️ | og xbox | 3.8 | 12 | 2026-12-09 |  | [release](https://github.com/JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation/releases/tag/v0.3.1) |
 | [Goemon's Great Adventure (GGA Recompiled)](https://github.com/DreaXer/GGARecomp) ⚠️ | N64 | 3.8 | 12 | 2026-11-12 |  |  |
 | [Grand Theft Auto 2 (Grand Theft Auto 2 Recompiled - Android)](https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android) ⚠️ | Mobile | 3.8 | 21 | 2026-12-18 |  | [release](https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android/releases/tag/v1.0.0) |
-| [Gravity Rush (gravity-rush-recomp)](https://github.com/notquite28/gravity-rush-recomp) ⚠️ | PS Vita | 3.8 | 24 | 2026-12-22 |  | [release](https://github.com/notquite28/gravity-rush-recomp/releases/tag/bootstrap-v0.4.5) |
+| [Grand Theft Auto: Liberty City Stories (GTA: Liberty City Stories PC)](https://github.com/illustricious/gta-lcs-pc) ⚠️ | Mobile | 3.8 | 12 | 2026-12-24 |  | [release](https://github.com/illustricious/gta-lcs-pc/releases/tag/v0.4.0) |
+| [Gravity Rush (gravity-rush-recomp)](https://github.com/notquite28/gravity-rush-recomp) ⚠️ | PS Vita | 3.8 | 25 | 2026-12-23 |  | [release](https://github.com/notquite28/gravity-rush-recomp/releases/tag/bootstrap-v0.4.5) |
 | [Hatsune Miku: Project DIVA Extend (DivaExtendRecomp)](https://github.com/abdiCobos/DivaExtendRecomp) ⚠️ | PSP | 3.8 | 19 | 2026-12-23 |  | [release](https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.10.9) |
-| [Head Hunter (HeadHunterRecomp)](https://github.com/DCRecomp/HeadHunterRecomp) ⚠️ | Dreamcast | 3.8 | 12 | 2026-12-22 |  |  |
+| [Head Hunter (HeadHunterRecomp)](https://github.com/DCRecomp/HeadHunterRecomp) ⚠️ | Dreamcast | 3.8 | 13 | 2026-12-24 |  |  |
 | [Hellnight (Hell Night: Dark Messiah Recompiled)](https://github.com/goodshepherd23/Hellnight-Recompiled) ⚠️ | PS1 | 3.8 | 11 | 2026-11-19 |  | [release](https://github.com/goodshepherd23/Hellnight-Recompiled/releases/tag/v0.1.11) |
-| [I-Ninja (I-Ninja Recompiled)](https://github.com/jeremybris/I-Ninja-Recompiled) ⚠️ | og xbox | 3.8 | 17 | 2026-12-17 |  | [release](https://github.com/jeremybris/I-Ninja-Recompiled/releases/tag/v1.3.0) |
+| [I-Ninja (I-Ninja Recompiled)](https://github.com/jeremybris/I-Ninja-Recompiled) ⚠️ | og xbox | 3.8 | 18 | 2026-12-17 |  | [release](https://github.com/jeremybris/I-Ninja-Recompiled/releases/tag/v1.3.0) |
 | [Inazuma Eleven 3: Sekai heno Chousen!! The Ogre (Inazuma Eleven 3: The Ogre — Recomp)](https://github.com/matheus2x/ie3ogre-nds-recomp) ⚠️ | DS | 3.8 | 16 | 2026-12-14 |  | [release](https://github.com/matheus2x/ie3ogre-nds-recomp/releases/tag/v0.1.42) |
 | [International Superstar Soccer 2000 (Mabecs International Superstar Soccer 2000 Recomp)](https://github.com/Mabec-games/ISS2000-RECOMP) ⚠️ | N64 | 3.8 | 28 | 2026-12-04 |  | [release](https://github.com/Mabec-games/ISS2000-RECOMP/releases/tag/v1.7) |
-| [Jade Empire (Jade Empire Recompiled)](https://github.com/jeremybris/JadeEmpire-Recompiled) ⚠️ | og xbox | 3.8 | 18 | 2026-12-21 |  | [release](https://github.com/jeremybris/JadeEmpire-Recompiled/releases/tag/v0.6.3) |
+| [Jade Empire (Jade Empire Recompiled)](https://github.com/jeremybris/JadeEmpire-Recompiled) ⚠️ | og xbox | 3.8 | 19 | 2026-12-23 |  | [release](https://github.com/jeremybris/JadeEmpire-Recompiled/releases/tag/v0.6.4) |
 | [Jersey Devil](https://github.com/mstan/JerseyDevilRecomp) ⚠️ | PS1 | 3.8 | 10 | 2026-12-17 |  | [release](https://github.com/mstan/JerseyDevilRecomp/releases/tag/v0.3.3) |
-| [Jet Moto 2: Championship Edition (Jet Moto 2 Recompiled)](https://github.com/goodshepherd23/JetMoto2-Recomp) ⚠️ | PS1 | 3.8 | 15 | 2026-11-28 |  | [release](https://github.com/goodshepherd23/JetMoto2-Recomp/releases/tag/v0.1.6) |
+| [Jet Moto 2: Championship Edition (Jet Moto 2 Recompiled)](https://github.com/goodshepherd23/JetMoto2-Recomp) ⚠️ | PS1 | 3.8 | 16 | 2026-11-28 |  | [release](https://github.com/goodshepherd23/JetMoto2-Recomp/releases/tag/v0.1.6) |
 | [Jump Ultimate Stars (JUSDecomp)](https://github.com/piuzera/JUSDecomp) | DS | 3.8 | 12 | 2026-09-02 |  | [release](https://github.com/piuzera/JUSDecomp/releases/tag/v0.3.1) |
-| [Kingdoms of Amalur: Re-Reckoning (Open Amalur)](https://github.com/Mokomis/open-amalur-android) ⚠️ | PC | 3.8 | 27 | 2026-12-12 |  | [release](https://github.com/Mokomis/open-amalur-android/releases/tag/v0.1.46) |
 | [Kirby Air Riders (kar-ns2-recomp)](https://github.com/Duck912/kar-ns2-recomp) ⚠️ | switch2 | 3.8 | 14 | 2026-11-30 |  | [release](https://github.com/Duck912/kar-ns2-recomp/releases/tag/v0.1.5) |
-| [Legaia 2: Duel Saga (Mystics)](https://github.com/WeAreTommyBruh/Mystics) ⚠️ | PS2 | 3.8 | 12 | 2026-12-22 |  |  |
+| [Legaia 2: Duel Saga (Mystics)](https://github.com/WeAreTommyBruh/Mystics) ⚠️ | PS2 | 3.8 | 12 | 2026-12-23 |  |  |
 | [Lollipop Chainsaw (Lollipop Chainsaw Recomp)](https://github.com/kxrxh/lollipop-chainsaw-recomp) ⚠️ | Xbox 360 | 3.8 | 11 | 2026-12-19 |  | [release](https://github.com/kxrxh/lollipop-chainsaw-recomp/releases/tag/v0.1.26) |
 | [Majin and the Forsaken Kingdom (Majistic Recomp)](https://github.com/kelvynzucco/majistic-recomp) ⚠️ | Xbox 360 | 3.8 | 16 | 2026-12-03 |  | [release](https://github.com/kelvynzucco/majistic-recomp/releases/tag/v0.1.6) |
 | [Mario Kart Wii (WiiCompiled-Xbox-UWP)](https://github.com/itzjuan612/WiiCompiled-Xbox-UWP) | Wii | 3.8 | 10 | 2026-09-14 |  | [release](https://github.com/itzjuan612/WiiCompiled-Xbox-UWP/releases/tag/build8-10017) |
@@ -1217,23 +1217,23 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Mega Man X3 (MegamanX3SNESRecomp)](https://github.com/mstan/MegamanX3SNESRecomp) ⚠️ | SNES | 3.8 | 23 | 2026-12-16 |  | [release](https://github.com/mstan/MegamanX3SNESRecomp/releases/tag/snes-unify-20261205) |
 | [Metal Slug X (Metal Slug X Recompiled)](https://github.com/TechnicallyComputers/Metal-Slug-X-Recomp) ⚠️ | PS1 | 3.8 | 17 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/Metal-Slug-X-Recomp/releases/tag/v0.1.21) |
 | [Metroid Prime Hunters (Hunters Recomp)](https://github.com/aabrole/HuntersRecomp) ⚠️ | DS | 3.8 | 49 | 2026-09-06 |  | [release](https://github.com/aabrole/HuntersRecomp/releases/tag/v0.2.5) |
-| [Midnight Club 3: DUB Edition Remix (Midnight Club 3: ReDUB)](https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB) ⚠️ | og xbox | 3.8 | 26 | 2026-12-06 |  | [release](https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB/releases/tag/v0.2.10) |
+| [Midnight Club 3: DUB Edition Remix (Midnight Club 3: ReDUB)](https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB) ⚠️ | og xbox | 3.8 | 27 | 2026-12-06 |  | [release](https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB/releases/tag/v0.2.10) |
 | [Midnight Club II (MC2Recomp)](https://github.com/jcoker85/MC2Recomp) ⚠️ | PS2 | 3.8 | 17 | 2026-11-13 |  | [release](https://github.com/jcoker85/MC2Recomp/releases/tag/v0.5) |
-| [MLB Power Pros 2008 (MLBPowerPros2008Recomp)](https://github.com/HopeAero/MLBPowerPros2008Recomp) ⚠️ | Wii | 3.8 | 15 | 2026-12-23 |  | [release](https://github.com/HopeAero/MLBPowerPros2008Recomp/releases/tag/v0.1.8.1) |
+| [MLB Power Pros 2008 (MLBPowerPros2008Recomp)](https://github.com/HopeAero/MLBPowerPros2008Recomp) ⚠️ | Wii | 3.8 | 15 | 2026-12-24 |  | [release](https://github.com/HopeAero/MLBPowerPros2008Recomp/releases/tag/v0.2.0) |
 | [Monster Hunter 3 Ultimate (MH3U-NativePC)](https://github.com/G30vamv/MH3U-NativePC) ⚠️ | Wii U | 3.8 | 14 | 2026-11-16 |  | [release](https://github.com/G30vamv/MH3U-NativePC/releases/tag/v0.9.20) |
-| [Mortal Kombat Trilogy (mortal-kombat-trilogy-recomp)](https://github.com/alexbeavs-ps1-ports/mortal-kombat-trilogy-recomp) ⚠️ | PS1 | 3.8 | 15 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/mortal-kombat-trilogy-recomp/releases/tag/v0.1.5) |
-| [MotorStorm: Apocalypse (motorstorm-apocalypse-pc)](https://github.com/millennium-h4x0r/motorstorm-apocalypse-pc) ⚠️ | PS3 | 3.8 | 17 | 2026-12-17 |  | [release](https://github.com/millennium-h4x0r/motorstorm-apocalypse-pc/releases/tag/v0.3.3) |
+| [Mortal Kombat Trilogy (mortal-kombat-trilogy-recomp)](https://github.com/alexbeavs-ps1-ports/mortal-kombat-trilogy-recomp) ⚠️ | PS1 | 3.8 | 16 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/mortal-kombat-trilogy-recomp/releases/tag/v0.1.5) |
+| [MotorStorm: Apocalypse (motorstorm-apocalypse-pc)](https://github.com/millennium-h4x0r/motorstorm-apocalypse-pc) ⚠️ | PS3 | 3.8 | 18 | 2026-12-17 |  | [release](https://github.com/millennium-h4x0r/motorstorm-apocalypse-pc/releases/tag/v0.3.3) |
 | [MotorStorm: Pacific Rift (motorstorm-pacific-rift-pc)](https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc) ⚠️ | PS3 | 3.8 | 14 | 2026-12-17 |  | [release](https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/tag/v0.3.3) |
 | [Muscle March (Muscle March Recomp)](https://github.com/tmcleroy/muscle-march-recomp) ⚠️ | Wii | 3.8 | 22 | 2026-12-14 |  |  |
 | [Naruto: Clash of Ninja (ClashOfNinja-recomp)](https://github.com/mapleleafjack/ClashOfNinja-recomp) ⚠️ | GameCube | 3.8 | 13 | 2026-11-03 |  | [release](https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2) |
 | [Need for Speed: Carbon Collector's Edition (Need for Speed Carbon CE Recomp)](https://github.com/mkalkhoven-po/nfs-carbon-ce-recomp) ⚠️ | Xbox 360 | 3.8 | 27 | 2026-12-14 |  |  |
-| [Need for Speed: Most Wanted (NFSMW Recompiled)](https://github.com/madelrandel-blip/NFSMW-Recompiled) | Xbox 360 | 3.8 | 278 | 2026-11-05 |  | [release](https://github.com/madelrandel-blip/NFSMW-Recompiled/releases/tag/v1.0.2) |
+| [Need for Speed: Most Wanted (NFSMW Recompiled)](https://github.com/madelrandel-blip/NFSMW-Recompiled) | Xbox 360 | 3.8 | 279 | 2026-11-05 |  | [release](https://github.com/madelrandel-blip/NFSMW-Recompiled/releases/tag/v1.0.2) |
 | [NFL Blitz 2003 (NFLBlitz2003-PC)](https://github.com/8bitninja64/NFLBlitz2003-PC) ⚠️ | GameCube | 3.8 | 11 | 2026-12-11 |  | [release](https://github.com/8bitninja64/NFLBlitz2003-PC/releases/tag/v1.4) |
 | [NFL Head Coach 09 (NFL Head Coach 09 Static Recomp)](https://github.com/tools81/nfl-head-coach-09-static-recomp) ⚠️ | Xbox 360 | 3.8 | 26 | 2026-12-10 |  | [release](https://github.com/tools81/nfl-head-coach-09-static-recomp/releases/tag/v1.12.0) |
 | [NHL 2K8 (NHL 2K8 Recompiled)](https://github.com/anishchandra24/NHL2K8-Recompiled) ⚠️ | Xbox 360 | 3.8 | 19 | 2026-12-21 |  | [release](https://github.com/anishchandra24/NHL2K8-Recompiled/releases/tag/v1.4.0) |
 | [NHL Legacy (NHL Legacy Recomp)](https://github.com/puckhead73/nhl-legacy-recomp) ⚠️ | Xbox 360 | 3.8 | 77 | 2026-07-22 |  | [release](https://github.com/puckhead73/nhl-legacy-recomp/releases/tag/v0.6.0) |
 | [Outpost Kaloki X (outpost-kaloki-x-recompiled)](https://github.com/TekRantGaming/outpost-kaloki-x-recompiled) ⚠️ | Xbox 360 | 3.8 | 10 | 2026-12-03 |  | [release](https://github.com/TekRantGaming/outpost-kaloki-x-recompiled/releases/tag/v2.0.0) |
-| [Parasite Eve 2 HD Remaster](https://github.com/faligame/Parasite-Eve-2-HD-Remaster) | PS1 | 3.8 | 341 | 2026-12-20 |  | [release](https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/tag/v0.1.1) |
+| [Parasite Eve 2 HD Remaster](https://github.com/faligame/Parasite-Eve-2-HD-Remaster) | PS1 | 3.8 | 345 | 2026-12-20 |  | [release](https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/tag/v0.1.1) |
 | [Perfect Dark (N64)](https://github.com/n64hub/perfect-dark-recomp) ⚠️ | N64 | 3.8 | 10 | 2026-12-06 |  | [release](https://github.com/n64hub/perfect-dark-recomp/releases/tag/v0.1.16) |
 | [Pokémon Red and Blue (PokemonRedAndBlueRecomp)](https://github.com/mstan/PokemonRedAndBlueRecomp) ⚠️ | Game Boy | 3.8 | 13 | 2026-12-13 |  | [release](https://github.com/mstan/PokemonRedAndBlueRecomp/releases/tag/v0.2.0) |
 | [Pokémon: Let's Go, Pikachu! (Cerulean)](https://github.com/teton-dev/Cerulean) ⚠️ | Mobile | 3.8 | 26 | 2026-12-06 |  | [release](https://github.com/teton-dev/Cerulean/releases/tag/v1.4) |
@@ -1241,75 +1241,79 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Quest 64](https://github.com/Rainchus/Quest64-Recomp) | N64 | 3.8 | 292 | 2026-09-29 |  | [release](https://github.com/Rainchus/Quest64-Recomp/releases/tag/v0.1) |
 | [Quest 64 (Quest 64 Tale: Recompiled)](https://github.com/boricuapab/quest64tale-recompiled) ⚠️ | N64 | 3.8 | 19 | 2026-11-02 |  | [release](https://github.com/boricuapab/quest64tale-recompiled/releases/tag/v1.1.6) |
 | [Rampage Through Time (Rampage---Through-Time-Recomp)](https://github.com/TechnicallyComputers/Rampage---Through-Time-Recomp) ⚠️ | PS1 | 3.8 | 13 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/Rampage---Through-Time-Recomp/releases/tag/v0.1.23) |
-| [Red Dead Revolver (RDR-XBERecomp)](https://github.com/TGP482/RDR-XBERecomp) | Xbox | 3.8 | 240 | 2026-12-22 |  | [release](https://github.com/TGP482/RDR-XBERecomp/releases/tag/V2) |
+| [Red Dead Revolver (RDR-XBERecomp)](https://github.com/TGP482/RDR-XBERecomp) | Xbox | 3.8 | 243 | 2026-12-22 |  | [release](https://github.com/TGP482/RDR-XBERecomp/releases/tag/V2) |
 | [Resident Evil 3: Nemesis (resident-evil-3-recomp)](https://github.com/alexbeavs-ps1-ports/resident-evil-3-recomp) ⚠️ | PS1 | 3.8 | 20 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/resident-evil-3-recomp/releases/tag/v0.1.5) |
-| [Road Rash: Jailbreak (Jailbreak Recomp)](https://github.com/Hotwire114/jailbreak-recomp) ⚠️ | PS1 | 3.8 | 29 | 2026-12-08 |  | [release](https://github.com/Hotwire114/jailbreak-recomp/releases/tag/v1.2.9) |
+| [Road Rash: Jailbreak (Jailbreak Recomp)](https://github.com/Hotwire114/jailbreak-recomp) ⚠️ | PS1 | 3.8 | 29 | 2026-12-23 |  | [release](https://github.com/Hotwire114/jailbreak-recomp/releases/tag/v1.3.0) |
 | [Roll Away / Kula World (PSX PC recomp)](https://github.com/Bitsandbreakpoints/roll-away-psx-pc-recomp) ⚠️ | PS1 | 3.8 | 20 | 2026-11-09 |  | [release](https://github.com/Bitsandbreakpoints/roll-away-psx-pc-recomp/releases/tag/v2.8.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xdli8m/ "u/BitsandBreakpoints · 21 upvotes · 2 comments") |
 | [San Francisco Rush 2049](https://github.com/n64hub/rush-2049-recomp) ⚠️ | N64 | 3.8 | 25 | 2026-12-06 |  | [release](https://github.com/n64hub/rush-2049-recomp/releases/tag/v0.1.82) |
 | [Saru Get You: Saru Saru Daisakusen (Ape Escape Mind Over Monkey)](https://github.com/jackgllghr/bigmission-recomp) ⚠️ | PSP | 3.8 | 15 | 2026-11-12 |  | [release](https://github.com/jackgllghr/bigmission-recomp/releases/tag/v0.3.1) |
-| [Secret of Evermore (Evertopia)](https://github.com/PoultryTumor/Evertopia) ⚠️ | SNES | 3.8 | 22 | 2026-12-22 |  | [release](https://github.com/PoultryTumor/Evertopia/releases/tag/v1.3.0) |
+| [Secret of Evermore (Evertopia)](https://github.com/PoultryTumor/Evertopia) ⚠️ | SNES | 3.8 | 23 | 2026-12-24 |  | [release](https://github.com/PoultryTumor/Evertopia/releases/tag/v1.3.1) |
 | [Sega Superstars Tennis (Sega-Superstars-Tennis-ReMatch)](https://github.com/m1ndcrap/Sega-Superstars-Tennis-ReMatch) ⚠️ | Xbox 360 | 3.8 | 24 | 2026-12-19 |  | [release](https://github.com/m1ndcrap/Sega-Superstars-Tennis-ReMatch/releases/tag/v0.6.1) |
-| [Shadow the Hedgehog](https://github.com/FoxWorkshop/ShadowRecomp) | Xbox | 3.8 | 498 | 2026-12-17 |  | [release](https://github.com/FoxWorkshop/ShadowRecomp/releases/tag/v1.0.1) |
-| [Shantae](https://github.com/vibecodekun/shantaerecomp) ⚠️ | Game Boy Color | 3.8 | 15 | 2026-10-22 |  | [release](https://github.com/vibecodekun/shantaerecomp/releases/tag/v0.2.0) |
+| [Shadow the Hedgehog](https://github.com/FoxWorkshop/ShadowRecomp) | Xbox | 3.8 | 497 | 2026-12-17 |  | [release](https://github.com/FoxWorkshop/ShadowRecomp/releases/tag/v1.0.1) |
+| [Shantae](https://github.com/vibecodekun/shantaerecomp) ⚠️ | Game Boy Color | 3.8 | 16 | 2026-10-22 |  | [release](https://github.com/vibecodekun/shantaerecomp/releases/tag/v0.2.0) |
 | [Shin Kidō Senki Gundam Wing: Endless Duel (Gundam Wing Endless Duel Recomp)](https://github.com/TechnicallyComputers/GundamWingEndlessDuelSNESRecomp) ⚠️ | SNES | 3.8 | 13 | 2026-12-16 |  | [release](https://github.com/TechnicallyComputers/GundamWingEndlessDuelSNESRecomp/releases/tag/v0.1.12) |
 | [Sonic Blast (SonicBlastGGRecomp)](https://github.com/mstan/SonicBlastGGRecomp) ⚠️ | Master System/Game Gear | 3.8 | 11 | 2026-12-07 |  |  |
-| [Sonic Colors (SonicColorsRecomp)](https://github.com/VoltTMC/SonicColorsRecomp) ⚠️ | Wii | 3.8 | 24 | 2026-12-21 |  | [release](https://github.com/VoltTMC/SonicColorsRecomp/releases/tag/v0.5.7) |
+| [Sonic Colors (SonicColorsRecomp)](https://github.com/VoltTMC/SonicColorsRecomp) ⚠️ | Wii | 3.8 | 25 | 2026-12-21 |  | [release](https://github.com/VoltTMC/SonicColorsRecomp/releases/tag/v0.5.7) |
 | [Sonic the Hedgehog (8-bit) (SonicTheHedgehogSMSRecomp)](https://github.com/mstan/SonicTheHedgehogSMSRecomp) ⚠️ | Master System/Game Gear | 3.8 | 17 | 2026-12-07 |  |  |
 | [South Park: Let's Go Tower Defense Play! (TekRantGaming)](https://github.com/TekRantGaming/south-park-tower-defense-recompiled) ⚠️ | Xbox 360 | 3.8 | 19 | 2026-12-21 |  | [release](https://github.com/TekRantGaming/south-park-tower-defense-recompiled/releases/tag/v2.1.0) |
-| [Spyro the Dragon](https://github.com/SomeoneIsWorking/psx-spyro) ⚠️ | PS1 | 3.8 | 20 | 2026-12-23 |  | [release](https://github.com/SomeoneIsWorking/psx-spyro/releases/tag/v0.3.0) |
+| [Spyro the Dragon](https://github.com/SomeoneIsWorking/psx-spyro) ⚠️ | PS1 | 3.8 | 21 | 2026-12-24 |  | [release](https://github.com/SomeoneIsWorking/psx-spyro/releases/tag/v0.3.3) |
 | [Star Wars: Masters of Teräs Käsi (MastersOfTerasKasiRecomp)](https://github.com/TechnicallyComputers/MastersOfTerasKasiRecomp) ⚠️ | PS1 | 3.8 | 12 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/MastersOfTerasKasiRecomp/releases/tag/v0.3.17) |
 | [Super Bomberman 5](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp) ⚠️ | SNES | 3.8 | 23 | 2026-12-03 |  | [release](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/releases/tag/v3.2.3) |
 | [Super Mario 64](https://github.com/n64hub/super-mario-64-recomp) ⚠️ | N64 | 3.8 | 26 | 2026-12-06 |  | [release](https://github.com/n64hub/super-mario-64-recomp/releases/tag/v0.1.16) |
 | [Super Mario 64 DS (supermario64dsrecomp)](https://github.com/mstan/supermario64dsrecomp) ⚠️ | DS | 3.8 | 28 | 2026-12-07 |  | [release](https://github.com/mstan/supermario64dsrecomp/releases/tag/v0.0.5) |
 | [Super Mario Land 2: 6 Golden Coins (SuperMarioLand2Recomp)](https://github.com/mstan/SuperMarioLand2Recomp) ⚠️ | Game Boy | 3.8 | 26 | 2026-12-13 |  | [release](https://github.com/mstan/SuperMarioLand2Recomp/releases/tag/v0.3.0) |
-| [Super Smash Bros. Brawl (Brawl Recompiled - Android)](https://github.com/RenaeTheRaven/BrawlRecompiled-Android) ⚠️ | Wii | 3.8 | 19 | 2026-12-15 |  | [release](https://github.com/RenaeTheRaven/BrawlRecompiled-Android/releases/tag/builder-v0.5.14) |
+| [Super Smash Bros. Brawl (Brawl Recompiled - Android)](https://github.com/RenaeTheRaven/BrawlRecompiled-Android) ⚠️ | Wii | 3.8 | 19 | 2026-12-24 |  | [release](https://github.com/RenaeTheRaven/BrawlRecompiled-Android/releases/tag/builder-v0.5.15) |
 | [Tetris (TetrisGBRecomp)](https://github.com/mstan/TetrisGBRecomp) ⚠️ | Game Boy | 3.8 | 14 | 2026-12-13 |  | [release](https://github.com/mstan/TetrisGBRecomp/releases/tag/v0.1.1) |
+| [Tetrisphere (Blocksphere)](https://github.com/djultra64/Blocksphere) ⚠️ | N64 | 3.8 | 19 | 2026-12-23 |  | [release](https://github.com/djultra64/Blocksphere/releases/tag/v1.2.3) |
 | [The Bigs 2](https://github.com/mdomangue26/The-Bigs-2-Recompiled) ⚠️ | Xbox 360 | 3.8 | 19 | 2026-12-16 |  | [release](https://github.com/mdomangue26/The-Bigs-2-Recompiled/releases/tag/v1.6) |
 | [The Legend of Zelda: Tears of the Kingdom (TotK Recomp)](https://github.com/ZuanCrisp/Zelda-TOTK-Port) ⚠️ | Switch | 3.8 | 13 | 2026-11-22 |  | [release](https://github.com/ZuanCrisp/Zelda-TOTK-Port/releases/tag/v0.5.0) |
 | [The Whopping Recompilation Collection](https://github.com/TekRantGaming/whopping-recompilation-collection) ⚠️ | Xbox 360 | 3.8 | 22 | 2026-12-06 |  | [release](https://github.com/TekRantGaming/whopping-recompilation-collection/releases/tag/v2.0.0) |
-| [TOCA Race Driver 3 Recomp](https://github.com/PipeKnight/toca-race-driver-3) ⚠️ | PS2 | 3.8 | 14 | 2026-12-23 |  | [release](https://github.com/PipeKnight/toca-race-driver-3/releases/tag/v1.0.23) |
-| [Turok: Rage Wars (PaxDino: Rage Wars Modernized)](https://github.com/wootbeer/PaxDino) ⚠️ | N64 | 3.8 | 28 | 2026-12-22 |  | [release](https://github.com/wootbeer/PaxDino/releases/tag/v0.1.13) |
-| [UNO](https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation) ⚠️ | Xbox 360 | 3.8 | 19 | 2026-12-20 |  | [release](https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/releases/tag/v1.6.3) |
+| [TOCA Race Driver 3 Recomp](https://github.com/PipeKnight/toca-race-driver-3) ⚠️ | PS2 | 3.8 | 14 | 2026-12-24 |  | [release](https://github.com/PipeKnight/toca-race-driver-3/releases/tag/v1.0.27) |
+| [Tokyo Xtreme Racer Drift 2 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) ⚠️ | PS2 | 3.8 | 3 | 2026-12-24 |  | [release](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2/releases/tag/v0.1.23) |
+| [Tokyo Xtreme Racer Drift Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift) ⚠️ | PS2 | 3.8 | 4 | 2026-12-24 |  | [release](https://github.com/PipeKnight/tokyo-xtreme-racer-drift/releases/tag/v0.1.18) |
+| [Turok: Rage Wars (PaxDino: Rage Wars Modernized)](https://github.com/wootbeer/PaxDino) ⚠️ | N64 | 3.8 | 28 | 2026-12-24 |  | [release](https://github.com/wootbeer/PaxDino/releases/tag/v0.1.14) |
+| [UNO](https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation) ⚠️ | Xbox 360 | 3.8 | 20 | 2026-12-20 |  | [release](https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/releases/tag/v1.6.3) |
 | [Virtual Pro Wrestling 2: Ōdō Keishō (VPW2Recomp)](https://github.com/jessetbh/VPW2Recomp) ⚠️ | N64 | 3.8 | 15 | 2026-11-24 |  |  |
 | [Virtual Pro Wrestling 64](https://github.com/jessetbh/VPW64Recomp) ⚠️ | N64 | 3.8 | 13 | 2026-11-24 |  |  |
 | [Wayne Gretzky's 3D Hockey (wg3d-recomp)](https://github.com/geno55/wg3d-recomp) ⚠️ | N64 | 3.8 | 10 | 2026-10-25 |  | [release](https://github.com/geno55/wg3d-recomp/releases/tag/v0.8.1) |
 | [Whiplash (Unchained)](https://github.com/devall96/Unchained) ⚠️ | Xbox | 3.8 | 16 | 2026-12-19 |  | [release](https://github.com/devall96/Unchained/releases/tag/v0.1.4) |
-| [WRC: Rally Evolved Recomp](https://github.com/PipeKnight/wrc-rally-evolved) ⚠️ | PS2 | 3.8 | 16 | 2026-12-23 |  | [release](https://github.com/PipeKnight/wrc-rally-evolved/releases/tag/v0.2.24) |
-| [WWE SmackDown vs. Raw 2011 (SVR2011-Recomp)](https://github.com/shaneomac1337/SVR2011-Recomp) ⚠️ | Xbox 360 | 3.8 | 23 | 2026-10-02 |  | [release](https://github.com/shaneomac1337/SVR2011-Recomp/releases/tag/v0.5.0) |
+| [WRC: Rally Evolved Recomp](https://github.com/PipeKnight/wrc-rally-evolved) ⚠️ | PS2 | 3.8 | 17 | 2026-12-24 |  | [release](https://github.com/PipeKnight/wrc-rally-evolved/releases/tag/v0.2.26) |
+| [WWE SmackDown vs. Raw 2011 (SVR2011-Recomp)](https://github.com/shaneomac1337/SVR2011-Recomp) ⚠️ | Xbox 360 | 3.8 | 24 | 2026-10-02 |  | [release](https://github.com/shaneomac1337/SVR2011-Recomp/releases/tag/v0.5.0) |
 | [WWF WrestleMania 2000](https://github.com/jessetbh/WWFWrestleMania2000Recomp) ⚠️ | N64 | 3.8 | 27 | 2026-11-24 |  |  |
 | [Yoshi (YoshiNESRecomp)](https://github.com/mstan/YoshiNESRecomp) ⚠️ | NES | 3.8 | 16 | 2026-12-02 |  | [release](https://github.com/mstan/YoshiNESRecomp/releases/tag/v1.3.0) |
 | [007: Agent Under Fire (007: Agent Under Fire - XBE Recomp)](https://github.com/hk21x/007-agentunderfire-recomp) ⚠️ | og xbox | 3.7 | 96 | 2026-11-18 |  | [release](https://github.com/hk21x/007-agentunderfire-recomp/releases/tag/v1.0.3) |
 | [13 Sentinels: Aegis Rim (13SentinelsRecomp)](https://github.com/WenVil/13SentinelsRecomp) | PS4 | 3.7 | 21 | 2026-11-28 |  |  |
-| [18 Wheeler: American Pro Trucker](https://github.com/Qilin1066/18Wheeler--QilinRecomp) | Dreamcast | 3.7 | 4 | 2026-12-22 |  | [release](https://github.com/Qilin1066/18Wheeler--QilinRecomp/releases/tag/v0.2.4) |
+| [18 Wheeler: American Pro Trucker](https://github.com/Qilin1066/18Wheeler--QilinRecomp) | Dreamcast | 3.7 | 4 | 2026-12-24 |  | [release](https://github.com/Qilin1066/18Wheeler--QilinRecomp/releases/tag/v0.2.4) |
 | [3 on 3 NHL Arcade (3on3NHL-recomp)](https://github.com/Wndwsqrrl/3on3NHL-recomp) | Xbox 360 | 3.7 | 16 | 2026-11-30 |  | [release](https://github.com/Wndwsqrrl/3on3NHL-recomp/releases/tag/v0.1.2) |
 | [After Burner Climax Recomp](https://github.com/darkuni/afterburner-climax-recomp) ⚠️ | Xbox 360 | 3.7 | 42 | 2026-10-31 |  | [release](https://github.com/darkuni/afterburner-climax-recomp/releases/tag/v1.1.0) |
 | [Alien Resurrection (AlienResurrection-Recompilation)](https://github.com/Heromachine/AlienResurrection-Recompilation) ⚠️ | PS1 | 3.7 | 40 | 2026-10-13 |  | [release](https://github.com/Heromachine/AlienResurrection-Recompilation/releases/tag/v0.3.0) |
 | [Anarchy Reigns (Anarchy Reigns Supreme)](https://github.com/VirtuaQuest/Anarchy-Reigns-Supreme) ⚠️ | Xbox 360 | 3.7 | 30 | 2026-11-14 |  | [release](https://github.com/VirtuaQuest/Anarchy-Reigns-Supreme/releases/tag/v0.2.0) |
 | [Animal Crossing: New Horizons (Project Horizons)](https://github.com/ProjectHorizons/Horizons) | Switch | 3.7 | 11 | 2026-12-20 |  | [release](https://github.com/ProjectHorizons/Horizons/releases/tag/v1.2.0) |
 | [Asura's Wrath (otavix010)](https://github.com/otavix010/asuras-wrath-pc) | Xbox 360 | 3.7 | 27 | 2026-12-13 |  | [release](https://github.com/otavix010/asuras-wrath-pc/releases/tag/v2026.11.25) |
-| [Avatar Editor](https://github.com/panedivitasei/AvatarEditorRecomp) | Xbox 360 | 3.7 | 11 | 2026-11-19 |  | [release](https://github.com/panedivitasei/AvatarEditorRecomp/releases/tag/v0.1.2) |
+| [Avatar Editor](https://github.com/panedivitasei/AvatarEditorRecomp) | Xbox 360 | 3.7 | 10 | 2026-11-19 |  | [release](https://github.com/panedivitasei/AvatarEditorRecomp/releases/tag/v0.1.2) |
 | [Banjo-Tooie (Android)](https://github.com/Frostie77/Tooie-Recompiled) | N64 | 3.7 | 17 | 2026-11-02 |  | [release](https://github.com/Frostie77/Tooie-Recompiled/releases/tag/v1.2.0) |
-| [Banjo-Tooie (Banjo-Tooie: Recompiled)](https://github.com/Vidanox/BanjoTooieRecompiled) ⚠️ | N64 | 3.7 | 45 | 2026-12-11 |  | [release](https://github.com/Vidanox/BanjoTooieRecompiled/releases/tag/v1.0.2) |
-| [Bayonetta (Scarborough)](https://github.com/Zexyen/scarborough) | PC | 3.7 | 19 | 2026-12-23 |  | [release](https://github.com/Zexyen/scarborough/releases/tag/v0.15.0) |
+| [Banjo-Tooie (Banjo-Tooie: Recompiled)](https://github.com/Vidanox/BanjoTooieRecompiled) ⚠️ | N64 | 3.7 | 46 | 2026-12-11 |  | [release](https://github.com/Vidanox/BanjoTooieRecompiled/releases/tag/v1.0.2) |
+| [Bayonetta (Scarborough)](https://github.com/Zexyen/scarborough) | PC | 3.7 | 21 | 2026-12-23 |  | [release](https://github.com/Zexyen/scarborough/releases/tag/v0.16.0) |
 | [Black & White 2 for Apple Silicon](https://github.com/007hacky007/black-and-white-2) | PC | 3.7 | 4 | 2026-11-15 |  | [release](https://github.com/007hacky007/black-and-white-2/releases/tag/v0.0.3) |
 | [Breakdown (Breakdown-Recompilation)](https://github.com/Heromachine/Breakdown-Recompilation) ⚠️ | og xbox | 3.7 | 38 | 2026-12-11 |  | [release](https://github.com/Heromachine/Breakdown-Recompilation/releases/tag/v0.3.2) |
 | [Buffy the Vampire Slayer (BtVS_recomp)](https://github.com/FallenAzazel/BtVS_recomp) | og xbox | 3.7 | 25 | 2026-12-22 |  | [release](https://github.com/FallenAzazel/BtVS_recomp/releases/tag/v1.0.0) |
-| [Bully: Scholarship Edition (Bully PC para Android)](https://github.com/KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64) | Xbox 360 | 3.7 | 17 | 2026-12-18 |  | [release](https://github.com/KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64/releases/tag/Update_v3.1) |
+| [Bully: Scholarship Edition (Bully PC para Android)](https://github.com/KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64) | Xbox 360 | 3.7 | 18 | 2026-12-18 |  | [release](https://github.com/KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64/releases/tag/Update_v3.1) |
 | [Burnout 3: Takedown (PS5_Burnout3)](https://github.com/griches/PS5_Burnout3) | PS2 | 3.7 | 13 | 2026-10-22 |  | [release](https://github.com/griches/PS5_Burnout3/releases/tag/v0.2.2) |
-| [Call of Duty: Ghosts (Ghosts Recompiled)](https://github.com/yassinsolim/ghosts-recomp) | Mobile | 3.7 | 28 | 2026-12-13 |  | [release](https://github.com/yassinsolim/ghosts-recomp/releases/tag/v0.1.3) |
+| [Call of Duty: Future Warfare](https://github.com/goshavindtburg/NX1recomp) | Xbox 360 | 3.7 | 30 | 2026-07-13 |  |  |
+| [Call of Duty: Ghosts (Ghosts Recompiled)](https://github.com/yassinsolim/ghosts-recomp) | Mobile | 3.7 | 29 | 2026-12-13 |  | [release](https://github.com/yassinsolim/ghosts-recomp/releases/tag/v0.1.3) |
 | [Command & Conquer: Tiberian Sun (tiberiansun-recomp)](https://github.com/sp00nznet/tiberiansun-recomp) ⚠️ | PC | 3.7 | 32 | 2026-12-13 |  | [release](https://github.com/sp00nznet/tiberiansun-recomp/releases/tag/v0.1.0) |
 | [Conflict: Global Terror (CGT-XBERecomp)](https://github.com/PotatoRecomp/CGT-XBERecomp) | og xbox | 3.7 | 16 | 2026-11-13 |  | [release](https://github.com/PotatoRecomp/CGT-XBERecomp/releases/tag/v1.1.1) |
 | [Custom Robo (Custom Robo Recomp)](https://github.com/alexander-clawthorne/custom-robo-recomp) | GameCube | 3.7 | 18 | 2026-10-29 |  | [release](https://github.com/alexander-clawthorne/custom-robo-recomp/releases/tag/v0.1.2) |
-| [Dark Souls (Bonfire)](https://github.com/dfdx047/Bonfire) ⚠️ | Xbox 360 | 3.7 | 46 | 2026-12-17 |  | [release](https://github.com/dfdx047/Bonfire/releases/tag/v0.6.2) |
+| [Dark Souls (Bonfire)](https://github.com/dfdx047/Bonfire) ⚠️ | Xbox 360 | 3.7 | 48 | 2026-12-17 |  | [release](https://github.com/dfdx047/Bonfire/releases/tag/v0.6.2) |
 | [Def Jam: Fight for NY (defjam_recomp (comoria08))](https://github.com/comoria08/defjam_recomp) ⚠️ | PS2 | 3.7 | 32 | 2026-11-01 |  | [release](https://github.com/comoria08/defjam_recomp/releases/tag/v1.2.0) |
 | [Donkey Kong 64 (DK64 Recomp Android)](https://github.com/deivid22srk/dk64-recomp-android) | N64 | 3.7 | 30 | 2026-09-05 |  | [release](https://github.com/deivid22srk/dk64-recomp-android/releases/tag/v1.0.3-android-r7) |
 | [Donkey Kong 64 (Nintendo Switch)](https://github.com/Trinalord777/DK64Recomp-NX) | N64 | 3.7 | 13 | 2026-10-11 |  | [release](https://github.com/Trinalord777/DK64Recomp-NX/releases/tag/v1.1.2) |
-| [DOOM (DOOM Recomp)](https://github.com/NightSightProductions/DOOM-Recomp) ⚠️ | PC | 3.7 | 88 | 2026-11-27 |  | [release](https://github.com/NightSightProductions/DOOM-Recomp/releases/tag/v1.2.0) |
+| [DOOM (DOOM Recomp)](https://github.com/NightSightProductions/DOOM-Recomp) ⚠️ | PC | 3.7 | 91 | 2026-11-27 |  | [release](https://github.com/NightSightProductions/DOOM-Recomp/releases/tag/v1.2.0) |
 | [Dragon Ball GT: Final Bout (Dragon Ball GT: Final Bout Recompiled)](https://github.com/novapowers0/DB-Final-Bout-Recomp) ⚠️ | PS1 | 3.7 | 38 | 2026-10-19 |  | [release](https://github.com/novapowers0/DB-Final-Bout-Recomp/releases/tag/v0.1.1) |
 | [Dragon Ball Z: Tenkaichi Tag Team (TTTRecomp)](https://github.com/MarquitoK/TTTRecomp) | PSP | 3.7 | 13 | 2026-12-22 |  | [release](https://github.com/MarquitoK/TTTRecomp/releases/tag/v1.1.0) |
 | [Duke Nukem: Zero Hour (DNZHRecomp)](https://github.com/sonicdcer/DNZHRecomp) | N64 | 3.7 | 214 | 2025-11-03 |  | [release](https://github.com/sonicdcer/DNZHRecomp/releases/tag/0.0.3) |
 | [ESPN NFL 2K5](https://github.com/BeyondTomrrow/2K5Remade) ⚠️ | Xbox | 3.7 | 35 | 2026-10-27 |  | [release](https://github.com/BeyondTomrrow/2K5Remade/releases/tag/v0.6.1-hotfix) |
-| [FIFA 09 (FIFA 09 PC)](https://github.com/ChunchunQ/fifa09-recomp) ⚠️ | PC | 3.7 | 102 | 2026-10-22 |  | [release](https://github.com/ChunchunQ/fifa09-recomp/releases/tag/v1.4.0) |
+| [FIFA 09 (FIFA 09 PC)](https://github.com/ChunchunQ/fifa09-recomp) ⚠️ | PC | 3.7 | 104 | 2026-10-22 |  | [release](https://github.com/ChunchunQ/fifa09-recomp/releases/tag/v1.4.0) |
 | [Final Fantasy VIII (Lionheart)](https://github.com/rash-pro/lionheart) | PS1 | 3.7 | 19 | 2026-11-27 |  | [release](https://github.com/rash-pro/lionheart/releases/tag/v0.3.0) |
 | [Final Fantasy XIV (meteor-decomp)](https://github.com/swstegall/meteor-decomp) | PC | 3.7 | 16 | 2026-12-15 |  | [release](https://github.com/swstegall/meteor-decomp/releases/tag/v0.1.4) |
 | [Forza Motorsport (Redline Recompiled)](https://github.com/DivxPlays/redline-recompiled) ⚠️ | Xbox | 3.7 | 90 | 2026-11-13 |  | [release](https://github.com/DivxPlays/redline-recompiled/releases/tag/v0.3.0-alpha) |
@@ -1322,7 +1326,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Harry Potter and the Philosopher's Stone (Harry Potter and the Philosopher's Stone (Xbox Recomp))](https://github.com/MiddleDucky/HP-PS-Xbox-Recomp) ⚠️ | og xbox | 3.7 | 38 | 2026-12-18 |  | [release](https://github.com/MiddleDucky/HP-PS-Xbox-Recomp/releases/tag/v0.11.5) |
 | [Harry Potter and the Philosopher's Stone (HP1-Recompiled)](https://github.com/Barthes-Recompiled/HP1-Recompiled) ⚠️ | og xbox | 3.7 | 37 | 2026-11-01 |  | [release](https://github.com/Barthes-Recompiled/HP1-Recompiled/releases/tag/v1.0.2) |
 | [Harry Potter and the Prisoner of Azkaban (Xbox) (HP-POA-Xbox-Recomp)](https://github.com/MiddleDucky/HP-POA-Xbox-Recomp) | Xbox | 3.7 | 23 | 2026-12-18 |  | [release](https://github.com/MiddleDucky/HP-POA-Xbox-Recomp/releases/tag/v0.2.1) |
-| [Hyrule Warriors: Age of Calamity (Hyrule Warriors: Age of Imprisonment Recomp)](https://github.com/Alano6678/hwaoi-recomp) ⚠️ | switch2 | 3.7 | 139 | 2026-11-20 |  |  |
+| [Hyrule Warriors: Age of Calamity (Hyrule Warriors: Age of Imprisonment Recomp)](https://github.com/Alano6678/hwaoi-recomp) ⚠️ | switch2 | 3.7 | 140 | 2026-11-20 |  |  |
 | [IMSA presents World Championship Racing & shooter2d (imsa-wcr-m2-recomp)](https://github.com/rsantos722/imsa-wcr-m2-recomp) ⚠️ | Arcade | 3.7 | 36 | 2026-11-22 |  | [release](https://github.com/rsantos722/imsa-wcr-m2-recomp/releases/tag/v1.0.2) |
 | [Jet Force Gemini (riseio)](https://github.com/riseio/Jet-Force-Capricorn) | N64 | 3.7 | 10 | 2026-10-21 |  |  |
 | [Jungle Strike (Jungle Strike SNES Static Recomp)](https://github.com/Junior-Jones/Jungle-Strike-SNES-Static-Recomp) | SNES | 3.7 | 11 | 2026-11-18 |  | [release](https://github.com/Junior-Jones/Jungle-Strike-SNES-Static-Recomp/releases/tag/v1.2.1) |
@@ -1330,18 +1334,17 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Klonoa: Door to Phantomile](https://github.com/TechnicallyComputers/Klonoa-Door-to-Phantomile) ⚠️ | PS1 | 3.7 | 51 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/Klonoa-Door-to-Phantomile/releases/tag/v0.1.4) |
 | [LEGO Batman: The Videogame (legobatman-recomp)](https://github.com/surblazer/legobatman-recomp) | PC | 3.7 | 13 | 2026-11-18 |  | [release](https://github.com/surblazer/legobatman-recomp/releases/tag/v0.1.2) |
 | [LocoRoco (PettonRecomp)](https://github.com/DoubleARepos/PettonRecomp) | PSP | 3.7 | 12 | 2026-12-18 |  | [release](https://github.com/DoubleARepos/PettonRecomp/releases/tag/v0.1.3) |
-| [Lufia II: Rise of the Sinistrals (Lufia2SNESRecomp)](https://github.com/Cellenseres/Lufia2SNESRecomp) | SNES | 3.7 | 20 | 2026-12-06 |  |  |
+| [Lufia II: Rise of the Sinistrals (Lufia2SNESRecomp)](https://github.com/Cellenseres/Lufia2SNESRecomp) | SNES | 3.7 | 21 | 2026-12-06 |  |  |
 | [Mario Kart Wii (DriftDroid)](https://github.com/dorPXP/driftdroid) ⚠️ | Wii | 3.7 | 199 | 2026-11-29 |  | [release](https://github.com/dorPXP/driftdroid/releases/tag/v1.4.0) |
-| [Marvel Nemesis: Rise of the Imperfects (Marvel Nemesis: Rise of the Imperfects - PC Recomp)](https://github.com/15Cyber/marvel-nemesis-recomp) ⚠️ | Xbox | 3.7 | 39 | 2026-10-29 |  |  |
-| [Max Payne (payne-recomp)](https://github.com/phobos665/payne-recomp) | PC | 3.7 | 20 | 2026-11-02 |  | [release](https://github.com/phobos665/payne-recomp/releases/tag/v0.4) |
+| [Marvel Nemesis: Rise of the Imperfects (Marvel Nemesis Recomp)](https://github.com/15Cyber/marvel-nemesis-recomp) ⚠️ | og xbox | 3.7 | 39 | 2026-10-29 |  |  |
+| [Max Payne (payne-recomp)](https://github.com/phobos665/payne-recomp) | PC | 3.7 | 21 | 2026-11-02 |  | [release](https://github.com/phobos665/payne-recomp/releases/tag/v0.4) |
 | [Max Payne 2: The Fall of Max Payne (MPayne2-nx)](https://github.com/maafeu/MPayne2-nx) | PC | 3.7 | 12 | 2026-12-14 |  | [release](https://github.com/maafeu/MPayne2-nx/releases/tag/v1.0.2) |
-| [Medal of Honor: Frontline (project-golden-lion)](https://github.com/MrBaldyMod/project-golden-lion) | PS2 | 3.7 | 20 | 2026-12-18 |  | [release](https://github.com/MrBaldyMod/project-golden-lion/releases/tag/v0.6.2) |
-| [Metal Gear Acid (Metal Gear Acid Recomp)](https://github.com/Tzeentchnet/MetalGearAcid-Recomp) | PSP | 3.7 | 15 | 2026-12-02 |  | [release](https://github.com/Tzeentchnet/MetalGearAcid-Recomp/releases/tag/v0.3.0) |
+| [Maximo vs. Army of Zin (PS2Native Maximo Recomp (Maximo Rex))](https://github.com/jyjubileu/PS2Native-Maximo-Recomp) | PS2 | 3.7 | 25 | 2026-12-24 |  | [release](https://github.com/jyjubileu/PS2Native-Maximo-Recomp/releases/tag/launcher-native-v0.8.1) |
+| [Medal of Honor: Frontline (project-golden-lion)](https://github.com/MrBaldyMod/project-golden-lion) | PS2 | 3.7 | 24 | 2026-12-18 |  | [release](https://github.com/MrBaldyMod/project-golden-lion/releases/tag/v0.6.2) |
 | [Metal Gear Rising: Revengeance (Metal Gear Rising: Revengeance RePlatinum)](https://github.com/ChaosTheory1075/mgr-ps5) | Xbox 360 | 3.7 | 12 | 2026-11-06 |  | [release](https://github.com/ChaosTheory1075/mgr-ps5/releases/tag/v1.2.0) |
-| [Metal Max 3 (MetalMax3-Recompiled)](https://github.com/lvmaozilinke/MetalMax3-Recompiled) | DS | 3.7 | 14 | 2026-12-23 |  | [release](https://github.com/lvmaozilinke/MetalMax3-Recompiled/releases/tag/v1.7.7) |
+| [Metal Max 3 (MetalMax3-Recompiled)](https://github.com/lvmaozilinke/MetalMax3-Recompiled) | DS | 3.7 | 14 | 2026-12-24 |  | [release](https://github.com/lvmaozilinke/MetalMax3-Recompiled/releases/tag/v1.7.7) |
 | [Metroid Prime 4: Beyond (Metroid Prime 4 Recomp)](https://github.com/linuxopt/mp4-recomp) ⚠️ | Switch | 3.7 | 142 | 2026-11-23 |  | [release](https://github.com/linuxopt/mp4-recomp/releases/tag/v2026.11.23) |
-| [Metroid Prime: Federation Force (Recomp Force)](https://github.com/gminustwo/recomp-force) | 3DS | 3.7 | 28 | 2026-12-20 |  | [release](https://github.com/gminustwo/recomp-force/releases/tag/v0.0.3) |
-| [Metropolismania (Metropolismania PC)](https://github.com/koaque/Metropolismania-PC) | PS2 | 3.7 | 11 | 2026-12-23 |  | [release](https://github.com/koaque/Metropolismania-PC/releases/tag/v1.0.2) |
+| [Metroid Prime: Federation Force (Recomp Force)](https://github.com/gminustwo/recomp-force) | 3DS | 3.7 | 29 | 2026-12-20 |  | [release](https://github.com/gminustwo/recomp-force/releases/tag/v0.0.3) |
 | [Naruto: Rise of a Ninja (naruto-rise-of-a-ninja-nx)](https://github.com/malinkin-s/naruto-rise-of-a-ninja-nx) | Xbox 360 | 3.7 | 19 | 2026-11-10 |  |  |
 | [NBA JAM: On Fire Edition (OpenJam)](https://github.com/GTTeancum/OpenJam) ⚠️ | Xbox 360 | 3.7 | 85 | 2026-12-07 |  | [release](https://github.com/GTTeancum/OpenJam/releases/tag/v1.2.1) |
 | [Need for Speed III: Hot Pursuit (Android)](https://github.com/codepdbh/NFS3-HP-AndroidEvolved) | PC | 3.7 | 21 | 2026-10-22 |  | [release](https://github.com/codepdbh/NFS3-HP-AndroidEvolved/releases/tag/v0.3.2) |
@@ -1351,15 +1354,16 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [NieR (nier-nx)](https://github.com/LoLrD/nier-nx) | Xbox 360 | 3.7 | 19 | 2026-12-21 |  | [release](https://github.com/LoLrD/nier-nx/releases/tag/v1.0.4) |
 | [NiGHTS into Dreams (nights-nx)](https://github.com/ChanseyIsTheBest/nights-nx) | Saturn | 3.7 | 13 | 2026-11-24 |  | [release](https://github.com/ChanseyIsTheBest/nights-nx/releases/tag/v1.0.3) |
 | [Ninja Gaiden II (IzunaRecomp)](https://github.com/YaibaKamikaze/IzunaRecomp) ⚠️ | Xbox 360 | 3.7 | 91 | 2026-11-16 |  | [release](https://github.com/YaibaKamikaze/IzunaRecomp/releases/tag/v0.2.2.1) |
-| [Noita (noitadroid)](https://github.com/zhouwuqi/noitadroid) | PC | 3.7 | 28 | 2026-11-06 |  | [release](https://github.com/zhouwuqi/noitadroid/releases/tag/v0.3.0) |
-| [Paper Mario: Sticker Star (Project Glitterstar)](https://github.com/Kaito-Shirakumo/Project-Glitterstar-Recompiled) | 3DS | 3.7 | 19 | 2026-12-21 |  | [release](https://github.com/Kaito-Shirakumo/Project-Glitterstar-Recompiled/releases/tag/v0.6-beta.2) |
+| [Noita (noitadroid)](https://github.com/zhouwuqi/noitadroid) | PC | 3.7 | 29 | 2026-11-06 |  | [release](https://github.com/zhouwuqi/noitadroid/releases/tag/v0.3.0) |
+| [Paper Mario: Sticker Star (Project Glitterstar)](https://github.com/Kaito-Shirakumo/Project-Glitterstar-Recompiled) | 3DS | 3.7 | 20 | 2026-12-21 |  | [release](https://github.com/Kaito-Shirakumo/Project-Glitterstar-Recompiled/releases/tag/v0.6-beta.2) |
 | [Peggle 2 (peggle2-nx)](https://github.com/ChanseyIsTheBest/peggle2-nx) | Xbox 360 | 3.7 | 11 | 2026-11-24 |  | [release](https://github.com/ChanseyIsTheBest/peggle2-nx/releases/tag/v1.0.2) |
 | [Pirates of the Caribbean: At World’s End](https://github.com/ElGuslml/PiratesAtWorldsEndRecomp) ⚠️ | Xbox 360 | 3.7 | 47 | 2026-11-10 |  | [release](https://github.com/ElGuslml/PiratesAtWorldsEndRecomp/releases/tag/v0.4.0) |
+| [Pokémon Omega Ruby and Alpha Sapphire (BlueOrb)](https://github.com/Louka2b/BlueOrb) | 3DS | 3.7 | 14 | 2026-12-23 |  | [release](https://github.com/Louka2b/BlueOrb/releases/tag/v0.1.36) |
 | [Pokémon Snap (Pokémon Snap 3DS: Double Take!!)](https://github.com/xXDankeyKongXx/psnap-3ds) | N64 | 3.7 | 18 | 2026-10-27 |  | [release](https://github.com/xXDankeyKongXx/psnap-3ds/releases/tag/v39) |
 | [Pokémon X and Y (Pokémon X Recomp Android)](https://github.com/jhounson77/PokemonX-RecompAndroid) | 3DS | 3.7 | 11 | 2026-11-16 |  | [release](https://github.com/jhounson77/PokemonX-RecompAndroid/releases/tag/v0.1.2) |
 | [PokéPark 2: Wonders Beyond (PokePark 2 Wiicompiled)](https://github.com/MildRain479/PokePark-2-Wiicompiled) | Wii | 3.7 | 21 | 2026-11-24 |  | [release](https://github.com/MildRain479/PokePark-2-Wiicompiled/releases/tag/v0.2.0-beta) |
 | [Prey (Prey (2017) for Android ARM64)](https://github.com/phys-winner/pc_decomp_pr_2k17) | PC | 3.7 | 19 | 2026-12-14 |  | [release](https://github.com/phys-winner/pc_decomp_pr_2k17/releases/tag/v0.2-dev) |
-| [Quantum Redshift (quantum-redshift-recomp)](https://github.com/apexJCL/quantum-redshift-recomp) | Xbox | 3.7 | 15 | 2026-12-10 |  | [release](https://github.com/apexJCL/quantum-redshift-recomp/releases/tag/v2026.12.2) |
+| [Quantum Redshift (quantum-redshift-recomp)](https://github.com/apexJCL/quantum-redshift-recomp) | Xbox | 3.7 | 16 | 2026-12-10 |  | [release](https://github.com/apexJCL/quantum-redshift-recomp/releases/tag/v2026.12.2) |
 | [Scooby-Doo! Night of 100 Frights (JosiahG)](https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened) ⚠️ | GameCube | 3.7 | 39 | 2026-11-07 |  | [release](https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened/releases/tag/v1.0.2) |
 | [Shadow Fight 2 (SF2Recomp)](https://github.com/bipinkrish/sf2recomp) | Mobile | 3.7 | 23 | 2026-11-13 |  | [release](https://github.com/bipinkrish/sf2recomp/releases/tag/v0.3.0) |
 | [Shadow the Hedgehog (STH Recompiled)](https://github.com/FlyinRabit205/STH-Recompiled) | GameCube | 3.7 | 25 | 2026-11-14 |  | [release](https://github.com/FlyinRabit205/STH-Recompiled/releases/tag/v1.2) |
@@ -1368,13 +1372,12 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Silent Hill 4: The Room (Silent Hill 4: The Room (Xbox) Recomp)](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp) | PC | 3.7 | 13 | 2026-12-08 |  | [release](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/releases/tag/v0.2.1) |
 | [Sly 2: Band of Thieves (menaman123)](https://github.com/menaman123/Sly-2-Recomp) | PS2 | 3.7 | 13 | 2026-11-03 |  |  |
 | [Sonic CD (Little Planet)](https://github.com/carl0srmz/littleplanet) ⚠️ | Sega CD/32X | 3.7 | 57 | 2026-11-19 |  | [release](https://github.com/carl0srmz/littleplanet/releases/tag/1.1) |
-| [Sonic Riders: Zero Gravity (SRGZ-PC)](https://github.com/TheFunHero/SRGZ-PC) | Wii | 3.7 | 13 | 2026-12-03 |  | [release](https://github.com/TheFunHero/SRGZ-PC/releases/tag/v1.3.0) |
 | [Sonic Shuffle (Sonic Shuffle Recompiled)](https://github.com/ch1ppyone/shuffle-recomp) | Dreamcast | 3.7 | 25 | 2026-12-16 |  | [release](https://github.com/ch1ppyone/shuffle-recomp/releases/tag/v0.2.0) |
 | [Sonic the Fighters (Sonic the Fighters Recompiled)](https://github.com/ZinexDa/sonic-the-fighters-recomp) | Arcade | 3.7 | 14 | 2026-12-13 |  | [release](https://github.com/ZinexDa/sonic-the-fighters-recomp/releases/tag/v1.0.3) |
-| [Sonic the Hedgehog (2006, Soleanna)](https://github.com/solvaris-studio/sonic06-recomp) | PS3 | 3.7 | 29 | 2026-12-19 |  | [release](https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.4.0) |
+| [Sonic the Hedgehog (2006, Soleanna)](https://github.com/solvaris-studio/sonic06-recomp) | PS3 | 3.7 | 29 | 2026-12-23 |  | [release](https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.4.0) |
 | [SoulCalibur II HD Online (Soulcalibur2HD-recomp)](https://github.com/n0madic/Soulcalibur2HD-recomp) ⚠️ | Xbox 360 | 3.7 | 62 | 2026-11-23 |  | [release](https://github.com/n0madic/Soulcalibur2HD-recomp/releases/tag/v0.3.0) |
-| [Splinter Cell: Chaos Theory (scct-nx)](https://github.com/itouchdennis/scct-nx) | Xbox | 3.7 | 14 | 2026-12-21 |  | [release](https://github.com/itouchdennis/scct-nx/releases/tag/v0.4.1) |
-| [SSX 3 (SSX 3 PC Port)](https://github.com/AmarilloNL/ssx3-recomp) | PS2 | 3.7 | 26 | 2026-12-22 |  | [release](https://github.com/AmarilloNL/ssx3-recomp/releases/tag/v1.5.4) |
+| [Splinter Cell: Chaos Theory (scct-nx)](https://github.com/itouchdennis/scct-nx) | Xbox | 3.7 | 14 | 2026-12-24 |  | [release](https://github.com/itouchdennis/scct-nx/releases/tag/v0.4.1) |
+| [SSX 3 (SSX 3 PC Port)](https://github.com/AmarilloNL/ssx3-recomp) | PS2 | 3.7 | 26 | 2026-12-23 |  | [release](https://github.com/AmarilloNL/ssx3-recomp/releases/tag/v1.5.6) |
 | [SSX On Tour (PSP recomp)](https://github.com/highcmd/ssx-on-tour-psp-recomp) | PSP | 3.7 | 12 | 2026-10-22 |  | [release](https://github.com/highcmd/ssx-on-tour-psp-recomp/releases/tag/v0.2.2) |
 | [Star Wars: Obi-Wan (Star Wars: Obi Comp)](https://github.com/onedeck-launcher/star-wars-obi-comp) | Xbox | 3.7 | 16 | 2026-11-22 |  | [release](https://github.com/onedeck-launcher/star-wars-obi-comp/releases/tag/v0.2.0) |
 | [Star Wars: Rogue Squadron (Star Wars: Rogue Squadron - Recompiled)](https://github.com/Imadynamo/RogueSquadronRecomp) | N64 | 3.7 | 11 | 2026-12-22 |  | [release](https://github.com/Imadynamo/RogueSquadronRecomp/releases/tag/v1.0.3) |
@@ -1382,15 +1385,15 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Stuntman: Ignition (Stunt Double: Reignition)](https://github.com/giangra/stuntdouble-reignition) ⚠️ | Xbox 360 | 3.7 | 43 | 2026-10-24 |  | [release](https://github.com/giangra/stuntdouble-reignition/releases/tag/v0.3.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xakh09/ "u/Difficult-Toe-7754 · 41 upvotes · 23 comments") |
 | [Super Kirby Clash (KirbyRecomp)](https://github.com/xtamqispeak/KirbyRecomp) | Switch | 3.7 | 24 | 2026-10-28 |  | [release](https://github.com/xtamqispeak/KirbyRecomp/releases/tag/v0.3.0-alpha) |
 | [Super Smash Bros. for Wii U (Smash 4 PC)](https://github.com/josiahg2502-glitch/Smash4PC) ⚠️ | Wii U | 3.7 | 149 | 2026-11-04 |  | [release](https://github.com/josiahg2502-glitch/Smash4PC/releases/tag/v0.1.2) |
-| [Tekken 3 (Linux)](https://github.com/Mabec-games/Tekken-3-for-Linux) | PS1 | 3.7 | 23 | 2026-12-05 |  | [release](https://github.com/Mabec-games/Tekken-3-for-Linux/releases/tag/v1.0.2) |
-| [Tekken 6 (tekken6-nx)](https://github.com/xsaja/tekken6-nx) | Arcade | 3.7 | 28 | 2026-12-15 |  | [release](https://github.com/xsaja/tekken6-nx/releases/tag/v2.0.0) |
+| [Tekken 3 (Linux)](https://github.com/Mabec-games/Tekken-3-for-Linux) | PS1 | 3.7 | 24 | 2026-12-05 |  | [release](https://github.com/Mabec-games/Tekken-3-for-Linux/releases/tag/v1.0.2) |
+| [Tekken 6 (tekken6-nx)](https://github.com/xsaja/tekken6-nx) | Arcade | 3.7 | 29 | 2026-12-15 |  | [release](https://github.com/xsaja/tekken6-nx/releases/tag/v2.0.0) |
 | [TFX (TFX Enhanced)](https://github.com/Buyukcaglar/tfx-enh) | DOS | 3.7 | 16 | 2026-12-07 |  | [release](https://github.com/Buyukcaglar/tfx-enh/releases/tag/v1.3) |
 | [The Godfather (Switch)](https://github.com/CYBERPUNK20/godfather-nx) | Xbox | 3.7 | 11 | 2026-11-21 |  | [release](https://github.com/CYBERPUNK20/godfather-nx/releases/tag/1.0.2) |
 | [The King of Fighters 2002 Unlimited Match (kof2002um-nx)](https://github.com/tbittech/kof2002um-nx) | Xbox 360 | 3.7 | 11 | 2026-11-12 |  |  |
 | [The Legend of Zelda: Link's Awakening DX (portable)](https://github.com/sp00nznet/linksawakening-portable) | Game Boy Color | 3.7 | 20 | 2026-11-21 |  | [release](https://github.com/sp00nznet/linksawakening-portable/releases/tag/v0.2.1) |
 | [The Legend of Zelda: Ocarina of Time (GreenKid-MV)](https://github.com/adi0900/GreenKid-MV) ⚠️ | switch2 | 3.7 | 153 | 2026-11-14 |  |  |
 | [Tiger Woods PGA Tour 2004 (Tiger Woods PGA Tour 2004 XBE Recomp)](https://github.com/projectedan/TigerWoods2004-XBE-Recomp) | GameCube | 3.7 | 16 | 2026-11-05 |  | [release](https://github.com/projectedan/TigerWoods2004-XBE-Recomp/releases/tag/v0.7.2-beta) |
-| [Tom Clancy's Splinter Cell: Double Agent (Xbox 360) (SCDA V1 Recomp)](https://github.com/760hdz-creator/SCDA360pcport) | Xbox 360 | 3.7 | 15 | 2026-12-20 |  | [release](https://github.com/760hdz-creator/SCDA360pcport/releases/tag/v0.1.24) |
+| [Tom Clancy's Splinter Cell: Double Agent (Xbox 360) (SCDA V1 Recomp)](https://github.com/760hdz-creator/SCDA360pcport) | Xbox 360 | 3.7 | 17 | 2026-12-20 |  | [release](https://github.com/760hdz-creator/SCDA360pcport/releases/tag/v0.1.24) |
 | [Tony Hawk's American Wasteland (Wasteland Recomp)](https://github.com/yishirou-01/wasteland-recomp) | Xbox 360 | 3.7 | 15 | 2026-12-13 |  | [release](https://github.com/yishirou-01/wasteland-recomp/releases/tag/v1.1.1) |
 | [Tony Hawk's Project 8 (Project 8 Plus)](https://github.com/MaxLeiter/project-8-plus) ⚠️ | Xbox 360 | 3.7 | 31 | 2026-12-06 |  | [release](https://github.com/MaxLeiter/project-8-plus/releases/tag/v0.9.3) |
 | [Tony Hawk’s Pro Skater 2 (N64)](https://github.com/THPS64Recomp/THPS2-64Recomp) | N64 | 3.7 | 14 | 2026-11-07 |  | [release](https://github.com/THPS64Recomp/THPS2-64Recomp/releases/tag/v0.3.0) |
@@ -1403,41 +1406,40 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [WWE SmackDown! Here Comes the Pain (Here Comes The Pain Recomp)](https://github.com/BigDaddyJRich/hctp-recomp) ⚠️ | PS2 | 3.7 | 86 | 2026-11-25 |  | [release](https://github.com/BigDaddyJRich/hctp-recomp/releases/tag/v0.3.7) |
 | [X-Men: Destiny (xmd-recompiled)](https://github.com/florinp93/xmd-recompiled) ⚠️ | Xbox 360 | 3.7 | 39 | 2026-12-07 |  | [release](https://github.com/florinp93/xmd-recompiled/releases/tag/v0.1.0-alpha.4) |
 | [Ace Combat 3: Electrosphere Recompiled](https://github.com/sal063/Ace-Combat-3-static-recompilation) | PS1 | 3.5 | 59 | 2026-10-02 |  | [release](https://github.com/sal063/Ace-Combat-3-static-recompilation/releases/tag/V0.5-BETA) |
-| [Ace Combat Infinity (static recomp)](https://github.com/The-OPERATIONS-Team/Ace-combat-infinity-recomp) | PS3 | 3.5 | 33 | 2026-10-22 |  | [release](https://github.com/The-OPERATIONS-Team/Ace-combat-infinity-recomp/releases/tag/v0.1.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xcqams/ "u/NaturalAilment · 8 upvotes · 3 comments") |
 | [Asura's Wrath (asura-wrath-pc)](https://github.com/RecompPort/asura-wrath-pc) | PS3 | 3.5 | 188 | 2026-11-26 |  | [release](https://github.com/RecompPort/asura-wrath-pc/releases/tag/port) |
-| [BioShock Infinite (BioShock Infinite Recomp)](https://github.com/bmbowdish/bioshock-infinite-recomp) | Mac | 3.5 | 30 | 2026-12-12 |  | [release](https://github.com/bmbowdish/bioshock-infinite-recomp/releases/tag/v1.0) |
+| [BioShock Infinite (BioShock Infinite Recomp)](https://github.com/bmbowdish/bioshock-infinite-recomp) | Mac | 3.5 | 31 | 2026-12-12 |  | [release](https://github.com/bmbowdish/bioshock-infinite-recomp/releases/tag/v1.0) |
 | [Bomberman 64](https://github.com/RevoSucks/BM64Recomp) | N64 | 3.5 | 318 | 2026-03-24 |  | [release](https://github.com/RevoSucks/BM64Recomp/releases/tag/v1.0.0) |
-| [Breath of Fire IV (Breath of Fire IV recomp)](https://github.com/plaught-armor/bof4-recomp) | PS1 | 3.5 | 32 | 2026-12-08 |  | [release](https://github.com/plaught-armor/bof4-recomp/releases/tag/v0.2.0) |
+| [Breath of Fire IV (Breath of Fire IV recomp)](https://github.com/plaught-armor/bof4-recomp) | PS1 | 3.5 | 33 | 2026-12-08 |  | [release](https://github.com/plaught-armor/bof4-recomp/releases/tag/v0.2.0) |
+| [Call of Duty 3 (Call of Duty 3 - XEX Recomp)](https://github.com/TGP482/CallofDuty3-XEXRecomp) | Xbox 360 | 3.5 | 115 | 2026-12-24 |  | [release](https://github.com/TGP482/CallofDuty3-XEXRecomp/releases/tag/V1) |
 | [Call of Duty: Black Ops II (bo2-360-nx)](https://github.com/AlvaroEPena/bo2-360-nx) | Xbox 360 | 3.5 | 53 | 2026-11-04 |  | [release](https://github.com/AlvaroEPena/bo2-360-nx/releases/tag/Release-1.1.0) |
 | [Call of Duty: Black Ops III (bo3mac)](https://github.com/mawlicious/bo3mac) | Xbox 360 | 3.5 | 36 | 2026-11-27 |  | [release](https://github.com/mawlicious/bo3mac/releases/tag/v1.0.0) |
 | [Castlevania Chronicles (Castlevania Chronicles Recomp)](https://github.com/Spicywonda/castlevania-chronicles-recomp) | PS1 | 3.5 | 49 | 2026-11-22 |  | [release](https://github.com/Spicywonda/castlevania-chronicles-recomp/releases/tag/v0.3.11) |
 | [Conker's Bad Fur Day (Conker64: Recompiled)](https://github.com/Conker64Recomp/conker64-recompiled) | N64 | 3.5 | 45 | 2026-11-16 |  |  |
-| [Crimson Skies: High Road to Revenge (Crimson Skies Recomp)](https://github.com/saironbusatto/CrimsonSkiesRecomp) | og xbox | 3.5 | 35 | 2026-11-01 |  | [release](https://github.com/saironbusatto/CrimsonSkiesRecomp/releases/tag/v1.1.0) |
+| [Crimson Skies: High Road to Revenge (Crimson Skies Recomp)](https://github.com/saironbusatto/CrimsonSkiesRecomp) | og xbox | 3.5 | 37 | 2026-11-01 |  | [release](https://github.com/saironbusatto/CrimsonSkiesRecomp/releases/tag/v1.1.0) |
 | [Dark Souls II: Scholar of the First Sin (DS2_switch)](https://github.com/XDASCATX/DS2_switch) | Xbox 360 | 3.5 | 32 | 2026-11-14 |  | [release](https://github.com/XDASCATX/DS2_switch/releases/tag/v121) |
 | [Dead or Alive 2 Ultimate (doa2u-recomp)](https://github.com/parkerallan/doa2u-recomp) | Xbox | 3.5 | 34 | 2026-10-30 |  |  |
-| [DOOM Eternal (DOOM Eternal Recomp)](https://github.com/NightSightProductions/DOOM-Eternal-Recomp) | Switch | 3.5 | 54 | 2026-12-08 |  | [release](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/releases/tag/v1.1.0) |
-| [Far Cry Instincts: Predator (Far Cry Instincts: Predator - XEX Recomp)](https://github.com/TGP482/FCIP-XEXRecomp) | Xbox 360 | 3.5 | 129 | 2026-12-20 |  | [release](https://github.com/TGP482/FCIP-XEXRecomp/releases/tag/V2) |
-| [Fight Night Champion (FNCReborn)](https://github.com/whompay/FNCReborn) | Xbox 360 | 3.5 | 145 | 2026-10-07 |  | [release](https://github.com/whompay/FNCReborn/releases/tag/v1.0) |
-| [Fire Emblem: Three Houses (FE3H PC Recomp)](https://github.com/jaigner-hub/fe3h-pc-recomp) | Switch | 3.5 | 49 | 2026-11-01 |  |  |
+| [DOOM Eternal (DOOM Eternal Recomp)](https://github.com/NightSightProductions/DOOM-Eternal-Recomp) | Switch | 3.5 | 55 | 2026-12-08 |  | [release](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/releases/tag/v1.1.0) |
+| [Far Cry Instincts: Predator (Far Cry Instincts: Predator - XEX Recomp)](https://github.com/TGP482/FCIP-XEXRecomp) | Xbox 360 | 3.5 | 129 | 2026-12-24 |  | [release](https://github.com/TGP482/FCIP-XEXRecomp/releases/tag/V2) |
+| [Fight Night Champion (FNCReborn)](https://github.com/whompay/FNCReborn) | Xbox 360 | 3.5 | 146 | 2026-10-07 |  | [release](https://github.com/whompay/FNCReborn/releases/tag/v1.0) |
+| [Fire Emblem: Three Houses (FE3H PC Recomp)](https://github.com/jaigner-hub/fe3h-pc-recomp) | Switch | 3.5 | 50 | 2026-11-01 |  |  |
 | [Forza Horizon (pinyon-shift-android)](https://github.com/deivid22srk/pinyon-shift-android) | Xbox 360 | 3.5 | 36 | 2026-10-03 |  | [release](https://github.com/deivid22srk/pinyon-shift-android/releases/tag/Log) |
 | [Forza Motorsport 4 (Forza Motorsport 4 Recompiled)](https://github.com/Alexbeav/fm4-recomp) | Xbox 360 | 3.5 | 157 | 2026-10-15 |  | [release](https://github.com/Alexbeav/fm4-recomp/releases/tag/v0.1.0-alpha.2) |
-| [Gears of War (Gears-NX)](https://github.com/StevensND/Gears-NX) | Xbox 360 | 3.5 | 34 | 2026-12-02 |  | [release](https://github.com/StevensND/Gears-NX/releases/tag/1.0.1) |
-| [Grand Theft Auto V (gtav-nx)](https://github.com/LoLrD/gtav-nx) | Xbox 360 | 3.5 | 127 | 2026-12-23 |  | [release](https://github.com/LoLrD/gtav-nx/releases/tag/v0.2.0) |
-| [Halo 3 (halo-3-recomp)](https://github.com/george0815/halo-3-recomp) | Xbox 360 | 3.5 | 39 | 2026-12-22 |  | [release](https://github.com/george0815/halo-3-recomp/releases/tag/0.75) |
+| [Gears of War (Gears-NX)](https://github.com/StevensND/Gears-NX) | Xbox 360 | 3.5 | 35 | 2026-12-02 |  | [release](https://github.com/StevensND/Gears-NX/releases/tag/1.0.1) |
+| [God of War: Chains of Olympus](https://github.com/arnaldolima1/gow-chains-of-olympus-pc) | PSP | 3.5 | 56 | 2026-10-16 |  |  |
+| [Halo 3 (halo-3-recomp)](https://github.com/george0815/halo-3-recomp) | Xbox 360 | 3.5 | 40 | 2026-12-22 |  | [release](https://github.com/george0815/halo-3-recomp/releases/tag/0.75) |
 | [Halo 3 (OpenH3M)](https://github.com/GTTeancum/OpenH3M) | Xbox 360 | 3.5 | 33 | 2026-12-23 |  | [release](https://github.com/GTTeancum/OpenH3M/releases/tag/beta-0.8) |
 | [Kirby's Return to Dream Land (Kirby Wii Recomp)](https://github.com/ExpansionPak/ModernGekko) | Wii | 3.5 | 194 | 2026-12-22 |  | [release](https://github.com/ExpansionPak/ModernGekko/releases/tag/kirby) |
 | [Legend of Legaia (Legend of Legaia Recompiled)](https://github.com/SamSteProjects/legend-of-legaia-recomp) ⚠️ | PS1 | 3.5 | 27 | 2026-08-27 |  |  |
-| [LEGO Marvel Super Heroes (LEGO Marvel Super Heroes (PC) for Android)](https://github.com/ttom795/LMS_Android) | PC | 3.5 | 63 | 2026-12-20 |  | [release](https://github.com/ttom795/LMS_Android/releases/tag/0.4.8) |
-| [Mario Kart Wii (mkwii-ps5)](https://github.com/Phi1ow/mkwii-ps5) | Wii | 3.5 | 66 | 2026-09-22 |  |  |
-| [Mario Kart World (PortWorld-PS5)](https://github.com/elmonomalvad0/PortWorld-PS5) | Switch 2 | 3.5 | 194 | 2026-12-13 |  | [release](https://github.com/elmonomalvad0/PortWorld-PS5/releases/tag/v1.0) |
-| [Mercenaries: Playground of Destruction (Mercenaries Recompiled)](https://github.com/KraftMacAndChee/Mercenaries-Recompiled) ⚠️ | og xbox | 3.5 | 230 | 2026-10-06 |  | [release](https://github.com/KraftMacAndChee/Mercenaries-Recompiled/releases/tag/v1.1.1) |
+| [LEGO Marvel Super Heroes (LEGO Marvel Super Heroes (PC) for Android)](https://github.com/ttom795/LMS_Android) | PC | 3.5 | 64 | 2026-12-20 |  | [release](https://github.com/ttom795/LMS_Android/releases/tag/0.4.8) |
+| [Mario Kart World (PortWorld-PS5)](https://github.com/elmonomalvad0/PortWorld-PS5) | Switch 2 | 3.5 | 196 | 2026-12-13 |  | [release](https://github.com/elmonomalvad0/PortWorld-PS5/releases/tag/v1.0) |
+| [Mercenaries: Playground of Destruction (Mercenaries Recompiled)](https://github.com/KraftMacAndChee/Mercenaries-Recompiled) ⚠️ | og xbox | 3.5 | 231 | 2026-10-06 |  | [release](https://github.com/KraftMacAndChee/Mercenaries-Recompiled/releases/tag/v1.1.1) |
 | [Midnight Club: Los Angeles (MC_LA_Recompiled)](https://github.com/shad0w77-code/MC_LA_Recompiled) | Xbox 360 | 3.5 | 45 | 2026-11-24 |  | [release](https://github.com/shad0w77-code/MC_LA_Recompiled/releases/tag/v1.0.0) |
 | [Minecraft: Legacy Console Edition (MCX360-EDITION)](https://github.com/DevZer0D4Y/MCX360-EDITION) | Xbox 360 | 3.5 | 30 | 2026-11-23 |  | [release](https://github.com/DevZer0D4Y/MCX360-EDITION/releases/tag/R2) |
 | [Mortal Kombat vs. DC Universe (MKVDCU Recomp)](https://github.com/KawaiiBunga/MKVDCU-Recomp) | Xbox 360 | 3.5 | 78 | 2026-12-15 |  | [release](https://github.com/KawaiiBunga/MKVDCU-Recomp/releases/tag/v0.2.1) |
 | [MotorStorm: Arctic Edge (MotorStorm: Arctic Edge (PS2) Static Recompilation)](https://github.com/KushagraSingh78/MotorStormAEPS2Recomp) | PS2 | 3.5 | 30 | 2026-12-05 |  | [release](https://github.com/KushagraSingh78/MotorStormAEPS2Recomp/releases/tag/v0.6.0HF) |
 | [Need for Speed Underground](https://github.com/codepdbh/nfsu1-recompiled) | PC | 3.5 | 122 | 2026-12-18 |  | [release](https://github.com/codepdbh/nfsu1-recompiled/releases/tag/v0.2.18) |
 | [Need for Speed: Carbon (NFS Carbon PC — Android Evolved)](https://github.com/codepdbh/nfscarbonpc-androidevolved) | Mobile | 3.5 | 50 | 2026-12-18 |  | [release](https://github.com/codepdbh/nfscarbonpc-androidevolved/releases/tag/v0.1.17) |
-| [Need for Speed: Most Wanted (NFS Most Wanted PC Recompiled (NFS Android Evolved))](https://github.com/codepdbh/nfsmwpc-recompiled) | PC | 3.5 | 194 | 2026-12-18 |  | [release](https://github.com/codepdbh/nfsmwpc-recompiled/releases/tag/v0.1.20) |
+| [Need for Speed: Most Wanted (NFS Most Wanted PC Recompiled (NFS Android Evolved))](https://github.com/codepdbh/nfsmwpc-recompiled) | PC | 3.5 | 196 | 2026-12-18 |  | [release](https://github.com/codepdbh/nfsmwpc-recompiled/releases/tag/v0.1.20) |
 | [Planet Harriers (Planet Harriers - Recomp)](https://github.com/PocketLucho/Planet-Harriers---Recompilation) | Arcade | 3.5 | 52 | 2026-11-30 |  | [release](https://github.com/PocketLucho/Planet-Harriers---Recompilation/releases/tag/0.3) |
 | [Pokémon Legends: Arceus (PL:A Recomp)](https://github.com/linuxopt/pla-recomp) | Switch | 3.5 | 34 | 2026-11-30 |  | [release](https://github.com/linuxopt/pla-recomp/releases/tag/v1.2.0-rc1-appimage.5) |
 | [Prince of Persia 2: The Shadow and the Flame (prince-of-persia-2-windows)](https://github.com/Supermedo/prince-of-persia-2-windows) | DOS | 3.5 | 41 | 2026-09-23 |  | [release](https://github.com/Supermedo/prince-of-persia-2-windows/releases/tag/v1.0) |
@@ -1453,26 +1455,26 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [StarCraft (StarCraft64-recomp)](https://github.com/n0madic/StarCraft64-recomp) | PC | 3.5 | 46 | 2026-11-14 |  | [release](https://github.com/n0madic/StarCraft64-recomp/releases/tag/v0.2.0) |
 | [Super Mario Galaxy (PS5_MarioGalaxy)](https://github.com/griches/PS5_MarioGalaxy) | Wii | 3.5 | 30 | 2026-10-21 |  | [release](https://github.com/griches/PS5_MarioGalaxy/releases/tag/v1.1.0) |
 | [Super Smash Bros. Ultimate (WindowSmash)](https://github.com/OpenSmash-Ultimate/WindowSmash) ⚠️ | Switch | 3.5 | 482 | 2026-11-17 |  |  |
-| [The Darkness (XEX Recomp)](https://github.com/vini1264/TheDarkness-XEXRecomp) | Xbox 360 | 3.5 | 62 | 2026-12-22 |  | [release](https://github.com/vini1264/TheDarkness-XEXRecomp/releases/tag/TheDarkness-XEXRecomp-V1) |
-| [The Elder Scrolls IV: Oblivion (Oblivion_Android)](https://github.com/ttom795/Oblivion_Android) | PC | 3.5 | 184 | 2026-12-17 |  | [release](https://github.com/ttom795/Oblivion_Android/releases/tag/0.2.8) |
+| [The Darkness (XEX Recomp)](https://github.com/vini1264/TheDarkness-XEXRecomp) | Xbox 360 | 3.5 | 64 | 2026-12-23 |  | [release](https://github.com/vini1264/TheDarkness-XEXRecomp/releases/tag/TheDarkness-XEXRecomp-V1) |
 | [The Last Story (pc-thelaststory (wiikit))](https://github.com/vs-sr-dev/pc-thelaststory) | Wii | 3.5 | 31 | 2026-11-12 |  | [release](https://github.com/vs-sr-dev/pc-thelaststory/releases/tag/session-3) |
 | [The Legend of Zelda: Breath of the Wild (BOTW (PS4 recomp))](https://github.com/iHaiDeeZ/BOTW) | Switch | 3.5 | 37 | 2026-10-24 |  | [release](https://github.com/iHaiDeeZ/BOTW/releases/tag/v00.20) |
-| [The Legend of Zelda: Echoes of Wisdom (EoWRecomp)](https://github.com/Nycolazs/EoWRecomp) ⚠️ | Switch | 3.5 | 211 | 2026-10-21 |  |  |
+| [The Legend of Zelda: Echoes of Wisdom (EoWRecomp)](https://github.com/Nycolazs/EoWRecomp) ⚠️ | Switch | 3.5 | 212 | 2026-10-21 |  |  |
 | [The Legend of Zelda: Tears of the Kingdom (TOTK-PS4)](https://github.com/iHaiDeeZ/TOTK-PS4) | Switch | 3.5 | 35 | 2026-10-24 |  | [release](https://github.com/iHaiDeeZ/TOTK-PS4/releases/tag/v00.72) |
-| [The Legend of Zelda: Twilight Princess HD (Twilight Princess HD: Recompiled — Windows Edition)](https://github.com/buasfe/twilight-princess-hd-recomp-windows) | Wii U | 3.5 | 42 | 2026-11-25 |  |  |
-| [The Sims 2 (Xbox)](https://github.com/abilliontokens/sims2-recomp) | Xbox | 3.5 | 51 | 2026-10-20 |  | [release](https://github.com/abilliontokens/sims2-recomp/releases/tag/v0.2.0) |
+| [The Legend of Zelda: Twilight Princess HD (Twilight Princess HD: Recompiled — Windows Edition)](https://github.com/buasfe/twilight-princess-hd-recomp-windows) | Wii U | 3.5 | 43 | 2026-11-25 |  |  |
+| [The Sims 2 (Xbox)](https://github.com/abilliontokens/sims2-recomp) | Xbox | 3.5 | 52 | 2026-10-20 |  | [release](https://github.com/abilliontokens/sims2-recomp/releases/tag/v0.2.0) |
 | [The Sims: Bustin' Out](https://github.com/abilliontokens/bustinout-recomp) | Xbox | 3.5 | 36 | 2026-10-19 |  | [release](https://github.com/abilliontokens/bustinout-recomp/releases/tag/v0.1.0) |
 | [The Warriors (The Warriors - XBERecomp)](https://github.com/Antriksh1984/TheWarriors-XBERecomp) | Xbox | 3.5 | 68 | 2026-10-24 |  | [release](https://github.com/Antriksh1984/TheWarriors-XBERecomp/releases/tag/v0.2.0-alpha) |
 | [TMNT: Turtles in Time Re-Shelled](https://github.com/saulob/tmnt-turtles-in-time-reshelled-recompiled) | Xbox 360 | 3.5 | 66 | 2026-11-11 |  | [release](https://github.com/saulob/tmnt-turtles-in-time-reshelled-recompiled/releases/tag/v0.2.0) |
-| [Tony Hawk's Pro Skater 2x (THPS 2X Recompiled)](https://github.com/almost-drowned-rat/THPS2X-Recompiled) | Xbox | 3.5 | 57 | 2026-12-21 |  | [release](https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/tag/v2.0.2) |
+| [Tony Hawk's Pro Skater 2x (THPS 2X Recompiled)](https://github.com/almost-drowned-rat/THPS2X-Recompiled) | Xbox | 3.5 | 58 | 2026-12-21 |  | [release](https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/tag/v2.0.2) |
 | [Trials HD / Evolution / Fusion (Trials ReVolution Collection)](https://github.com/TekRantGaming/Trials-ReVolution-Collection) | Xbox 360 | 3.5 | 51 | 2026-12-03 |  | [release](https://github.com/TekRantGaming/Trials-ReVolution-Collection/releases/tag/v1.0.0) |
-| [Virtua Tennis (VIRTUA TENNIS - RECOMP)](https://github.com/PocketLucho/Virtua-Tennis---Recompilation) | Arcade | 3.5 | 34 | 2026-11-21 |  | [release](https://github.com/PocketLucho/Virtua-Tennis---Recompilation/releases/tag/2026.11.23) |
-| [Wario World (Wario World Recomp)](https://github.com/BigSnek9/wario-world-recomp) | GameCube | 3.5 | 36 | 2026-11-30 |  | [release](https://github.com/BigSnek9/wario-world-recomp/releases/tag/v1.1) |
+| [Virtua Tennis (VIRTUA TENNIS - RECOMP)](https://github.com/PocketLucho/Virtua-Tennis---Recompilation) | Arcade | 3.5 | 35 | 2026-11-21 |  | [release](https://github.com/PocketLucho/Virtua-Tennis---Recompilation/releases/tag/2026.11.23) |
+| [Wario World (Wario World Recomp)](https://github.com/BigSnek9/wario-world-recomp) | GameCube | 3.5 | 37 | 2026-11-30 |  | [release](https://github.com/BigSnek9/wario-world-recomp/releases/tag/v1.1) |
 | [WWF No Mercy (Ultimate No Mercy)](https://github.com/shadynightinteractive/ultimate-no-mercy) | N64 | 3.5 | 32 | 2026-11-29 |  | [release](https://github.com/shadynightinteractive/ultimate-no-mercy/releases/tag/v0.87.0) |
 | [40 Winks (40 Winks : Dreamcompiled)](https://github.com/DreaXer/40WinksRecomp) ⚠️ | N64 | 3.5 | 15 | 2026-11-08 |  |  |
-| [Batman Begins (Batman Begins Recomp)](https://github.com/christiansmmc/BatmanBeginsRecomp) ⚠️ | og xbox | 3.5 | 28 | 2026-12-08 |  | [release](https://github.com/christiansmmc/BatmanBeginsRecomp/releases/tag/v1.2.0) |
-| [Battlezone: Rise of the Black Dogs (BZRecomp)](https://github.com/wootbeer/bzrecomp) ⚠️ | N64 | 3.5 | 8 | 2026-12-22 |  | [release](https://github.com/wootbeer/bzrecomp/releases/tag/v0.1.3-beta) |
-| [Beach Spikers: Virtua Beach Volleyball (Beach Recomp)](https://github.com/kobayashi90/beach_recomp) ⚠️ | GameCube | 3.5 | 12 | 2026-11-16 |  | [release](https://github.com/kobayashi90/beach_recomp/releases/tag/v1.0.8) |
+| [Batman Begins (Batman Begins Recomp)](https://github.com/christiansmmc/BatmanBeginsRecomp) ⚠️ | og xbox | 3.5 | 29 | 2026-12-08 |  | [release](https://github.com/christiansmmc/BatmanBeginsRecomp/releases/tag/v1.2.0) |
+| [Batman: Arkham Asylum](https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp) ⚠️ | PC | 3.5 | 24 | 2026-12-24 |  | [release](https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/tag/v0.2.1) |
+| [Battlezone: Rise of the Black Dogs](https://github.com/wootbeer/bzrecomp) ⚠️ | N64 | 3.5 | 8 | 2026-12-24 |  | [release](https://github.com/wootbeer/bzrecomp/releases/tag/v0.1.3-beta) |
+| [Beach Spikers: Virtua Beach Volleyball (Beach Recomp)](https://github.com/kobayashi90/beach_recomp) ⚠️ | GameCube | 3.5 | 13 | 2026-11-16 |  | [release](https://github.com/kobayashi90/beach_recomp/releases/tag/v1.0.8) |
 | [Beetle Adventure Racing! (BeetleRecomp)](https://github.com/bryankruman/BeetleRecomp) ⚠️ | N64 | 3.5 | 12 | 2026-10-31 |  | [release](https://github.com/bryankruman/BeetleRecomp/releases/tag/v0.1.2) |
 | [Bomberman Fantasy Race (Bomberman Fantasy Race Recompiled)](https://github.com/TechnicallyComputers/Bomberman-Fantasy-Race-Recomp) ⚠️ | PS1 | 3.5 | 20 | 2026-10-11 |  | [release](https://github.com/TechnicallyComputers/Bomberman-Fantasy-Race-Recomp/releases/tag/v0.1.3) |
 | [Brute Force](https://github.com/Tzeentchnet/BruteForce) ⚠️ | og xbox | 3.5 | 27 | 2026-12-23 |  | [release](https://github.com/Tzeentchnet/BruteForce/releases/tag/v0.1.5) |
@@ -1482,24 +1484,25 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Captain America: Super Soldier (Captain-America-Super-Soldier-PC)](https://github.com/bc160201983/Captain-America-Super-Soldier-PC) ⚠️ | Xbox 360 | 3.5 | 27 | 2026-10-31 |  | [release](https://github.com/bc160201983/Captain-America-Super-Soldier-PC/releases/tag/v0.1.3) |
 | [Castlevania: Aria of Sorrow (AriaRecomp)](https://github.com/sergiomanzur/ariaOfSorrow-recomp) ⚠️ | GBA | 3.5 | 19 | 2026-12-09 |  | [release](https://github.com/sergiomanzur/ariaOfSorrow-recomp/releases/tag/v0.9.3) |
 | [Castlevania: Legacy of Darkness (cvlod_recomp)](https://github.com/sergiomanzur/cvlod_recomp) ⚠️ | N64 | 3.5 | 12 | 2026-09-29 |  | [release](https://github.com/sergiomanzur/cvlod_recomp/releases/tag/v0.2.31) |
-| [Crusader of Centy (Crusader of Centy Recomp)](https://github.com/OriginalSwayze/crusader-of-centy-recomp) ⚠️ | segacd | 3.5 | 11 | 2026-12-15 |  | [release](https://github.com/OriginalSwayze/crusader-of-centy-recomp/releases/tag/v1.2) |
+| [Crusader of Centy (Crusader of Centy Recomp)](https://github.com/OriginalSwayze/crusader-of-centy-recomp) ⚠️ | segacd | 3.5 | 12 | 2026-12-15 |  | [release](https://github.com/OriginalSwayze/crusader-of-centy-recomp/releases/tag/v1.2) |
 | [Dead or Alive 1 Ultimate (DOA1U-XBERecomp)](https://github.com/vini1264/DOA1U-XBERecomp) ⚠️ | og xbox | 3.5 | 14 | 2026-12-05 |  | [release](https://github.com/vini1264/DOA1U-XBERecomp/releases/tag/DOA1U-XBERecomp-V3) |
-| [Dragon Ball Z: Budokai Tenkaichi 2 (BT2 Recomp)](https://github.com/oric212/BT2-Recomp) ⚠️ | PS2 | 3.5 | 23 | 2026-12-22 |  | [release](https://github.com/oric212/BT2-Recomp/releases/tag/v1.0) |
+| [Dragon Ball Z: Budokai Tenkaichi 2 (BT2 Recomp)](https://github.com/oric212/BT2-Recomp) ⚠️ | PS2 | 3.5 | 24 | 2026-12-22 |  | [release](https://github.com/oric212/BT2-Recomp/releases/tag/v1.0) |
 | [Drakengard (Drakengard-PC)](https://github.com/Berry-Wilson/Drakengard-PC) ⚠️ | PS2 | 3.5 | 15 | 2026-12-22 |  | [release](https://github.com/Berry-Wilson/Drakengard-PC/releases/tag/v1.5.2) |
 | [Emergency Call Ambulance (Emergency Call Ambulance - Static Recompilation)](https://github.com/thefixinhixon/emergency-call-ambulance-recomp) ⚠️ | Arcade | 3.5 | 21 | 2026-12-05 |  | [release](https://github.com/thefixinhixon/emergency-call-ambulance-recomp/releases/tag/v0.2.1) |
 | [Evil Dead: Hail to the King (Evil Dead: Hail to the King (PC))](https://github.com/killersheaven/hail-to-the-king-pc) ⚠️ | Dreamcast | 3.5 | 11 | 2026-12-23 |  |  |
 | [F-15 II](https://github.com/neuviemeporte/f15se2-re) ⚠️ | PC | 3.5 | 151 | 2026-09-06 |  | [release](https://github.com/neuviemeporte/f15se2-re/releases/tag/v0.9.3) |
 | [Gears of War 3 (Gears3Recomp)](https://github.com/Jauidev/Gears3Recomp) ⚠️ | Xbox 360 | 3.5 | 21 | 2026-11-23 |  | [release](https://github.com/Jauidev/Gears3Recomp/releases/tag/v1.1.1) |
 | [Glover (Glover-R)](https://github.com/ThatGuyMcd/Glover-R) ⚠️ | N64 | 3.5 | 29 | 2026-10-06 |  | [release](https://github.com/ThatGuyMcd/Glover-R/releases/tag/v1.0.1) |
-| [Grand Theft Auto: Liberty City Stories (GTA: Liberty City Stories PC)](https://github.com/illustricious/gta-lcs-pc) ⚠️ | Mobile | 3.5 | 12 | 2026-12-23 |  | [release](https://github.com/illustricious/gta-lcs-pc/releases/tag/v0.3.0) |
 | [Harry Potter and the Chamber of Secrets (HP2-Recompiled)](https://github.com/Barthes-Recompiled/HP2-Recompiled) ⚠️ | og xbox | 3.5 | 17 | 2026-11-01 |  | [release](https://github.com/Barthes-Recompiled/HP2-Recompiled/releases/tag/v1.0.2) |
 | [Harry Potter and the Prisoner of Azkaban (HP3-Recompiled)](https://github.com/Barthes-Recompiled/HP3-Recompiled) ⚠️ | og xbox | 3.5 | 21 | 2026-11-01 |  | [release](https://github.com/Barthes-Recompiled/HP3-Recompiled/releases/tag/v0.5.2-beta) |
 | [Hotel Mario (Hotel Mario Static Recomp)](https://github.com/tools81/hotel-mario-static-recomp) ⚠️ | cdi | 3.5 | 11 | 2026-11-30 |  | [release](https://github.com/tools81/hotel-mario-static-recomp/releases/tag/v1.0.3) |
 | [It Came from the Desert (It Came from the Desert — Amiga recompilation)](https://github.com/Santorayo3/icftd-recomp) ⚠️ | ami | 3.5 | 11 | 2026-11-24 |  | [release](https://github.com/Santorayo3/icftd-recomp/releases/tag/v1.0.10) |
 | [Maximo: Ghosts to Glory (Maximo-GTG)](https://github.com/BioRhythmicStudios/Maximo-GTG) ⚠️ | PS2 | 3.5 | 25 | 2026-11-11 |  | [release](https://github.com/BioRhythmicStudios/Maximo-GTG/releases/tag/1.0.3) |
+| [Metal Gear Ac!d (Metal Gear Ac!d Recomp)](https://github.com/Tzeentchnet/MetalGearAcid-Recomp) ⚠️ | PSP | 3.5 | 16 | 2026-12-02 |  | [release](https://github.com/Tzeentchnet/MetalGearAcid-Recomp/releases/tag/v0.3.0) |
+| [Metropolismania (Metropolismania PC)](https://github.com/koaque/Metropolismania-PC) ⚠️ | PS2 | 3.5 | 11 | 2026-12-24 |  | [release](https://github.com/koaque/Metropolismania-PC/releases/tag/v1.0.2) |
 | [Midnight Club: Los Angeles (BeemerCodes)](https://github.com/BeemerCodes/MidnightclubLA-Recomp) ⚠️ | Xbox 360 | 3.5 | 22 | 2026-12-17 |  | [release](https://github.com/BeemerCodes/MidnightclubLA-Recomp/releases/tag/v1.2.0) |
 | [Mortal Kombat 4](https://github.com/alexbeavs-ps1-ports/mortal-kombat-4-recomp) ⚠️ | PS1 | 3.5 | 10 | 2026-12-21 |  | [release](https://github.com/alexbeavs-ps1-ports/mortal-kombat-4-recomp/releases/tag/v0.3.7) |
-| [NASCAR Thunder 2004 (NascarThunder2004Recomp)](https://github.com/boomhower34/NascarThunder2004Recomp) ⚠️ | og xbox | 3.5 | 12 | 2026-12-20 |  | [release](https://github.com/boomhower34/NascarThunder2004Recomp/releases/tag/1.1.1) |
+| [NASCAR Thunder 2004 (NascarThunder2004Recomp)](https://github.com/boomhower34/NascarThunder2004Recomp) ⚠️ | og xbox | 3.5 | 12 | 2026-12-23 |  | [release](https://github.com/boomhower34/NascarThunder2004Recomp/releases/tag/1.1.1) |
 | [NBA Hangtime (HangtimeRecomp)](https://github.com/8bitninja64/HangtimeRecomp) ⚠️ | N64 | 3.5 | 14 | 2026-12-11 |  | [release](https://github.com/8bitninja64/HangtimeRecomp/releases/tag/v0.1.3) |
 | [New Pokémon Snap (NewSnapRecomp)](https://github.com/MatyMeatBoy/NewSnapRecomp) ⚠️ | Switch | 3.5 | 24 | 2026-11-20 |  | [release](https://github.com/MatyMeatBoy/NewSnapRecomp/releases/tag/v0.9.35) |
 | [NFS High Stakes for Apple Silicon](https://github.com/007hacky007/need-for-speed-4-macos-arm64) ⚠️ | PC | 3.5 | 1 | 2026-12-02 |  | [release](https://github.com/007hacky007/need-for-speed-4-macos-arm64/releases/tag/v1.1.0) |
@@ -1511,15 +1514,14 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Star Wars Episode I: Jedi Power Battles (Star-wars---Episode-I---Jedi-Power-Battles-Recomp)](https://github.com/TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp) ⚠️ | PS1 | 3.5 | 14 | 2026-10-10 |  | [release](https://github.com/TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp/releases/tag/v0.1.3) |
 | [Steel Battalion (Titanium Legion)](https://github.com/AsukaNeo/titanium-legion) ⚠️ | Xbox | 3.5 | 11 | 2026-12-23 |  |  |
 | [Super Mario Maker 2 (smm2-dx)](https://github.com/sometimes-steve/smm2-dx) ⚠️ | Switch | 3.5 | 23 | 2026-12-19 |  | [release](https://github.com/sometimes-steve/smm2-dx/releases/tag/v0.9.1) |
-| [Tetrisphere (Blocksphere)](https://github.com/djultra64/Blocksphere) ⚠️ | N64 | 3.5 | 19 | 2026-12-10 |  | [release](https://github.com/djultra64/Blocksphere/releases/tag/v1.2.2) |
 | [The King of Fighters '98 (KOF'98 Recomp)](https://github.com/danilopaulinodasilva/kof98recomp) ⚠️ | Arcade | 3.5 | 25 | 2026-11-03 |  | [release](https://github.com/danilopaulinodasilva/kof98recomp/releases/tag/v0.2.1) |
 | [Yoshi's Cookie (YoshisCookieRecomp)](https://github.com/mstan/YoshisCookieRecomp) ⚠️ | NES | 3.5 | 18 | 2026-12-02 |  | [release](https://github.com/mstan/YoshisCookieRecomp/releases/tag/v1.2.0) |
 | [Daytona Arcade Recomp](https://github.com/alphanu1/daytona-arcade-recomp) | Arcade | 3.4 | 281 | 2026-11-05 |  |  |
 | [God of War: Chains of Olympus (PSP Web Recomp)](https://github.com/snuri00/psp-web-recomp) | PSP | 3.4 | 445 | 2026-10-15 |  |  |
-| [Mario Kart World (Plumber Racer 2, iPhone/Mac)](https://github.com/cheemu21/plumber-racer-2) | Switch | 3.4 | 201 | 2026-11-04 |  |  |
-| [Parasite Eve HD Remaster](https://github.com/faligame/Parasite-Eve-HD-Remaster) | PS1 | 3.4 | 276 | 2026-12-23 |  |  |
+| [Mario Kart World (Plumber Racer 2, iPhone/Mac)](https://github.com/cheemu21/plumber-racer-2) | Switch | 3.4 | 200 | 2026-11-04 |  |  |
+| [Parasite Eve HD Remaster](https://github.com/faligame/Parasite-Eve-HD-Remaster) | PS1 | 3.4 | 278 | 2026-12-23 |  |  |
 | [The Legend of Zelda: The Wind Waker (Wind-Waker-Recomp (BlueWake fork))](https://github.com/elliotttate/Wind-Waker-Recomp) | GameCube | 3.4 | 612 | 2026-10-04 |  |  |
-| [007: From Russia with Love (007: From Russia with Love (Android))](https://github.com/M1LT0N3R2431/007-Project-Russia) | og xbox | 3.4 | 15 | 2026-12-01 |  | [release](https://github.com/M1LT0N3R2431/007-Project-Russia/releases/tag/v1.1) |
+| [007: From Russia with Love (007: From Russia with Love (Android))](https://github.com/M1LT0N3R2431/007-Project-Russia) | og xbox | 3.4 | 15 | 2026-12-23 |  | [release](https://github.com/M1LT0N3R2431/007-Project-Russia/releases/tag/v1.1) |
 | [Ace Combat Xi: Skies of Incursion (AC-Xi-Windows-Native-Recompilation)](https://github.com/uzir1127/AC-Xi-Windows-Native-Recompilation) | Mobile | 3.4 | 19 | 2026-10-29 |  | [release](https://github.com/uzir1127/AC-Xi-Windows-Native-Recompilation/releases/tag/v0.1.0-preview) |
 | [Alice: Madness Returns (alice-nx)](https://github.com/adumah/alice-nx) | PC | 3.4 | 25 | 2026-11-06 |  |  |
 | [Alundra (Alundra Recompiled)](https://github.com/aitorcachero/alundra-recomp) | PS1 | 3.4 | 25 | 2026-10-26 |  | [release](https://github.com/aitorcachero/alundra-recomp/releases/tag/v.1.0.0) |
@@ -1547,7 +1549,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Colin McRae: DiRT 2 (DiRT 2 Recompiled)](https://github.com/XITRIX/Dirt-2-Recomp) | PC | 3.4 | 29 | 2026-11-16 |  | [release](https://github.com/XITRIX/Dirt-2-Recomp/releases/tag/v0.1.0) |
 | [Conker's Bad Fur Day (Switch)](https://github.com/DomazinUS/CBFD-Switch) | N64 | 3.4 | 29 | 2026-10-18 |  | [release](https://github.com/DomazinUS/CBFD-Switch/releases/tag/RC1) |
 | [Crash Course 2 (Crash Course 2: Recompiled)](https://github.com/panedivitasei/CrashCourse2Recomp) | Xbox 360 | 3.4 | 11 | 2026-11-27 |  | [release](https://github.com/panedivitasei/CrashCourse2Recomp/releases/tag/v0.1.2) |
-| [Dark Souls (Unhollowed (Dark Souls PS3 Recomp))](https://github.com/timboat/dark-souls-ps3-recomp) | PS3 | 3.4 | 12 | 2026-12-20 |  | [release](https://github.com/timboat/dark-souls-ps3-recomp/releases/tag/v0.1.0) |
+| [Dark Souls (Unhollowed (Dark Souls PS3 Recomp))](https://github.com/timboat/dark-souls-ps3-recomp) | PS3 | 3.4 | 13 | 2026-12-20 |  | [release](https://github.com/timboat/dark-souls-ps3-recomp/releases/tag/v0.1.0) |
 | [Dark Souls II (ds2scholar-nx)](https://github.com/KostinKD/ds2scholar-nx) | Xbox 360 | 3.4 | 14 | 2026-11-05 |  |  |
 | [Dark Souls: Prepare to Die Edition (darksouls-mac)](https://github.com/aplaino/darksouls-mac) | PC | 3.4 | 24 | 2026-11-14 |  | [release](https://github.com/aplaino/darksouls-mac/releases/tag/v0.1) |
 | [Darkwatch (Darkwatch Android)](https://github.com/CowKillers/darkwatch-android) | Xbox | 3.4 | 16 | 2026-11-19 |  |  |
@@ -1569,14 +1571,14 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Fight Night Champion (FightingNX)](https://github.com/berio23/FightingNX) | Xbox 360 | 3.4 | 13 | 2026-12-15 |  | [release](https://github.com/berio23/FightingNX/releases/tag/tools-2) |
 | [Fight Night Round 2 (Fight Night Round 2 PC)](https://github.com/hk21x/fightnight2-recomp) | Xbox | 3.4 | 15 | 2026-11-27 |  | [release](https://github.com/hk21x/fightnight2-recomp/releases/tag/v1.0) |
 | [Fire Emblem Fates: Special Edition (FE Fates SE Recomp)](https://github.com/Suuumiii/FE-Fates-SE-recomp) | 3DS | 3.4 | 12 | 2026-11-12 |  | [release](https://github.com/Suuumiii/FE-Fates-SE-recomp/releases/tag/Release) |
-| [God of War (God of War Collection (Xbox 360))](https://github.com/rogerzinho9/gow-collection-x360) | PS2 | 3.4 | 28 | 2026-12-22 |  | [release](https://github.com/rogerzinho9/gow-collection-x360/releases/tag/installer-v1) |
-| [God of War II (God of War II Recompiled)](https://github.com/almost-drowned-rat/God-of-War-2-Recompiled) ⚠️ | PS2 | 3.4 | 32 | 2026-12-21 |  | [release](https://github.com/almost-drowned-rat/God-of-War-2-Recompiled/releases/tag/v0.6.0) |
+| [God of War (God of War Collection (Xbox 360))](https://github.com/rogerzinho9/gow-collection-x360) | PS2 | 3.4 | 28 | 2026-12-24 |  | [release](https://github.com/rogerzinho9/gow-collection-x360/releases/tag/installer-v1) |
+| [God of War II (God of War II Recompiled)](https://github.com/almost-drowned-rat/God-of-War-2-Recompiled) ⚠️ | PS2 | 3.4 | 33 | 2026-12-21 |  | [release](https://github.com/almost-drowned-rat/God-of-War-2-Recompiled/releases/tag/v0.6.0) |
 | [God of War II HD (gow2-recomp)](https://github.com/andrebrumdev/gow2-recomp) ⚠️ | PS2 | 3.4 | 117 | 2026-10-19 |  | [release](https://github.com/andrebrumdev/gow2-recomp/releases/tag/kit-macos-20260930) |
 | [God of War II HD (Gow2HD-Windows)](https://github.com/sethlikepie/Gow2HD-Windows) ⚠️ | PS3 | 3.4 | 54 | 2026-10-12 |  | [release](https://github.com/sethlikepie/Gow2HD-Windows/releases/tag/v0.1.0) |
 | [Grabbed by the Ghoulies (Ghoulies Recomp)](https://github.com/SeveerJ/Ghoulies_PC_Recomp) ⚠️ | og xbox | 3.4 | 30 | 2026-11-26 |  | [release](https://github.com/SeveerJ/Ghoulies_PC_Recomp/releases/tag/v0.2.0_beta) |
 | [Grand Theft Auto 2 (Grand Theft Auto 2 Recompiled)](https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled) ⚠️ | PC | 3.4 | 81 | 2026-12-18 |  | [release](https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/tag/v1.4.0) |
-| [Guitar Hero III: Legends of Rock (Guitar-Hero-3-Recomp-)](https://github.com/luisxl15/Guitar-Hero-3-Recomp-) | Xbox 360 | 3.4 | 44 | 2026-08-31 |  | [release](https://github.com/luisxl15/Guitar-Hero-3-Recomp-/releases/tag/1.0) |
-| [Guitar Hero: Aerosmith (GHAeroRecomp)](https://github.com/ElGuslml/GHAeroRecomp) | Xbox 360 | 3.4 | 10 | 2026-11-25 |  | [release](https://github.com/ElGuslml/GHAeroRecomp/releases/tag/v0.1.0) |
+| [Guitar Hero III: Legends of Rock (Guitar-Hero-3-Recomp-)](https://github.com/luisxl15/Guitar-Hero-3-Recomp-) | Xbox 360 | 3.4 | 45 | 2026-08-31 |  | [release](https://github.com/luisxl15/Guitar-Hero-3-Recomp-/releases/tag/1.0) |
+| [Guitar Hero: Aerosmith (GHAeroRecomp)](https://github.com/ElGuslml/GHAeroRecomp) | Xbox 360 | 3.4 | 11 | 2026-11-25 |  | [release](https://github.com/ElGuslml/GHAeroRecomp/releases/tag/v0.1.0) |
 | [Guitar Hero: Warriors of Rock (GH: WoR Recompiled)](https://github.com/ronniecloud/re-wor) | Xbox 360 | 3.4 | 58 | 2026-03-06 |  | [release](https://github.com/ronniecloud/re-wor/releases/tag/v1.1.0) |
 | [Harry Potter and the Sorcerer's Stone (GekkoAOT target)](https://github.com/ant0-blase/GekkoAOT) | GameCube | 3.4 | 15 | 2026-12-01 |  |  |
 | [Harry Potter and the Sorcerer's Stone (HP1Recomp)](https://github.com/l0rd92/HP1Recomp) | PS1 | 3.4 | 15 | 2026-12-10 |  |  |
@@ -1587,17 +1589,17 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Luigi's Mansion (PS5_LuigisMansion)](https://github.com/leafyjerk/PS5_LuigisMansion) | GameCube | 3.4 | 10 | 2026-10-24 |  | [release](https://github.com/leafyjerk/PS5_LuigisMansion/releases/tag/v1.0.0) |
 | [Mario + Rabbids Kingdom Battle (XRabbids)](https://github.com/MobiusRJ/XRabbids) | Switch | 3.4 | 11 | 2026-12-21 |  | [release](https://github.com/MobiusRJ/XRabbids/releases/tag/v0.2.0) |
 | [Mario Kart 64 (MK64Recomp)](https://github.com/arefdsg/MK64Recomp) | N64 | 3.4 | 22 | 2026-09-24 |  | [release](https://github.com/arefdsg/MK64Recomp/releases/tag/1.0.0) |
-| [Marvel Ultimate Alliance (Marvel Ultimate Alliance - PC Port)](https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled) ⚠️ | Xbox 360 | 3.4 | 143 | 2026-10-29 |  | [release](https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled/releases/tag/v0.2.0) |
+| [Mario Kart Wii (mkwii-ps5)](https://github.com/Phi1ow/mkwii-ps5) | Wii | 3.4 | 66 | 2026-09-22 |  |  |
+| [Marvel Ultimate Alliance (Marvel Ultimate Alliance - PC Port)](https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled) ⚠️ | Xbox 360 | 3.4 | 145 | 2026-10-29 |  | [release](https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled/releases/tag/v0.2.0) |
 | [Marvel Ultimate Alliance 3: The Black Order (MUA3 Recomp)](https://github.com/VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp) | Switch | 3.4 | 22 | 2026-11-16 |  | [release](https://github.com/VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp/releases/tag/v0.1.1) |
 | [Max Payne 3 (MP3-PS4)](https://github.com/iHaiDeeZ/MP3-PS4) | Xbox 360 | 3.4 | 26 | 2026-12-09 |  | [release](https://github.com/iHaiDeeZ/MP3-PS4/releases/tag/v02.00) |
-| [Maximo vs. Army of Zin (PS2Native Maximo Recomp (Maximo Rex))](https://github.com/jyjubileu/PS2Native-Maximo-Recomp) | PS2 | 3.4 | 25 | 2026-12-15 |  | [release](https://github.com/jyjubileu/PS2Native-Maximo-Recomp/releases/tag/launcher-native-v0.7.0) |
 | [MechAssault 2: Lone Wolf (MechAssault 2 PC)](https://github.com/LegendaryXP/Mechassault2-recomp) | Xbox | 3.4 | 24 | 2026-10-25 |  | [release](https://github.com/LegendaryXP/Mechassault2-recomp/releases/tag/v0.1.0) |
-| [Metal Gear Rising: Revengeance (MGR-PS4)](https://github.com/iHaiDeeZ/MGR-PS4) | Xbox 360 | 3.4 | 19 | 2026-12-09 |  | [release](https://github.com/iHaiDeeZ/MGR-PS4/releases/tag/v00.09) |
+| [Metal Gear Rising: Revengeance (MGR-PS4)](https://github.com/iHaiDeeZ/MGR-PS4) | Xbox 360 | 3.4 | 20 | 2026-12-09 |  | [release](https://github.com/iHaiDeeZ/MGR-PS4/releases/tag/v00.09) |
 | [Metal Gear Solid (MGS1 New 3DS)](https://github.com/CheeserLPC/mgs1-3ds) | PS1 | 3.4 | 16 | 2026-12-16 |  |  |
 | [Metal Gear Solid (mgsone-recomp)](https://github.com/coccofresco/mgsone-recomp) ⚠️ | PS1 | 3.4 | 32 | 2026-10-10 |  |  |
 | [Mortal Kombat Trilogy (MKTrilogyN64Recomp)](https://github.com/cultofblue/MKTrilogyN64Recomp) | PS1 | 3.4 | 22 | 2026-10-28 |  | [release](https://github.com/cultofblue/MKTrilogyN64Recomp/releases/tag/v1.0.0) |
 | [Naruto: The Broken Bond (Naruto: The Broken Bond — Recomp)](https://github.com/jorjbarbosa/broken-bond-recomp) ⚠️ | Xbox 360 | 3.4 | 98 | 2026-11-02 |  | [release](https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta) |
-| [Need for Speed II: Special Edition (NFS Recompiled)](https://github.com/motor-dev/nfs-recompiled) ⚠️ | PC | 3.4 | 101 | 2026-12-06 |  | [release](https://github.com/motor-dev/nfs-recompiled/releases/tag/v1.0.1) |
+| [Need for Speed II: Special Edition (NFS Recompiled)](https://github.com/motor-dev/nfs-recompiled) ⚠️ | PC | 3.4 | 100 | 2026-12-06 |  | [release](https://github.com/motor-dev/nfs-recompiled/releases/tag/v1.0.1) |
 | [Need for Speed: Hot Pursuit 2 (nfshp2-recomp)](https://github.com/gabegm/nfshp2-recomp) | PS2 | 3.4 | 12 | 2026-11-29 |  | [release](https://github.com/gabegm/nfshp2-recomp/releases/tag/v0.2.0) |
 | [Need for Speed: Most Wanted (nfsmw-recomp-android)](https://github.com/DEBARSHI-SARKAR/nfsmw-recomp-android) | PC | 3.4 | 14 | 2026-10-18 |  | [release](https://github.com/DEBARSHI-SARKAR/nfsmw-recomp-android/releases/tag/v1.0) |
 | [Need for Speed: ProStreet (NFSProStreet_online)](https://github.com/uvindusl/NFSProStreet_online) | PC | 3.4 | 18 | 2026-12-14 |  |  |
@@ -1605,16 +1607,15 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Osu! Tatakae! Ouendan / Moero (ossu-moero-recomp)](https://github.com/Flezzonkeys/ossu-moero-recomp) | DS | 3.4 | 10 | 2026-11-05 |  | [release](https://github.com/Flezzonkeys/ossu-moero-recomp/releases/tag/v0.1.0) |
 | [PaRappa the Rapper (PaRappaTheRapperRecomp)](https://github.com/kirby1237/PaRappaTheRapperRecomp) | PS1 | 3.4 | 17 | 2026-11-04 |  | [release](https://github.com/kirby1237/PaRappaTheRapperRecomp/releases/tag/v0.1.1) |
 | [POD Gold (pod-recomp)](https://github.com/sp00nznet/pod-recomp) | PC | 3.4 | 11 | 2026-11-03 |  | [release](https://github.com/sp00nznet/pod-recomp/releases/tag/v0.1.0) |
-| [Pokémon HeartGold and SoulSilver (portemon)](https://github.com/portemon-nitro/portemon) | DS | 3.4 | 15 | 2026-12-23 |  | [release](https://github.com/portemon-nitro/portemon/releases/tag/v0.1.0) |
+| [Pokémon HeartGold and SoulSilver (portemon)](https://github.com/portemon-nitro/portemon) | DS | 3.4 | 15 | 2026-12-24 |  | [release](https://github.com/portemon-nitro/portemon/releases/tag/v0.1.0) |
 | [Pokémon Legends: Z-A (PLZA-Recomp)](https://github.com/linuxopt/plza-recomp) | Switch | 3.4 | 28 | 2026-11-20 |  | [release](https://github.com/linuxopt/plza-recomp/releases/tag/v1.1.0-rc8-appimage) |
 | [Pokémon Mystery Dungeon: Red Rescue Team (Green Rescue Team)](https://github.com/Asphaltian/pmd-green) | GBA | 3.4 | 21 | 2026-10-28 |  | [release](https://github.com/Asphaltian/pmd-green/releases/tag/v0.1.0) |
-| [Pokémon Omega Ruby and Alpha Sapphire (BlueOrb)](https://github.com/Louka2b/BlueOrb) | 3DS | 3.4 | 12 | 2026-12-23 |  | [release](https://github.com/Louka2b/BlueOrb/releases/tag/v0.1.33) |
 | [Pokémon Stadium (Kyujo)](https://github.com/clearmoon247/Kyujo) | N64 | 3.4 | 13 | 2026-11-15 |  | [release](https://github.com/clearmoon247/Kyujo/releases/tag/0.1.0) |
 | [Populous: The Beginning (populous-recomp)](https://github.com/veritr1x/populous-recomp) | PC | 3.4 | 12 | 2026-11-08 |  |  |
-| [Pro Evolution Soccer 2013 (pes13-nx)](https://github.com/Erikssen04/pes13-nx) | Xbox 360 | 3.4 | 11 | 2026-12-16 |  | [release](https://github.com/Erikssen04/pes13-nx/releases/tag/v1.0.2) |
+| [Pro Evolution Soccer 2013 (pes13-nx)](https://github.com/Erikssen04/pes13-nx) | Xbox 360 | 3.4 | 12 | 2026-12-16 |  | [release](https://github.com/Erikssen04/pes13-nx/releases/tag/v1.0.2) |
 | [Project Gotham Racing 3 (pgr3-nx)](https://github.com/ChanseyIsTheBest/pgr3-nx) | Xbox 360 | 3.4 | 10 | 2026-12-18 |  | [release](https://github.com/ChanseyIsTheBest/pgr3-nx/releases/tag/v1.0.1) |
-| [Project Gotham Racing 4 (pgr4-nx)](https://github.com/ChanseyIsTheBest/pgr4-nx) | Xbox 360 | 3.4 | 10 | 2026-12-18 |  | [release](https://github.com/ChanseyIsTheBest/pgr4-nx/releases/tag/v1.0.1) |
-| [Punch-Out!! (Punch-Drunk)](https://github.com/Mr-Shizzy/Punch-Drunk) | Wii | 3.4 | 18 | 2026-11-27 |  | [release](https://github.com/Mr-Shizzy/Punch-Drunk/releases/tag/v1.1.0) |
+| [Project Gotham Racing 4 (pgr4-nx)](https://github.com/ChanseyIsTheBest/pgr4-nx) | Xbox 360 | 3.4 | 11 | 2026-12-18 |  | [release](https://github.com/ChanseyIsTheBest/pgr4-nx/releases/tag/v1.0.1) |
+| [Punch-Out!! (Punch-Drunk)](https://github.com/Mr-Shizzy/Punch-Drunk) | Wii | 3.4 | 19 | 2026-11-27 |  | [release](https://github.com/Mr-Shizzy/Punch-Drunk/releases/tag/v1.1.0) |
 | [Quarantine (1994)](https://github.com/second-save/quarantine-recomp) | PC | 3.4 | 27 | 2026-11-04 |  | [release](https://github.com/second-save/quarantine-recomp/releases/tag/v0.1.0) |
 | [Ratchet & Clank: Into the Nexus (Project Raccoon)](https://github.com/vagenam/nexus-recomp) | PS3 | 3.4 | 29 | 2026-11-16 |  | [release](https://github.com/vagenam/nexus-recomp/releases/tag/v0.3.1) |
 | [Resident Evil 1.5 (RE15pc)](https://github.com/JulioCacko/RE15pc) | PS1 | 3.4 | 10 | 2026-09-29 |  | [release](https://github.com/JulioCacko/RE15pc/releases/tag/v0.4.0) |
@@ -1622,7 +1623,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Resident Evil: The Darkside Chronicles (Resident Evil: The Darkside Chronicles recomp)](https://github.com/darkuni/resident-evil-darkside-chronicles-recomp) | Wii | 3.4 | 23 | 2026-11-13 |  | [release](https://github.com/darkuni/resident-evil-darkside-chronicles-recomp/releases/tag/1.0) |
 | [Ridge Racer](https://github.com/kazuyette/rr-decomp) ⚠️ | Arcade | 3.4 | 55 | 2026-10-10 |  | [release](https://github.com/kazuyette/rr-decomp/releases/tag/v0.1.0) |
 | [Rumble Roses XX (Rumble Roses XX PC recomp)](https://github.com/JesusTaylo/rumble-roses-xx-recomp) ⚠️ | Xbox 360 | 3.4 | 42 | 2026-10-26 |  | [release](https://github.com/JesusTaylo/rumble-roses-xx-recomp/releases/tag/v0.2) |
-| [Shadow of the Colossus (HenryKun55)](https://github.com/HenryKun55/celosia) ⚠️ | PS2 | 3.4 | 106 | 2026-12-23 |  | [release](https://github.com/HenryKun55/celosia/releases/tag/v0.2.0) |
+| [Shadow of the Colossus (HenryKun55)](https://github.com/HenryKun55/celosia) ⚠️ | PS2 | 3.4 | 106 | 2026-12-24 |  | [release](https://github.com/HenryKun55/celosia/releases/tag/v0.3.0) |
 | [Shining Force Neo (Shining Force Neo PC (Recomp))](https://github.com/Anyelou/ShiningForceNeo-Recomp) | PS2 | 3.4 | 18 | 2026-12-02 |  | [release](https://github.com/Anyelou/ShiningForceNeo-Recomp/releases/tag/v1.01) |
 | [Shiritsu Justice Gakuen: Nekketsu Seishun Nikki 2](https://github.com/tolotratlt/rival-schools-nekketsu-seishun-nikki-2-recomp) | PS1 | 3.4 | 10 | 2026-10-25 |  | [release](https://github.com/tolotratlt/rival-schools-nekketsu-seishun-nikki-2-recomp/releases/tag/v0.2.0) |
 | [Shovel Knight Treasure Trove (ShovelKnight-PC)](https://github.com/BelmanteGu/ShovelKnight-PC) | PC | 3.4 | 11 | 2026-12-04 |  | [release](https://github.com/BelmanteGu/ShovelKnight-PC/releases/tag/v1.0) |
@@ -1631,10 +1632,10 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [SimCity 4 (simcity4 (pcrecomp native32))](https://github.com/sp00nznet/simcity4) | PC | 3.4 | 13 | 2026-10-30 |  | [release](https://github.com/sp00nznet/simcity4/releases/tag/v0.1.0) |
 | [Simpsons Wrestling Recompiled](https://github.com/TekRantGaming/simpsons-wrestling-recompiled) ⚠️ | PS1 | 3.4 | 46 | 2026-12-03 |  | [release](https://github.com/TekRantGaming/simpsons-wrestling-recompiled/releases/tag/v1.0.0) |
 | [Singularity (Singularity Recompiled)](https://github.com/cosmo-jar/Singularity-recompiled) | PC | 3.4 | 11 | 2026-12-07 |  | [release](https://github.com/cosmo-jar/Singularity-recompiled/releases/tag/0.2.16) |
-| [Skate (Skate1Recompiled)](https://github.com/cookingwithsimon/Skate1Recompiled) ⚠️ | Xbox 360 | 3.4 | 45 | 2026-11-18 |  | [release](https://github.com/cookingwithsimon/Skate1Recompiled/releases/tag/v0.2.0) |
+| [Skate (Skate1Recompiled)](https://github.com/cookingwithsimon/Skate1Recompiled) ⚠️ | Xbox 360 | 3.4 | 44 | 2026-11-18 |  | [release](https://github.com/cookingwithsimon/Skate1Recompiled/releases/tag/v0.2.0) |
 | [Skate 3 (skate3-switch)](https://github.com/andrewnakas/skate3-switch) | Xbox 360 | 3.4 | 15 | 2026-10-06 |  | [release](https://github.com/andrewnakas/skate3-switch/releases/tag/v1.0) |
 | [Skate 3 (skate3recomp_nx)](https://github.com/SubterraneanHomesickAyan/skate3recomp_nx) | Xbox 360 | 3.4 | 18 | 2026-10-20 |  | [release](https://github.com/SubterraneanHomesickAyan/skate3recomp_nx/releases/tag/v1.0.0) |
-| [Snatcher (Snatcher Sega CD recomp)](https://github.com/darkuni/Snatcher-sega-cd-recomp) | PC-98/PC-88 | 3.4 | 21 | 2026-11-12 |  |  |
+| [Snatcher (Snatcher Sega CD recomp)](https://github.com/darkuni/Snatcher-sega-cd-recomp) | PC-98/PC-88 | 3.4 | 20 | 2026-11-12 |  |  |
 | [Sonic & All-Stars Racing Transformed (sasrt-nx)](https://github.com/ChanseyIsTheBest/sasrt-nx) | Xbox 360 | 3.4 | 13 | 2026-11-23 |  | [release](https://github.com/ChanseyIsTheBest/sasrt-nx/releases/tag/v1.0.1) |
 | [Sonic Advance (SonicAdvanceRecomp)](https://github.com/smiluredev/SonicAdvanceRecomp) | GBA | 3.4 | 23 | 2026-11-29 |  | [release](https://github.com/smiluredev/SonicAdvanceRecomp/releases/tag/V1) |
 | [Sonic Adventure 2: Battle (Sonic Adventure 2 Battle: Recompiled)](https://github.com/sonsegajp/Sonic-Adventure-2-Battle-Recompiled) | GameCube | 3.4 | 22 | 2026-10-23 |  | [release](https://github.com/sonsegajp/Sonic-Adventure-2-Battle-Recompiled/releases/tag/v1.1.0) |
@@ -1661,7 +1662,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [The Legend of Zelda: The Wind Waker HD (WWHD-PS4 (Wind Waker HD Recomp PS4 port))](https://github.com/Nabiscan58/WWHD-Recomp-PS4-Port) | Wii U | 3.4 | 10 | 2026-11-07 |  |  |
 | [The Simpsons Game (Android)](https://github.com/codepdbh/the-simpsons-game-android) | Xbox 360 | 3.4 | 21 | 2026-10-22 |  |  |
 | [The Simpsons Game (the-simpsons-game-nx)](https://github.com/R-drg/the-simpsons-game-nx) | Xbox 360 | 3.4 | 23 | 2026-10-06 |  | [release](https://github.com/R-drg/the-simpsons-game-nx/releases/tag/v1.0.1) |
-| [The Sims (sims1-recomp)](https://github.com/abilliontokens/sims1-recomp) | PC | 3.4 | 23 | 2026-10-21 |  | [release](https://github.com/abilliontokens/sims1-recomp/releases/tag/v0.2.0) |
+| [The Sims (sims1-recomp)](https://github.com/abilliontokens/sims1-recomp) | PC | 3.4 | 24 | 2026-10-21 |  | [release](https://github.com/abilliontokens/sims1-recomp/releases/tag/v0.2.0) |
 | [The Sims 3 (Xbox 360) (Sims3-NX)](https://github.com/Zumoly/sims3-nx) | Xbox 360 | 3.4 | 16 | 2026-11-16 |  | [release](https://github.com/Zumoly/sims3-nx/releases/tag/v0.1.1) |
 | [TNA iMPACT! (TNA iMPACT! Recompiled)](https://github.com/dotGrx/TNA-IMPACT-Recomp) | Xbox 360 | 3.4 | 12 | 2026-10-18 |  | [release](https://github.com/dotGrx/TNA-IMPACT-Recomp/releases/tag/recomp) |
 | [Tom Clancy's Ghost Recon 2 (summitstrike-recomp)](https://github.com/ElKev118/summitstrike-recomp) ⚠️ | Xbox | 3.4 | 34 | 2026-11-02 |  | [release](https://github.com/ElKev118/summitstrike-recomp/releases/tag/v1.1) |
@@ -1669,8 +1670,8 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Top Spin 4 (Top Spin 4 Recomp)](https://github.com/shaneomac1337/Top-Spin-4-Recomp) ⚠️ | Xbox 360 | 3.4 | 60 | 2026-12-20 |  | [release](https://github.com/shaneomac1337/Top-Spin-4-Recomp/releases/tag/v1.0.1) |
 | [Uniracers (redcomp-dream)](https://github.com/fselich/redcomp-dream) | SNES | 3.4 | 20 | 2026-10-25 |  | [release](https://github.com/fselich/redcomp-dream/releases/tag/v0.1.2) · [reddit](https://www.reddit.com/r/decomps/comments/1xf2oa5/ "u/fselich · 37 upvotes · 5 comments") |
 | [Unreal Tournament (ut99-recomp)](https://github.com/sp00nznet/ut99-recomp) | PC | 3.4 | 15 | 2026-11-03 |  | [release](https://github.com/sp00nznet/ut99-recomp/releases/tag/v0.1.0) |
-| [Valkyrie Profile](https://github.com/Ed1z19/ValkyrieRecomp) ⚠️ | PS1 | 3.4 | 153 | 2026-11-15 |  | [release](https://github.com/Ed1z19/ValkyrieRecomp/releases/tag/v1.0.1) |
-| [Viewtiful Joe 2 (Recompful Joe 2)](https://github.com/IlluminaeX/Recompful-Joe-2) | GameCube | 3.4 | 12 | 2026-12-07 |  | [release](https://github.com/IlluminaeX/Recompful-Joe-2/releases/tag/v1.0) |
+| [Valkyrie Profile](https://github.com/Ed1z19/ValkyrieRecomp) ⚠️ | PS1 | 3.4 | 153 | 2026-12-24 |  | [release](https://github.com/Ed1z19/ValkyrieRecomp/releases/tag/v1.0.1) |
+| [Viewtiful Joe 2 (Recompful Joe 2)](https://github.com/IlluminaeX/Recompful-Joe-2) | GameCube | 3.4 | 12 | 2026-12-24 |  | [release](https://github.com/IlluminaeX/Recompful-Joe-2/releases/tag/v1.1) |
 | [Wolfenstein: The New Order (Wolfenstein: The New Order Recomp)](https://github.com/NightSightProductions/Wolfenstein-TNO-Recomp) | PC | 3.4 | 27 | 2026-11-18 |  | [release](https://github.com/NightSightProductions/Wolfenstein-TNO-Recomp/releases/tag/v1.0.0) |
 | [WWE 2K14 (WWE 2K14 Recomp)](https://github.com/mikeflare007/wwe2k14-recomp) | Xbox 360 | 3.4 | 13 | 2026-10-15 |  | [release](https://github.com/mikeflare007/wwe2k14-recomp/releases/tag/v1.1) |
 | [WWE 2K16 (WWE 2K16 PC Recomp)](https://github.com/itsbybanshee/wwe2k16-pc) | Xbox 360 | 3.4 | 24 | 2026-11-18 |  | [release](https://github.com/itsbybanshee/wwe2k16-pc/releases/tag/v1.1.0) |
@@ -1682,8 +1683,8 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [God of War (god-of-war-recomp)](https://github.com/KIexster/god-of-war-recomp) ⚠️ | PS2 | 3.2 | 242 | 2026-11-06 |  |  |
 | [God of War: Ascension](https://github.com/arnaldolima1/gow-ascension-pc) ⚠️ | PS3 | 3.2 | 451 | 2026-11-10 |  |  |
 | [GoldenEye 007](https://github.com/kholdfuzion/GoldenRecomp) | N64 | 3.2 | 217 | 2026-07-05 |  |  |
-| [Sega Rally 2 (Nico SR2)](https://github.com/snicolast/SegaRally2Native) ⚠️ | Arcade | 3.2 | 238 | 2026-12-22 |  |  |
-| [Ace Combat 5: The Unsung War](https://github.com/ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation) ⚠️ | PS2 | 3.1 | 4 | 2026-12-23 |  |  |
+| [Sega Rally 2 (Nico SR2)](https://github.com/snicolast/SegaRally2Native) ⚠️ | Arcade | 3.2 | 239 | 2026-12-24 |  |  |
+| [Ace Combat 5: The Unsung War](https://github.com/ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation) ⚠️ | PS2 | 3.1 | 4 | 2026-12-24 |  |  |
 | [Aegis Wing (Aegis Wing XBLA PC Recomp)](https://github.com/CaiusCodes/Aegis-Wing-XBLA-PC-Recomp) ⚠️ | og xbox | 3.1 | 14 | 2026-12-09 |  | [release](https://github.com/CaiusCodes/Aegis-Wing-XBLA-PC-Recomp/releases/tag/v0.9.2) |
 | [Amped 2 (Amped2-Recomp)](https://github.com/bertibertig/Amped2-Recomp) ⚠️ | og xbox | 3.1 | 15 | 2026-10-21 |  | [release](https://github.com/bertibertig/Amped2-Recomp/releases/tag/v0.2.0) |
 | [Armored Core](https://github.com/omegakatana92/Armored-Core-Recomp) | PS1 | 3.1 | 26 | 2026-09-13 |  | [release](https://github.com/omegakatana92/Armored-Core-Recomp/releases/tag/v1.0.0) |
@@ -1722,21 +1723,21 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Lost (iPodClickWheelRecomps)](https://github.com/DogParty/iPodClickWheelRecomps) ⚠️ | Other | 3.1 | 66 | 2026-09-06 |  | [release](https://github.com/DogParty/iPodClickWheelRecomps/releases/tag/v1.0.1) |
 | [Mad TV Upscaled](https://github.com/007hacky007/mad-tv-upscaled) ⚠️ | PC | 3.1 | 0 | 2026-11-26 |  | [release](https://github.com/007hacky007/mad-tv-upscaled/releases/tag/v0.1.1) |
 | [Madden NFL 08 (Madden NFL 08 Recompiled)](https://github.com/anishchandra24/MaddenNFL08-Recompiled) ⚠️ | Xbox 360 | 3.1 | 23 | 2026-11-15 |  |  |
-| [Metal Gear Acid 2 (Metal Gear Acid 2 Recomp)](https://github.com/Tzeentchnet/MetalGearAcid2-Recomp) ⚠️ | PSP | 3.1 | 19 | 2026-11-27 |  | [release](https://github.com/Tzeentchnet/MetalGearAcid2-Recomp/releases/tag/v0.1.1) |
+| [Metal Gear Ac!d 2 (Metal Gear Ac!d 2 Recomp)](https://github.com/Tzeentchnet/MetalGearAcid2-Recomp) ⚠️ | PSP | 3.1 | 19 | 2026-11-27 |  | [release](https://github.com/Tzeentchnet/MetalGearAcid2-Recomp/releases/tag/v0.1.1) |
 | [Metal Slug (Metal Slug (neogeorecomp))](https://github.com/sp00nznet/metalslug) ⚠️ | Arcade | 3.1 | 15 | 2026-10-21 |  | [release](https://github.com/sp00nznet/metalslug/releases/tag/v0.1.0) |
-| [Metroid: Zero Mission (metroid-zm-recomp)](https://github.com/kalasyan/metroid-zm-recomp) ⚠️ | GBA | 3.1 | 10 | 2026-10-26 |  | [release](https://github.com/kalasyan/metroid-zm-recomp/releases/tag/v0.1.0) |
+| [Metroid: Zero Mission (metroid-zm-recomp)](https://github.com/kalasyan/metroid-zm-recomp) ⚠️ | GBA | 3.1 | 11 | 2026-10-26 |  | [release](https://github.com/kalasyan/metroid-zm-recomp/releases/tag/v0.1.0) |
 | [Midnight Club: Los Angeles (Midnight-Club-L.A-RECOMP)](https://github.com/luisxl15/Midnight-Club-L.A-RECOMP) | Xbox 360 | 3.1 | 18 | 2026-08-30 |  | [release](https://github.com/luisxl15/Midnight-Club-L.A-RECOMP/releases/tag/v1.0) |
 | [Monster Hunter Generations Ultimate (MHGUiOS Recomp)](https://github.com/mokaillustra/mhgu-recomp-ios) ⚠️ | Mobile | 3.1 | 15 | 2026-11-25 |  | [release](https://github.com/mokaillustra/mhgu-recomp-ios/releases/tag/v1.0.0) |
 | [Muppet RaceMania (Muppet RaceMania Recompiled)](https://github.com/TekRantGaming/muppet-racemania-recompiled) ⚠️ | PS1 | 3.1 | 16 | 2026-12-03 |  | [release](https://github.com/TekRantGaming/muppet-racemania-recompiled/releases/tag/v1.0.0) |
 | [Mushroom Recompiled](https://github.com/gorigamia/mushroomrecompiled) ⚠️ | NES | 3.1 | 15 | 2026-11-19 |  | [release](https://github.com/gorigamia/mushroomrecompiled/releases/tag/v1.6.0) |
 | [N3: Ninety-Nine Nights (N3 Recompiled)](https://github.com/WK2D/N3-Ninety-Nine-Nights-Recomp) ⚠️ | Xbox 360 | 3.1 | 17 | 2026-10-22 |  |  |
 | [Naughty Bear: Panic in Paradise (restuff_inParadise)](https://github.com/MaxDeadBear/restuff_inParadise) | Xbox 360 | 3.1 | 10 | 2026-06-27 |  | [release](https://github.com/MaxDeadBear/restuff_inParadise/releases/tag/release_v1.1) |
-| [Nekketsu Soccer Recomp](https://github.com/q8fft/Nekketsu-Soccer-Recomp) ⚠️ | NES | 3.1 | 11 | 2026-12-22 |  | [release](https://github.com/q8fft/Nekketsu-Soccer-Recomp/releases/tag/v1.0) |
+| [Nekketsu Soccer Recomp](https://github.com/q8fft/Nekketsu-Soccer-Recomp) ⚠️ | NES | 3.1 | 12 | 2026-12-22 |  | [release](https://github.com/q8fft/Nekketsu-Soccer-Recomp/releases/tag/v1.0) |
 | [NFS Most Wanted for Apple Silicon](https://github.com/007hacky007/nfs-most-wanted-macos-arm64) ⚠️ | PC | 3.1 | 2 | 2026-12-02 |  | [release](https://github.com/007hacky007/nfs-most-wanted-macos-arm64/releases/tag/v1.1.0) |
-| [PAC-MAN Championship Edition (Pac-Man Championship Edition: native PC port)](https://github.com/jedeyesniv-art/Pacman-CE-PC-Recomp) ⚠️ | Xbox 360 | 3.1 | 23 | 2026-10-21 |  | [release](https://github.com/jedeyesniv-art/Pacman-CE-PC-Recomp/releases/tag/v1.0.0) |
+| [PAC-MAN Championship Edition (Pac-Man Championship Edition: native PC port)](https://github.com/jedeyesniv-art/Pacman-CE-PC-Recomp) ⚠️ | Xbox 360 | 3.1 | 24 | 2026-10-21 |  | [release](https://github.com/jedeyesniv-art/Pacman-CE-PC-Recomp/releases/tag/v1.0.0) |
 | [Pepsiman (PepsimanRecomp)](https://github.com/omegakatana92/PepsimanRecomp) | PS1 | 3.1 | 16 | 2026-09-03 |  | [release](https://github.com/omegakatana92/PepsimanRecomp/releases/tag/v1.0.0) |
 | [Pilotwings 64 (pilotwings-64-recomp)](https://github.com/danielgomesvieira2000/pilotwings-64-recomp) ⚠️ | N64 | 3.1 | 84 | 2026-09-17 |  | [release](https://github.com/danielgomesvieira2000/pilotwings-64-recomp/releases/tag/v0.1.1) |
-| [Plants vs. Zombies (Plants vs. Zombies: Console Edition)](https://github.com/ITSeniy/pvz-console-edition) ⚠️ | PC | 3.1 | 27 | 2026-12-21 |  |  |
+| [Plants vs. Zombies (Plants vs. Zombies: Console Edition)](https://github.com/ITSeniy/pvz-console-edition) ⚠️ | PC | 3.1 | 28 | 2026-12-24 |  |  |
 | [Point Blank (point-blank-recompiled)](https://github.com/TekRantGaming/point-blank-recompiled) ⚠️ | Arcade | 3.1 | 26 | 2026-12-03 |  | [release](https://github.com/TekRantGaming/point-blank-recompiled/releases/tag/v1.1.0) |
 | [Puyo Puyo Box (PuyoPuyoBoxRecomp)](https://github.com/kirby1237/PuyoPuyoBoxRecomp) | PS1 | 3.1 | 13 | 2026-09-07 |  | [release](https://github.com/kirby1237/PuyoPuyoBoxRecomp/releases/tag/v.0.1.1) |
 | [Rampage World Tour](https://github.com/sp00nznet/Rampage) ⚠️ | N64 | 3.1 | 17 | 2026-11-03 |  |  |
@@ -1757,7 +1758,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [The King of Fighters Neowave (The King of Fighters Neowave XBE Recomp)](https://github.com/bromurok/TheKingofFightersNeowaveRecomp) ⚠️ | Xbox | 3.1 | 11 | 2026-10-30 |  | [release](https://github.com/bromurok/TheKingofFightersNeowaveRecomp/releases/tag/v1.0.0) |
 | [The Legend of Zelda: Link's Awakening DX (Link's Awakening DX (sp00nznet))](https://github.com/sp00nznet/LinksAwakening) ⚠️ | Game Boy | 3.1 | 12 | 2026-10-21 |  | [release](https://github.com/sp00nznet/LinksAwakening/releases/tag/v0.1.0) |
 | [Toy Story 2: Buzz Lightyear to the Rescue](https://github.com/woodys-workshop/SpaceRanger) ⚠️ | N64 | 3.1 | 28 | 2026-10-12 |  |  |
-| [Twisted Metal 1–4](https://github.com/jcoker85/TwistedMetal1234Recomp) ⚠️ | PS1 | 3.1 | 22 | 2026-11-13 |  | [release](https://github.com/jcoker85/TwistedMetal1234Recomp/releases/tag/v1.0.1) |
+| [Twisted Metal 1–4](https://github.com/jcoker85/TwistedMetal1234Recomp) ⚠️ | PS1 | 3.1 | 23 | 2026-11-13 |  | [release](https://github.com/jcoker85/TwistedMetal1234Recomp/releases/tag/v1.0.1) |
 | [Ultima Underworld (uw1-pocketpc-decomp)](https://github.com/Interrupt/ultima-underworld) ⚠️ | DOS | 3.1 | 12 | 2026-11-12 |  | [release](https://github.com/Interrupt/ultima-underworld/releases/tag/v0.5.1) |
 | [Vigilante 8 Arcade (vig8)](https://github.com/sp00nznet/vig8) ⚠️ | Xbox 360 | 3.1 | 19 | 2026-10-21 |  | [release](https://github.com/sp00nznet/vig8/releases/tag/v0.1.0) |
 | [Wave Race 64 (RaceWave46)](https://github.com/DomazinUS/RaceWave46) ⚠️ | N64 | 3.1 | 150 | 2026-09-20 |  | [release](https://github.com/DomazinUS/RaceWave46/releases/tag/v1.0.0) |
@@ -1765,20 +1766,20 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Daytona USA (daytona-xbla-recomp)](https://github.com/Subarasheese/daytona-xbla-recomp) ⚠️ | Arcade | 3.0 | 225 | 2026-07-08 |  |  |
 | [Army of Two (Genesis5500)](https://github.com/Genesis5500/ArmyOfTwo-Recomp) ⚠️ | Xbox 360 | 3.0 | 22 | 2026-09-10 |  | [release](https://github.com/Genesis5500/ArmyOfTwo-Recomp/releases/tag/v0.1.0) |
 | [Burnout 3: Takedown (Burnout3Recomp)](https://github.com/mxmstr/Burnout3Recomp) ⚠️ | PS2 | 3.0 | 24 | 2026-05-23 |  | [release](https://github.com/mxmstr/Burnout3Recomp/releases/tag/poc) |
-| [Dragon Ball Z: Budokai Tenkaichi 3 (BT3-Recomp)](https://github.com/z3xox/BT3-Recomp) | PS2 | 3.0 | 142 | 2026-10-01 |  |  |
+| [Dragon Ball Z: Budokai Tenkaichi 3 (BT3-Recomp)](https://github.com/z3xox/BT3-Recomp) | PS2 | 3.0 | 143 | 2026-10-01 |  |  |
 | [Flappy Bird (reFlappy)](https://github.com/THEN00P/reFlappy) | Mobile | 3.0 | 23 | 2025-09-04 |  | [release](https://github.com/THEN00P/reFlappy/releases/tag/v1.4.0) |
 | [Hybrid Heaven (Hybrid Heaven: Recompiled)](https://github.com/danielgomesvieira2000/hybrid-heaven-recomp) ⚠️ | N64 | 3.0 | 19 | 2026-09-19 |  | [release](https://github.com/danielgomesvieira2000/hybrid-heaven-recomp/releases/tag/v0.2.0) |
-| [Mario Kart 8 Deluxe](https://github.com/dougchansan/mk8-recomp) | Switch | 3.0 | 197 | 2026-12-22 |  |  |
-| [The Binding of Isaac: Rebirth (The Browsing of Isaac (tboi.online))](https://github.com/chiikabu/the-browsing-of-isaac) | PC | 3.0 | 123 | 2026-12-21 |  |  |
+| [Mario Kart 8 Deluxe](https://github.com/dougchansan/mk8-recomp) | Switch | 3.0 | 198 | 2026-12-22 |  |  |
+| [The Binding of Isaac: Rebirth (The Browsing of Isaac (tboi.online))](https://github.com/chiikabu/the-browsing-of-isaac) | PC | 3.0 | 124 | 2026-12-21 |  |  |
 | [The Legend of Zelda: Breath of the Wild (BotW Recompiled)](https://github.com/IshaanKalra2103/BotWRecomp) | Switch | 3.0 | 123 | 2026-10-17 |  |  |
 | [Star Wars Trilogy Arcade (Star Wars Trilogy Native)](https://github.com/snicolast/StarWarsTrilogyNative) ⚠️ | Arcade | 2.8 | 169 | 2026-12-22 |  |  |
-| [Super Mario Odyssey (smo-recomp)](https://github.com/Coz-0/smo-recomp) ⚠️ | Switch | 2.8 | 108 | 2026-10-28 |  |  |
+| [Super Mario Odyssey (smo-recomp)](https://github.com/Coz-0/smo-recomp) ⚠️ | Switch | 2.8 | 110 | 2026-10-28 |  |  |
 | [The Legend of Zelda: Tears of the Kingdom (totk-recomp)](https://github.com/Muhammad1259-sigma/totk-recomp) ⚠️ | Switch | 2.8 | 113 | 2026-10-20 |  |  |
 | [The Lost World: Jurassic Park Arcade (LostWorldNative)](https://github.com/snicolast/LostWorldNative) ⚠️ | Arcade | 2.8 | 122 | 2026-12-22 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xgavc5/ "u/NebulaBetter · 101 upvotes · 26 comments") |
 | [Battlefield: Bad Company](https://github.com/crabinacrabic/BadCompanyRecomp) | Xbox 360 | 2.6 | 34 | 2026-10-15 |  |  |
 | [Buck Bumble ( project-bumble)](https://github.com/riseio/project-bumble) | N64 | 2.6 | 38 | 2026-09-29 |  |  |
 | [Bully: Scholarship Edition](https://github.com/coole42-pixel/BullyRecomp) | Xbox 360 | 2.6 | 32 | 2026-10-12 |  |  |
-| [Call of Duty 3 (cod3_REcomp_ (Call of Duty 3 + World at War))](https://github.com/SirCarls/cod3_REcomp_) | Xbox 360 | 2.6 | 34 | 2026-12-09 |  |  |
+| [Call of Duty 3 (cod3_REcomp_ (Call of Duty 3 + World at War))](https://github.com/SirCarls/cod3_REcomp_) | Xbox 360 | 2.6 | 34 | 2026-12-24 |  |  |
 | [Dark Souls II (Dark Souls 2 RECOMP ARM64)](https://github.com/alesson000/Dark-Souls-2-RECOMP-ARM64) | Xbox 360 | 2.6 | 40 | 2026-10-23 |  |  |
 | [Forza Horizon (ForzaRecomp)](https://github.com/NerunSmarts/ForzaRecomp) | Xbox 360 | 2.6 | 38 | 2026-10-05 |  |  |
 | [God of War: Ascension (God of War: Ascension Recompiled)](https://github.com/MaChInEgUn3/God-of-War-Ascension-Recompiled) | PS3 | 2.6 | 34 | 2026-12-09 |  |  |
@@ -1793,19 +1794,19 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Resident Evil Outbreak (reo)](https://github.com/sp00nznet/reo) | PS2 | 2.6 | 38 | 2026-10-19 |  |  |
 | [Rock Band 3 (Xbox 360)](https://github.com/ihatecompvir/band3_recomp) | Xbox 360 | 2.6 | 60 | 2026-10-02 |  |  |
 | [SOCOM II: U.S. Navy SEALs (SOCOM Unzipped)](https://github.com/Scotho/socom-unzipped) | PS2 | 2.6 | 46 | 2026-11-15 |  |  |
-| [Spider-Man 2 (SM2-Recomp)](https://github.com/SirSymo/SM2-Recomp) | PS2 | 2.6 | 82 | 2026-12-23 |  |  |
-| [Super Mario Bros. Wonder](https://github.com/BluetufieBugado/SuperMarioWonderRecomp) | Switch | 2.6 | 69 | 2026-10-16 |  |  |
+| [Spider-Man 2 (SM2-Recomp)](https://github.com/SirSymo/SM2-Recomp) | PS2 | 2.6 | 84 | 2026-12-24 |  |  |
+| [Super Mario Bros. Wonder](https://github.com/BluetufieBugado/SuperMarioWonderRecomp) | Switch | 2.6 | 70 | 2026-10-16 |  |  |
 | [The Legend of Zelda: Breath of the Wild](https://github.com/hardkiller2565123123/CafeRecomp) | Wii U | 2.6 | 49 | 2026-10-18 |  |  |
 | [The Legend of Zelda: Ocarina of Time (Switch 2) (Echora)](https://github.com/Mars7x/echora) | Switch 2 | 2.6 | 38 | 2026-12-21 |  |  |
 | [The Legend of Zelda: Ocarina of Time (Switch 2) (oot-pc-recomp)](https://github.com/Chiuauaa/oot-pc-recomp) | Switch 2 | 2.6 | 35 | 2026-11-05 |  |  |
 | [Virtua Cop 2 (Nico VC2)](https://github.com/snicolast/nicovc2) | Arcade | 2.6 | 39 | 2026-12-18 |  |  |
-| [Watch Dogs (watchdogs-nx)](https://github.com/itsv1eds/watchdogs-nx) | Xbox 360 | 2.6 | 31 | 2026-12-15 |  |  |
+| [Watch Dogs (watchdogs-nx)](https://github.com/itsv1eds/watchdogs-nx) | Xbox 360 | 2.6 | 33 | 2026-12-15 |  |  |
 | [Xenoblade Chronicles series (XenobladeChroniclesRecompiled)](https://github.com/Glitxhhh/XenobladeChroniclesRecompiled) | Switch | 2.6 | 55 | 2026-12-22 |  |  |
 | [GoldenEye 007 (XBLA remaster) (beanRecomp)](https://github.com/Fable2Recomp/beanRecomp) | Xbox 360 | 2.5 | 115 | 2025-03-19 |  |  |
 | [Conker: Live & Reloaded (Conker Android Evolved)](https://github.com/codepdbh/conker-android-evolved) ⚠️ | og xbox | 2.5 | 19 | 2026-11-04 |  | [release](https://github.com/codepdbh/conker-android-evolved/releases/tag/v0.3.0) |
 | [.hack//Infection (Recompilation)](https://github.com/dothacktranslate/dothack-recompilation) | PS2 | 2.4 | 66 | 2026-09-14 |  |  |
 | [50 Cent: Blood on the Sand (skullburglar)](https://github.com/nlwstein/skullburglar) ⚠️ | Xbox 360 | 2.4 | 85 | 2026-12-20 |  |  |
-| [Animal Crossing: New Horizons (acnh-wiiu-recomp)](https://github.com/Nikita56792/acnh-wiiu-recomp) | Switch | 2.4 | 22 | 2026-12-22 |  |  |
+| [Animal Crossing: New Horizons (acnh-wiiu-recomp)](https://github.com/Nikita56792/acnh-wiiu-recomp) | Switch | 2.4 | 24 | 2026-12-22 |  |  |
 | [Ape Escape 3 (ApeEscape3_Recomp)](https://github.com/Yuukii-i/ApeEscape3_Recomp) | PS2 | 2.4 | 23 | 2026-12-07 |  |  |
 | [Army of Two: The 40th Day](https://github.com/crabscrab650-sketch/ArmyOfTwo40thDay-Recomp) | Xbox 360 | 2.4 | 21 | 2026-10-15 |  |  |
 | [Ben 10: Omniverse (ben10-omniverse-recomp)](https://github.com/andrebrumdev/ben10-omniverse-recomp) | PS3 | 2.4 | 11 | 2026-10-02 |  |  |
@@ -1827,7 +1828,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Dishonored (Dunwall)](https://github.com/VibePorter/Dunwall) | PC | 2.4 | 16 | 2026-12-04 |  |  |
 | [DOS demoscene productions (demoscene-recomp)](https://github.com/treylorswift/demoscene-recomp) | PC | 2.4 | 23 | 2026-10-08 |  |  |
 | [Dragon Ball: Raging Blast 2 (RB2)](https://github.com/WistfulHopes/RB2) | Xbox 360 | 2.4 | 51 | 2026-02-21 |  |  |
-| [Duke Nukem: Time to Kill (duke-nukem-time-to-kill-recomp)](https://github.com/MusicMonsterMod/duke-nukem-time-to-kill-recomp) | PS1 | 2.4 | 15 | 2026-12-23 |  |  |
+| [Duke Nukem: Time to Kill (duke-nukem-time-to-kill-recomp)](https://github.com/MusicMonsterMod/duke-nukem-time-to-kill-recomp) | PS1 | 2.4 | 15 | 2026-12-24 |  |  |
 | [F-Zero GX (fzerogx-recomp)](https://github.com/ethannicholas/fzerogx-recomp) | GameCube | 2.4 | 22 | 2026-10-24 |  |  |
 | [Far Cry 2 (FarCry2_Android)](https://github.com/deivid22srk/FarCry2_Android) | PC | 2.4 | 15 | 2026-11-29 |  |  |
 | [Far Cry 3 (fc3-nx)](https://github.com/barbaruiva25/fc3-nx) | Xbox 360 | 2.4 | 15 | 2026-10-15 |  |  |
@@ -1874,14 +1875,14 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Monster Truck Madness (mtm)](https://github.com/sp00nznet/mtm) | PC | 2.4 | 10 | 2026-12-13 |  |  |
 | [MotorStorm (motorstorm-mv-recomp)](https://github.com/robbe1912/motorstorm-mv-recomp) | PS3 | 2.4 | 12 | 2026-12-19 |  |  |
 | [Need for Speed: Hot Pursuit 2 (nfshp2-web)](https://github.com/vitorinii/nfshp2-web) | PS2 | 2.4 | 15 | 2026-11-20 |  |  |
-| [Phantasy Star Online Blue Burst (Android)](https://github.com/stiben7/Phantasy-Star-Online-Portable-Blue-Burst-Android-Recomp) | PC | 2.4 | 10 | 2026-12-17 |  |  |
+| [Phantasy Star Online Blue Burst (Android)](https://github.com/stiben7/Phantasy-Star-Online-Portable-Blue-Burst-Android-Recomp) | PC | 2.4 | 12 | 2026-12-17 |  |  |
 | [Pokemon Emerald 3D (pokeemerald-3d)](https://github.com/tripplyons/pokeemerald-3d) ⚠️ | GBA | 2.4 | 55 | 2026-09-25 |  | [reddit](https://www.reddit.com/r/recomps/comments/1vleadn/ "u/skewbed · 299 upvotes · 90 comments") |
 | [Pro Evolution Soccer 2013 (PES13Recomp)](https://github.com/xamphy/PES13Recomp) | PSP | 2.4 | 16 | 2026-11-17 |  |  |
 | [Rayman Origins (RaymanOriginsRecomp)](https://github.com/XDanfr/RaymanOriginsRecomp) | Xbox 360 | 2.4 | 24 | 2026-09-27 |  |  |
 | [Resident Evil Code: Veronica X HD (VeronicaRecomp)](https://github.com/psxrestore/VeronicaRecomp) | Xbox 360 | 2.4 | 12 | 2026-10-01 |  |  |
 | [Resistance 3 (Resistance 3 recompilation)](https://github.com/n0madic/Resistance3-recomp) | PS3 | 2.4 | 13 | 2026-11-23 |  |  |
 | [Rings of Power (RROP)](https://github.com/kruzeman/RROP) | Genesis | 2.4 | 13 | 2026-11-02 |  |  |
-| [scimitar-recomp](https://github.com/T01iK/scimitar-recomp) ⚠️ | macos | 2.4 | 32 | 2026-11-10 |  |  |
+| [scimitar-recomp](https://github.com/T01iK/scimitar-recomp) ⚠️ | macos | 2.4 | 33 | 2026-11-10 |  |  |
 | [Sega Rally Championship (segarally95-recomp)](https://github.com/xandoxan65/segarally95-recomp) | Arcade | 2.4 | 18 | 2026-10-22 |  |  |
 | [Shadow of the Colossus (HD)](https://github.com/sp00nznet/shadowofthecolossus) | PS3 | 2.4 | 25 | 2026-10-21 |  |  |
 | [Sonic Adventure (sa1-psp)](https://github.com/countallegrex/sa1-psp) | Dreamcast | 2.4 | 18 | 2026-10-28 |  |  |
@@ -1902,7 +1903,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Too Human (Too-Human-Recomp)](https://github.com/thextictac/Too-Human-Recomp) | Xbox 360 | 2.4 | 10 | 2026-12-20 |  |  |
 | [Trials HD (Trials HD Recompiled)](https://github.com/snufflyyy/trials-hd-recompiled) | Xbox 360 | 2.4 | 28 | 2026-10-23 |  |  |
 | [Twisted Metal](https://github.com/sp00nznet/twistedmetal) | PS3 | 2.4 | 27 | 2026-10-03 |  |  |
-| [Wave Race: Blue Storm (bluestorm-recomp)](https://github.com/ethannicholas/bluestorm-recomp) | GameCube | 2.4 | 24 | 2026-10-28 |  |  |
+| [Wave Race: Blue Storm (bluestorm-recomp)](https://github.com/ethannicholas/bluestorm-recomp) | GameCube | 2.4 | 25 | 2026-10-28 |  |  |
 | [White Knight Chronicles II (White Knight Chronicles II Recomp)](https://github.com/WK2D/White-Knight-Chronicles-2-Recomp) ⚠️ | PS3 | 2.4 | 39 | 2026-10-22 |  |  |
 | [Winning Eleven 2002 (WE2002Recompiled)](https://github.com/Fabio-FJA/WE2002Recompiled) | PS1 | 2.4 | 10 | 2026-11-18 |  |  |
 | [Wipeout 3 Special Edition (Wipeout-3-Special-Edition-Recomp)](https://github.com/mstan/Wipeout-3-Special-Edition-Recomp) | PS1 | 2.4 | 11 | 2026-12-06 |  |  |
@@ -1912,7 +1913,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Battlefield 2142 (bf2142-recomp)](https://github.com/ekwoka/Battlefield-2142-Decomp) ⚠️ | PC | 2.2 | 13 | 2026-11-29 |  |  |
 | [Blue Dragon (reblue)](https://github.com/WeiGustavo/reblue) | Xbox 360 | 2.2 | 11 | 2026-02-19 |  |  |
 | [Breath of Fire III (BreathOfFire3Recomp)](https://github.com/kerokline/BreathOfFire3Recomp) | PS1 | 2.2 | 23 | 2026-09-19 |  |  |
-| [Call of Duty: Black Ops II (bo2-recompiled)](https://github.com/officialmelon/bo2-recompiled) | Xbox 360 | 2.2 | 23 | 2026-04-10 |  |  |
+| [Call of Duty: Black Ops II (bo2-recompiled)](https://github.com/officialmelon/bo2-recompiled) | Xbox 360 | 2.2 | 24 | 2026-04-10 |  |  |
 | [Champions of Norrath (champions-of-norrath (ensapra))](https://github.com/ensapra/champions-of-norrath) ⚠️ | PS2 | 2.2 | 25 | 2026-10-31 |  |  |
 | [Contra III: The Alien Wars (Contra3Recomp)](https://github.com/BrixW/Contra3Recomp) ⚠️ | SNES | 2.2 | 8 | 2026-10-29 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xfqb83/ "u/2bwade · 28 upvotes · 1 comments") |
 | [Crazy Taxi (crazytaxi (dcrecomp))](https://github.com/sp00nznet/crazytaxi) ⚠️ | Arcade | 2.2 | 13 | 2026-10-21 |  |  |
@@ -1925,7 +1926,7 @@ Console/PC binaries statically recompiled to native code (N64Recomp, XenonRecomp
 | [Forza Horizon 2 (ForzaHorizon2Recomp-Android)](https://github.com/deivid22srk/ForzaHorizon2Recomp-Android) | Xbox 360 | 2.2 | 12 | 2026-09-15 |  |  |
 | [GoldenEye 007 (XBLA remaster) (GoldenEye-Recomp-rexglue)](https://github.com/SunJaycy/GoldenEye-Recomp-rexglue) | Xbox 360 | 2.2 | 13 | 2026-06-18 |  |  |
 | [Half-Life 2 (hl2-recomp)](https://github.com/sp00nznet/hl2-recomp) ⚠️ | PC | 2.2 | 14 | 2026-10-17 |  |  |
-| [Lord of the Rings; The Third Age](https://github.com/Revan67/ThirdAge-Recomp) ⚠️ | Xbox | 2.2 | 9 | 2026-12-22 |  |  |
+| [Lord of the Rings; The Third Age](https://github.com/Revan67/ThirdAge-Recomp) ⚠️ | Xbox | 2.2 | 9 | 2026-12-23 |  |  |
 | [Mario Golf](https://github.com/Rainchus/MarioGolf64) | N64 | 2.2 | 4 | 2026-06-20 |  |  |
 | [Midnight Club: Los Angeles (midnightclub)](https://github.com/zarif98/midnightclub) | Xbox 360 | 2.2 | 24 | 2026-08-17 |  |  |
 | [Modern Combat 2: Black Pegasus ( BackStabRecomp)](https://github.com/jessicanataliagta/AndroidRecomp) | Mobile | 2.2 | 25 | 2026-07-31 |  |  |
@@ -1958,7 +1959,7 @@ Native PC/handheld ports built on top of a decompilation or released source code
 
 | Game | Platform | Score | ⭐ | Last commit | Progress | Links |
 |---|---|---|---|---|---|---|
-| [Warzone 2100](https://github.com/Warzone2100/warzone2100) | PC | 4.8 | 4.1k | 2026-12-23 |  | [release](https://github.com/Warzone2100/warzone2100/releases/tag/4.7.0) |
+| [Warzone 2100](https://github.com/Warzone2100/warzone2100) | PC | 4.8 | 4.1k | 2026-12-24 |  | [release](https://github.com/Warzone2100/warzone2100/releases/tag/4.7.0) |
 | [God of War III Remastered (PC port)](https://github.com/FelipePrado0/SpartanPort) | PS4 | 4.8 | 5.2k | 2026-12-19 |  | [release](https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.3.0) |
 | [The Legend of Zelda: Twilight Princess (Dusklight)](https://github.com/TwilitRealm/dusklight) | GameCube | 4.8 | 6.7k | 2026-12-13 |  | [play](https://dusklight.pages.dev/) · [release](https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4) · [video](https://www.youtube.com/watch?v=9ivusJVCtFk) |
 | [VVVVV](https://github.com/TerryCavanagh/VVVVVV) | PC | 4.8 | 8.1k | 2026-11-29 |  | [release](https://github.com/TerryCavanagh/VVVVVV/releases/tag/2.4.4) |
@@ -1969,10 +1970,11 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Chocolate Doom](https://github.com/chocolate-doom/chocolate-doom) | PC | 4.5 | 2.5k | 2026-12-22 |  | [release](https://github.com/chocolate-doom/chocolate-doom/releases/tag/chocolate-doom-3.1.1) |
 | [OpenJK](https://github.com/JACoders/OpenJK) | PC | 4.5 | 2.4k | 2026-12-01 |  | [release](https://github.com/JACoders/OpenJK/releases/tag/latest) |
 | [Quake II (Batocera port package 'vkquake2')](https://github.com/kondrak/vkQuake2) | PC | 4.5 | 1.0k | 2026-12-01 |  | [release](https://github.com/kondrak/vkQuake2/releases/tag/1.5.10) |
-| [Quake3e](https://github.com/ec-/Quake3e) | PC | 4.5 | 1.6k | 2026-12-22 |  | [release](https://github.com/ec-/Quake3e/releases/tag/latest) |
+| [Quake3e](https://github.com/ec-/Quake3e) | PC | 4.5 | 1.6k | 2026-12-24 |  | [release](https://github.com/ec-/Quake3e/releases/tag/latest) |
+| [Super Mario 64 (Ghostship)](https://github.com/HarbourMasters/Ghostship) | N64 | 4.5 | 1.0k | 2026-12-23 |  | [release](https://github.com/HarbourMasters/Ghostship/releases/tag/3.0.0) |
 | [The Legend of Zelda: Ocarina of Time (Switch 2) (NX2navi)](https://github.com/tangerineturtle1/NX2navi) | Switch 2 | 4.5 | 4.3k | 2026-11-16 |  | [release](https://github.com/tangerineturtle1/NX2navi/releases/tag/v0.12.0) |
 | [vkQuake](https://github.com/Novum/vkQuake) | DOS | 4.5 | 2.3k | 2026-12-20 |  | [release](https://github.com/Novum/vkQuake/releases/tag/1.38.0) |
-| [Midnight Club: Los Angeles (rusty-mcla)](https://github.com/holdmysocks/rusty-mcla) | Xbox 360 | 4.4 | 137 | 2026-11-21 |  | [release](https://github.com/holdmysocks/rusty-mcla/releases/tag/v0.25.0) |
+| [Midnight Club: Los Angeles (rusty-mcla)](https://github.com/holdmysocks/rusty-mcla) | Xbox 360 | 4.4 | 138 | 2026-11-21 |  | [release](https://github.com/holdmysocks/rusty-mcla/releases/tag/v0.25.0) |
 | [AAAAXY](https://github.com/divVerent/aaaaxy) | Mobile | 4.3 | 309 | 2026-12-05 |  | [release](https://github.com/divVerent/aaaaxy/releases/tag/v1.8.34) |
 | [Ace Combat 3: Electrosphere (ac3-remix)](https://github.com/i5han/ac3-remix) | PS1 | 4.3 | 231 | 2026-12-03 |  | [release](https://github.com/i5han/ac3-remix/releases/tag/0.2.3) |
 | [Astro Bot (Astro Bot PC Port (AstroHybrid))](https://github.com/imnotsharingmyname/pcportastrobot) ⚠️ | PS5 | 4.3 | 1.6k | 2026-12-10 |  | [release](https://github.com/imnotsharingmyname/pcportastrobot/releases/tag/v1.2.41) |
@@ -1982,161 +1984,160 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Doom (dsda-doom)](https://github.com/dsda-org/dsda-doom) | PC | 4.3 | 539 | 2026-12-12 |  | [release](https://github.com/dsda-org/dsda-doom/releases/tag/v0.30.2) |
 | [Doom (Woof)](https://github.com/fabiangreffrath/woof) | DOS | 4.3 | 344 | 2026-12-23 |  | [release](https://github.com/fabiangreffrath/woof/releases/tag/woof_16.0.0) |
 | [GeneralsGameCode](https://github.com/TheSuperHackers/GeneralsGameCode) ⚠️ | PC | 4.3 | 1.6k | 2026-12-23 |  | [release](https://github.com/TheSuperHackers/GeneralsGameCode/releases/tag/weekly-2026-12-18) |
-| [God of War Collection (God of War Collection · Android)](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT) | Mobile | 4.3 | 276 | 2026-12-12 |  | [release](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT/releases/tag/v0.1.5) |
-| [God of War: Sons of Sparta](https://github.com/OverkillLabs3/SoS-PS5) | PS5 | 4.3 | 231 | 2026-11-08 |  | [release](https://github.com/OverkillLabs3/SoS-PS5/releases/tag/sos-v0.4.2) |
-| [Halo 3 (Halo 3 PC Port)](https://github.com/summers-aaron/halo-3) | Xbox 360 | 4.3 | 308 | 2026-12-11 |  | [release](https://github.com/summers-aaron/halo-3/releases/tag/v0.13.2) |
-| [Hollow Knight: Silksong (Silksong Android – Hollow Knight: Silksong PC port)](https://github.com/jakobkhansen/SilksongAndroid) | PC | 4.3 | 228 | 2026-12-13 |  | [release](https://github.com/jakobkhansen/SilksongAndroid/releases/tag/v2.5.0) |
-| [idTech4A++ (Harmattan Edition)](https://github.com/glKarin/com.n0n3m4.diii4a) | PC | 4.3 | 683 | 2026-12-22 |  | [release](https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73) |
+| [God of War Collection (God of War Collection · Android)](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT) | Mobile | 4.3 | 280 | 2026-12-12 |  | [release](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT/releases/tag/v0.1.5) |
+| [God of War: Sons of Sparta](https://github.com/OverkillLabs3/SoS-PS5) | PS5 | 4.3 | 232 | 2026-11-08 |  | [release](https://github.com/OverkillLabs3/SoS-PS5/releases/tag/sos-v0.4.2) |
+| [Halo 3 (Halo 3 PC Port)](https://github.com/summers-aaron/halo-3) | Xbox 360 | 4.3 | 317 | 2026-12-11 |  | [release](https://github.com/summers-aaron/halo-3/releases/tag/v0.13.5) |
+| [Hollow Knight: Silksong (Silksong Android – Hollow Knight: Silksong PC port)](https://github.com/jakobkhansen/SilksongAndroid) | PC | 4.3 | 229 | 2026-12-13 |  | [release](https://github.com/jakobkhansen/SilksongAndroid/releases/tag/v2.5.0) |
+| [idTech4A++ (Harmattan Edition)](https://github.com/glKarin/com.n0n3m4.diii4a) | PC | 4.3 | 685 | 2026-12-22 |  | [release](https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73) |
 | [inFAMOUS Second Son (iss_pc)](https://github.com/HayatoG/iss_pc) ⚠️ | PS4 | 4.3 | 1.4k | 2026-12-12 |  | [release](https://github.com/HayatoG/iss_pc/releases/tag/v2026.12.05-6eeab66) |
-| [LEGO Island (isle-portable)](https://github.com/isledecomp/isle-portable) ⚠️ | PC | 4.3 | 1.1k | 2026-12-22 |  | [release](https://github.com/isledecomp/isle-portable/releases/tag/continuous) · [video](https://www.youtube.com/watch?v=JUNdWnI5BTk) |
+| [LEGO Island (isle-portable)](https://github.com/isledecomp/isle-portable) ⚠️ | PC | 4.3 | 1.1k | 2026-12-24 |  | [release](https://github.com/isledecomp/isle-portable/releases/tag/continuous) · [video](https://www.youtube.com/watch?v=JUNdWnI5BTk) |
 | [Mario Kart 64 (SpaghettiKart)](https://github.com/HarbourMasters/SpaghettiKart) ⚠️ | N64 | 4.3 | 2.5k | 2026-10-22 |  | [release](https://github.com/HarbourMasters/SpaghettiKart/releases/tag/1.0.0) · [video](https://www.youtube.com/watch?v=EOWOtd8sZTQ) |
 | [Mario Kart Wii (MKW-3DS)](https://github.com/MiniBandit/MKW-3DS) | Wii | 4.3 | 320 | 2026-12-20 |  | [release](https://github.com/MiniBandit/MKW-3DS/releases/tag/v0.8.4) |
-| [Mario Strikers Charged (mscharged-port)](https://github.com/previouslevelgames/recharged) | Wii | 4.3 | 267 | 2026-12-20 |  | [release](https://github.com/previouslevelgames/recharged/releases/tag/v1.2.10) · [reddit](https://www.reddit.com/r/decomps/comments/1x2o470/ "u/Maleficent_Bit5503 · 59 upvotes · 21 comments") |
-| [Minecraft: Java Edition (Minecraft PSP)](https://github.com/Pencea-Flavius/Minecraft-PE-PSP) | PC | 4.3 | 237 | 2026-09-25 |  | [release](https://github.com/Pencea-Flavius/Minecraft-PE-PSP/releases/tag/v1.9.9) |
-| [NBlood](https://github.com/NBlood/NBlood) |  | 4.3 | 838 | 2026-12-12 |  | [release](https://github.com/NBlood/NBlood/releases/tag/r14397) |
-| [Need for Speed: Most Wanted (NFSMW Android Evolved)](https://github.com/codepdbh/nfsmw-android) | Mobile | 4.3 | 327 | 2026-10-27 |  | [release](https://github.com/codepdbh/nfsmw-android/releases/tag/v0.8.2) |
-| [Need for Speed: Most Wanted (nfsmw-nx)](https://github.com/StevensND/nfsmw-nx) | PC | 4.3 | 311 | 2026-12-22 |  | [release](https://github.com/StevensND/nfsmw-nx/releases/tag/v2.0.3) |
+| [Mario Strikers Charged (mscharged-port)](https://github.com/previouslevelgames/recharged) | Wii | 4.3 | 267 | 2026-12-23 |  | [release](https://github.com/previouslevelgames/recharged/releases/tag/v1.2.11) · [reddit](https://www.reddit.com/r/decomps/comments/1x2o470/ "u/Maleficent_Bit5503 · 59 upvotes · 21 comments") |
+| [Minecraft: Java Edition (Minecraft PSP)](https://github.com/Pencea-Flavius/Minecraft-PE-PSP) | PC | 4.3 | 236 | 2026-09-25 |  | [release](https://github.com/Pencea-Flavius/Minecraft-PE-PSP/releases/tag/v1.9.9) |
+| [NBlood](https://github.com/NBlood/NBlood) |  | 4.3 | 839 | 2026-12-12 |  | [release](https://github.com/NBlood/NBlood/releases/tag/r14397) |
+| [Need for Speed: Most Wanted (NFSMW Android Evolved)](https://github.com/codepdbh/nfsmw-android) | Mobile | 4.3 | 329 | 2026-10-27 |  | [release](https://github.com/codepdbh/nfsmw-android/releases/tag/v0.8.2) |
+| [Need for Speed: Most Wanted (nfsmw-nx)](https://github.com/StevensND/nfsmw-nx) | PC | 4.3 | 312 | 2026-12-22 |  | [release](https://github.com/StevensND/nfsmw-nx/releases/tag/v2.0.3) |
+| [Odamex](https://github.com/odamex/odamex) | DOS | 4.3 | 310 | 2026-12-17 |  | [release](https://github.com/odamex/odamex/releases/tag/12.4.0) |
 | [Persona 5 Royal (Android)](https://github.com/Brandon04Gonzalez/p5r-android) | Switch | 4.3 | 305 | 2026-11-20 |  | [release](https://github.com/Brandon04Gonzalez/p5r-android/releases/tag/v0.5.13) |
 | [Pikmin (Open Nectar PC Port)](https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port) | GameCube | 4.3 | 349 | 2026-12-07 |  | [release](https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/tag/1.4) |
-| [Pokémon Emerald (pokeemerald-3Ds-dualscreen)](https://github.com/ZallaxDev/emerald-3ds) | GBA | 4.3 | 915 | 2026-12-19 |  | [release](https://github.com/ZallaxDev/emerald-3ds/releases/tag/v0.6.1) |
-| [Raze](https://github.com/ZDoom/Raze) |  | 4.3 | 903 | 2026-11-01 |  | [release](https://github.com/ZDoom/Raze/releases/tag/1.11.0) |
+| [Pokémon Emerald (pokeemerald-3Ds-dualscreen)](https://github.com/ZallaxDev/emerald-3ds) | GBA | 4.3 | 917 | 2026-12-19 |  | [release](https://github.com/ZallaxDev/emerald-3ds/releases/tag/v0.6.1) |
+| [Raze](https://github.com/ZDoom/Raze) |  | 4.3 | 904 | 2026-11-01 |  | [release](https://github.com/ZDoom/Raze/releases/tag/1.11.0) |
 | [Shadow of the Colossus (AjncSystem)](https://github.com/AjncSystem/ShadowOfTheColossus-PC) ⚠️ | PS4 | 4.3 | 2.3k | 2026-12-23 |  | [release](https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.81.2) |
-| [Sly Cooper / Sly 2 / Sly 3 (SafeHouse)](https://github.com/FridiNaTor1/SafeHouse) | PS2 | 4.3 | 267 | 2026-12-02 |  | [release](https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.4.189) |
-| [Sonic 3 & Knuckles (Sonic 3 A.I.R.)](https://github.com/Eukaryot/sonic3air) | Genesis | 4.3 | 710 | 2026-12-05 |  | [release](https://github.com/Eukaryot/sonic3air/releases/tag/v26.03.28.0-stable) |
-| [SSX Tricky (OpenTricky – SSX Tricky PC port)](https://github.com/GiZcesi/OpenTricky) | PS2 | 4.3 | 209 | 2026-12-19 |  | [release](https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.9) |
+| [Sly Cooper / Sly 2 / Sly 3 (SafeHouse)](https://github.com/FridiNaTor1/SafeHouse) | PS2 | 4.3 | 270 | 2026-12-02 |  | [release](https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.4.189) |
+| [Sonic 3 & Knuckles (Sonic 3 A.I.R.)](https://github.com/Eukaryot/sonic3air) | Genesis | 4.3 | 711 | 2026-12-05 |  | [release](https://github.com/Eukaryot/sonic3air/releases/tag/v26.03.28.0-stable) |
+| [SSX Tricky (OpenTricky – SSX Tricky PC port)](https://github.com/GiZcesi/OpenTricky) | PS2 | 4.3 | 211 | 2026-12-24 |  | [release](https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.12) |
 | [Star Fox 64 (Starship)](https://github.com/HarbourMasters/Starship) | N64 | 4.3 | 2.2k | 2026-09-15 |  | [release](https://github.com/HarbourMasters/Starship/releases/tag/v2.0.0) · [video](https://www.youtube.com/watch?v=FZ3o09an9_k) |
-| [Super Mario 64 (Ghostship)](https://github.com/HarbourMasters/Ghostship) | N64 | 4.3 | 998 | 2026-12-18 |  | [release](https://github.com/HarbourMasters/Ghostship/releases/tag/3.0.0) |
 | [Super Mario 64 (libsm64-godot)](https://github.com/Brawmario/libsm64-godot) | N64 | 4.3 | 221 | 2026-10-29 |  | [release](https://github.com/Brawmario/libsm64-godot/releases/tag/v2.8.1) |
 | [Super Mario Bros. X (TheXTech)](https://github.com/TheXTech/TheXTech) | PC | 4.3 | 437 | 2026-12-22 |  | [release](https://github.com/TheXTech/TheXTech/releases/tag/v1.7.4.3) |
 | [Super Mario Strikers (PC Port)](https://github.com/new-coke/strikers) | Wii | 4.3 | 452 | 2026-12-06 |  | [release](https://github.com/new-coke/strikers/releases/tag/v2.0.0) |
 | [The Eternity Engine](https://github.com/team-eternity/eternity) | PC | 4.3 | 275 | 2026-12-18 |  | [release](https://github.com/team-eternity/eternity/releases/tag/4.06.00) |
-| [The Legend of Zelda: A Link to the Past (3DS port)](https://github.com/EstebanPdN/zelda-alttp-3ds) | SNES | 4.3 | 832 | 2026-12-01 |  | [release](https://github.com/EstebanPdN/zelda-alttp-3ds/releases/tag/v4.1) · [reddit](https://www.reddit.com/r/recomps/comments/1vmo3yj/ "u/ericarrache · 207 upvotes · 21 comments") |
-| [The Legend of Zelda: Ocarina of Time (HarkinianPad)](https://github.com/chrissotraidis/harkinianpad) | N64 | 4.3 | 445 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/harkinianpad/releases/tag/v0.2.5) |
-| [The Legend of Zelda: Tears of the Kingdom (TotK Native)](https://github.com/AurelioB/totk-android) | Switch | 4.3 | 324 | 2026-12-06 |  | [release](https://github.com/AurelioB/totk-android/releases/tag/v1.2.0) |
+| [The Legend of Zelda: A Link to the Past (3DS port)](https://github.com/EstebanPdN/zelda-alttp-3ds) | SNES | 4.3 | 834 | 2026-12-01 |  | [release](https://github.com/EstebanPdN/zelda-alttp-3ds/releases/tag/v4.1) · [reddit](https://www.reddit.com/r/recomps/comments/1vmo3yj/ "u/ericarrache · 207 upvotes · 21 comments") |
+| [The Legend of Zelda: Ocarina of Time (HarkinianPad)](https://github.com/chrissotraidis/harkinianpad) | N64 | 4.3 | 446 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/harkinianpad/releases/tag/v0.2.5) |
+| [The Legend of Zelda: Tears of the Kingdom (TotK Native)](https://github.com/AurelioB/totk-android) | Switch | 4.3 | 325 | 2026-12-06 |  | [release](https://github.com/AurelioB/totk-android/releases/tag/v1.2.0) |
 | [Uncharted: The Nathan Drake Collection (Supermedo)](https://github.com/Supermedo/uncharted_pc) ⚠️ | PS4 | 4.3 | 2.5k | 2026-12-17 |  | [release](https://github.com/Supermedo/uncharted_pc/releases/tag/v0.3.17) |
 | [ioquake3](https://github.com/ioquake/ioq3) | PC | 4.2 | 2.9k | 2026-12-15 |  |  |
 | [SimCity (Micropolis)](https://github.com/SimHacker/micropolis) | PC | 4.2 | 1.2k | 2026-12-17 |  |  |
-| [Yamagi Quake II](https://github.com/yquake2/yquake2) | PC | 4.2 | 1.0k | 2026-12-22 |  |  |
+| [Yamagi Quake II](https://github.com/yquake2/yquake2) | PC | 4.2 | 1.0k | 2026-12-23 |  |  |
+| [007 Quantum of Solace](https://github.com/thegh0sts/007-QOS-X360-PORT) | Xbox 360 | 4.2 | 43 | 2026-12-24 |  | [release](https://github.com/thegh0sts/007-QOS-X360-PORT/releases/tag/v0.5.0) |
 | [2010 FIFA World Cup South Africa (2010 FIFA World Cup South Africa PC Port)](https://github.com/RamiChaaben8/Fifa_World_Cup_2010_PC_Port) | Xbox 360 | 4.2 | 53 | 2026-11-04 |  | [release](https://github.com/RamiChaaben8/Fifa_World_Cup_2010_PC_Port/releases/tag/v0.8) |
-| [Barrett](https://github.com/lunarmeadow/barrett) | PC | 4.2 | 42 | 2026-12-19 |  | [release](https://github.com/lunarmeadow/barrett/releases/tag/v1.3.1-beta) |
-| [Black (Black-Android)](https://github.com/RanggaCasper/Black-Android) ⚠️ | og xbox | 4.2 | 445 | 2026-12-06 |  | [release](https://github.com/RanggaCasper/Black-Android/releases/tag/v1.9.1) |
-| [Bloodborne (bbhost)](https://github.com/droogie/bbhost) ⚠️ | PS4 | 4.2 | 980 | 2026-12-23 |  | [release](https://github.com/droogie/bbhost/releases/tag/v0.2.41) |
-| [Bloodborne (Bloodborne for Linux)](https://github.com/ayozetr/bloodborne_linux) ⚠️ | PS4 | 4.2 | 223 | 2026-12-23 |  | [release](https://github.com/ayozetr/bloodborne_linux/releases/tag/0.70-linux.13) |
-| [Bloodborne (bloodborne_pc_windows_port)](https://github.com/Mrsuss60/bloodborne_pc_windows_port) ⚠️ | PS4 | 4.2 | 688 | 2026-11-30 |  | [release](https://github.com/Mrsuss60/bloodborne_pc_windows_port/releases/tag/v1.0.0) |
+| [Barrett](https://github.com/lunarmeadow/barrett) | PC | 4.2 | 43 | 2026-12-19 |  | [release](https://github.com/lunarmeadow/barrett/releases/tag/v1.3.1-beta) |
+| [Black (Black-Android)](https://github.com/RanggaCasper/Black-Android) ⚠️ | og xbox | 4.2 | 446 | 2026-12-06 |  | [release](https://github.com/RanggaCasper/Black-Android/releases/tag/v1.9.1) |
+| [Bloodborne (bbhost)](https://github.com/droogie/bbhost) ⚠️ | PS4 | 4.2 | 983 | 2026-12-23 |  | [release](https://github.com/droogie/bbhost/releases/tag/v0.2.41) |
+| [Bloodborne (Bloodborne for Linux)](https://github.com/ayozetr/bloodborne_linux) ⚠️ | PS4 | 4.2 | 225 | 2026-12-23 |  | [release](https://github.com/ayozetr/bloodborne_linux/releases/tag/0.70-linux.13) |
+| [Bloodborne (bloodborne_pc_windows_port)](https://github.com/Mrsuss60/bloodborne_pc_windows_port) ⚠️ | PS4 | 4.2 | 690 | 2026-11-30 |  | [release](https://github.com/Mrsuss60/bloodborne_pc_windows_port/releases/tag/v1.0.0) |
 | [Blue Dragon (Blue Dragon Android)](https://github.com/JayElDragon/blue-dragon-android) | Xbox 360 | 4.2 | 33 | 2026-11-07 |  | [release](https://github.com/JayElDragon/blue-dragon-android/releases/tag/BlueDragonV5.0) |
-| [Breath of Fire III (Breath of Fire III - PC Port)](https://github.com/kerokline/BreathOfFire3PCPort) | PS1 | 4.2 | 46 | 2026-12-22 |  |  |
-| [BuildLauncher](https://github.com/fgsfds/BuildLauncher) | PC | 4.2 | 130 | 2026-12-23 |  | [release](https://github.com/fgsfds/BuildLauncher/releases/tag/1.19.0) |
-| [Burnout 3: Takedown (Burnout 3: Takedown - PC port)](https://github.com/danielgomesvieira2000/burnout3-pc) ⚠️ | PS2 | 4.2 | 235 | 2026-11-15 |  |  |
+| [Breath of Fire III (Breath of Fire III - PC Port)](https://github.com/kerokline/BreathOfFire3PCPort) | PS1 | 4.2 | 46 | 2026-12-23 |  |  |
+| [BuildLauncher](https://github.com/fgsfds/BuildLauncher) | PC | 4.2 | 130 | 2026-12-23 |  | [release](https://github.com/fgsfds/BuildLauncher/releases/tag/1.20.0) |
+| [Burnout 3: Takedown (Burnout 3: Takedown - PC port)](https://github.com/danielgomesvieira2000/burnout3-pc) ⚠️ | PS2 | 4.2 | 236 | 2026-11-15 |  |  |
 | [Chocolate Quake](https://github.com/Henrique194/chocolate-quake) | PC | 4.2 | 240 | 2026-09-07 |  | [release](https://github.com/Henrique194/chocolate-quake/releases/tag/chocolate-quake-2.1.0) |
 | [Command & Conquer: Red Alert 3 (RA3 Native)](https://github.com/blackorange-sketch/RA3-Native) | PC | 4.2 | 37 | 2026-12-23 |  | [release](https://github.com/blackorange-sketch/RA3-Native/releases/tag/v0.4.3) |
-| [Crash Team Racing Nitro-Fueled (OCTR: Online CTR Nitro-Fueled PC)](https://github.com/Ryu7w7/OCTR-NitroFueled-PC) ⚠️ | PS4 | 4.2 | 886 | 2026-12-13 |  | [release](https://github.com/Ryu7w7/OCTR-NitroFueled-PC/releases/tag/v0.9.9) |
-| [Crash Team Racing: Nitro-Fueled (CTR-NitroFueled-PC)](https://github.com/GetLostIn/CTR-NitroFueled-PC) ⚠️ | PS4 | 4.2 | 791 | 2026-10-19 |  | [release](https://github.com/GetLostIn/CTR-NitroFueled-PC/releases/tag/v0.4) |
+| [Crash Team Racing: Nitro-Fueled (CTR-NitroFueled-PC)](https://github.com/GetLostIn/CTR-NitroFueled-PC) ⚠️ | PS4 | 4.2 | 792 | 2026-10-19 |  | [release](https://github.com/GetLostIn/CTR-NitroFueled-PC/releases/tag/v0.4) |
 | [Crash Twinsanity (menaman123)](https://github.com/menaman123/TwinsanityEvolved) | PS2 | 4.2 | 61 | 2026-11-05 |  | [release](https://github.com/menaman123/TwinsanityEvolved/releases/tag/v0.9.3) |
 | [Descent 3 (Piccu Engine – Descent 3 PC port)](https://github.com/InsanityBringer/PiccuEngine) | PC | 4.2 | 172 | 2026-12-21 |  | [release](https://github.com/InsanityBringer/PiccuEngine/releases/tag/v1.2.2) |
 | [Diablo (DamnationX)](https://github.com/trygentic/damnationx) | PC | 4.2 | 161 | 2026-12-15 |  |  |
-| [Diablo III (SanctuaryPort)](https://github.com/CaduGimenes/SanctuaryPort) ⚠️ | PS4 | 4.2 | 280 | 2026-12-16 |  | [release](https://github.com/CaduGimenes/SanctuaryPort/releases/tag/v0.7.9) |
+| [Diablo III (SanctuaryPort)](https://github.com/CaduGimenes/SanctuaryPort) ⚠️ | PS4 | 4.2 | 282 | 2026-12-16 |  | [release](https://github.com/CaduGimenes/SanctuaryPort/releases/tag/v0.7.9) |
 | [Diablo III: Eternal Collection (Diablo III Mobile)](https://github.com/Desm0nt/diablo3-port) | Mobile | 4.2 | 153 | 2026-11-30 |  | [release](https://github.com/Desm0nt/diablo3-port/releases/tag/v0.2.27) |
-| [Doom (Nugget Doom)](https://github.com/MrAlaux/Nugget-Doom) | PC | 4.2 | 133 | 2026-12-20 |  | [release](https://github.com/MrAlaux/Nugget-Doom/releases/tag/nugget-doom-6.1.0) |
-| [DoomRetro](https://github.com/bradharding/doomretro) ⚠️ | PC | 4.2 | 785 | 2026-12-23 |  | [release](https://github.com/bradharding/doomretro/releases/tag/v6.3) |
-| [Dragon's Crown Pro (Dragon's Crown Pro PC Port)](https://github.com/saulob/dragons-crown-pro-pc) ⚠️ | PS4 | 4.2 | 704 | 2026-12-20 |  | [release](https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v2.2.0) |
+| [DoomRetro](https://github.com/bradharding/doomretro) ⚠️ | PC | 4.2 | 785 | 2026-12-24 |  | [release](https://github.com/bradharding/doomretro/releases/tag/v6.3) |
+| [Dragon's Crown Pro (Dragon's Crown Pro PC Port)](https://github.com/saulob/dragons-crown-pro-pc) ⚠️ | PS4 | 4.2 | 706 | 2026-12-20 |  | [release](https://github.com/saulob/dragons-crown-pro-pc/releases/tag/v2.2.0) |
 | [Dragon's Crown Pro (OpenCrown PC)](https://github.com/Nezara/OpenCrown-PC) | PS4 | 4.2 | 166 | 2026-12-15 |  | [release](https://github.com/Nezara/OpenCrown-PC/releases/tag/v1.4) |
-| [EA Sports UFC 3](https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS) ⚠️ | PS4 | 4.2 | 285 | 2026-10-26 |  | [release](https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS/releases/tag/ufc3-v0.1.14) |
+| [dxx-redux](https://github.com/dxx-redux/dxx-redux) | PC | 4.2 | 82 | 2026-12-24 |  | [release](https://github.com/dxx-redux/dxx-redux/releases/tag/v1.1) |
+| [EA Sports UFC 3](https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS) ⚠️ | PS4 | 4.2 | 286 | 2026-10-26 |  | [release](https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS/releases/tag/ufc3-v0.1.14) |
 | [EarthBound (Phase Distorter)](https://github.com/TheRunaway5/Phase-Distorter) | SNES | 4.2 | 165 | 2026-10-19 |  | [release](https://github.com/TheRunaway5/Phase-Distorter/releases/tag/0.5) |
 | [EDGE-classic](https://github.com/edge-classic/EDGE-classic) | PC | 4.2 | 103 | 2026-11-26 |  | [release](https://github.com/edge-classic/EDGE-classic/releases/tag/1.53) |
-| [FIFA Street (2012)](https://github.com/samuelit0davila/fifa-street-pc-port) ⚠️ | Xbox 360 | 4.2 | 560 | 2026-10-31 |  | [release](https://github.com/samuelit0davila/fifa-street-pc-port/releases/tag/v2.1.5-online-beta) |
-| [Final Fantasy XI](https://github.com/ff-on-anything/xi-on-anything) | PC | 4.2 | 78 | 2026-12-23 |  | [release](https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.31) |
+| [FIFA Street (2012)](https://github.com/samuelit0davila/fifa-street-pc-port) ⚠️ | Xbox 360 | 4.2 | 561 | 2026-10-31 |  | [release](https://github.com/samuelit0davila/fifa-street-pc-port/releases/tag/v2.1.5-online-beta) |
+| [Final Fantasy XI](https://github.com/ff-on-anything/xi-on-anything) | PC | 4.2 | 80 | 2026-12-24 |  | [release](https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.31) |
 | [Fist of the North Star: Lost Paradise](https://github.com/ItalianKuze/port-ga-gotoku) | PS4 | 4.2 | 48 | 2026-11-09 |  | [release](https://github.com/ItalianKuze/port-ga-gotoku/releases/tag/v0.1.4-alpha) |
-| [FS2Open](https://github.com/scp-fs2open/fs2open.github.com) ⚠️ | PC | 4.2 | 526 | 2026-12-23 |  | [release](https://github.com/scp-fs2open/fs2open.github.com/releases/tag/release_26_2_0) |
+| [FS2Open](https://github.com/scp-fs2open/fs2open.github.com) ⚠️ | PC | 4.2 | 527 | 2026-12-23 |  | [release](https://github.com/scp-fs2open/fs2open.github.com/releases/tag/release_26_2_0) |
 | [God Hand (Android)](https://github.com/owaissseeee/godhand-android-port) | PS2 | 4.2 | 47 | 2026-12-22 |  | [release](https://github.com/owaissseeee/godhand-android-port/releases/tag/v2.3.1) |
 | [God of War (GoW PC port)](https://github.com/danielalves96/gow-pc-port) ⚠️ | PS2 | 4.2 | 248 | 2026-11-13 |  | [release](https://github.com/danielalves96/gow-pc-port/releases/tag/launcher-v0.4.0) |
-| [God of War III Remastered (GOW3rehooked)](https://github.com/cuesta4/GOW3rehooked) ⚠️ | PS4 | 4.2 | 526 | 2026-12-20 |  | [release](https://github.com/cuesta4/GOW3rehooked/releases/tag/v0.4.1-beta) |
-| [GoldenEye PC Port](https://github.com/jkdansereau/goldeneye-pc-port) ⚠️ | N64 | 4.2 | 373 | 2026-11-28 |  | [release](https://github.com/jkdansereau/goldeneye-pc-port/releases/tag/v0.7.0) |
-| [Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2) ⚠️ | Mobile | 4.2 | 498 | 2026-12-20 |  | [release](https://github.com/reG2-project/reG2/releases/tag/v0.10.1) |
-| [Grandia III](https://github.com/GranasSabre/Grandia3-OpenSkies) | PS2 | 4.2 | 72 | 2026-12-10 |  | [release](https://github.com/GranasSabre/Grandia3-OpenSkies/releases/tag/v1.0.12) |
-| [Gravity Rush Remastered (Gravity Rush Remastered Native PC Port)](https://github.com/LucaPazienza/gravityrush_pc) ⚠️ | PS4 | 4.2 | 460 | 2026-11-06 |  | [release](https://github.com/LucaPazienza/gravityrush_pc/releases/tag/v0.1.15) · [reddit](https://www.reddit.com/r/decomps/comments/1xe81y2/ "u/chicagogamecollector · 26 upvotes · 1 comments") |
-| [Gravity Rush Remastered / Gravity Rush 2 (GRport)](https://github.com/qnfn/GRport) ⚠️ | PS4 | 4.2 | 230 | 2026-11-24 |  | [release](https://github.com/qnfn/GRport/releases/tag/v0.5.3) |
-| [Halo 3 (Halo 3 PC Port)](https://github.com/madebyjordan/halo-3-reloaded) | Xbox 360 | 4.2 | 50 | 2026-12-18 |  | [release](https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v0.20.4) |
-| [Heroes of Might and Magic IV (ReHoMM4)](https://github.com/evilHazzarD/ReHoMM4) | PC | 4.2 | 50 | 2026-12-11 |  | [release](https://github.com/evilHazzarD/ReHoMM4/releases/tag/v0.5.7) |
-| [inFAMOUS 2 (inFAMOUS 2: native PC port)](https://github.com/SamiEnazi/infamous2-port) ⚠️ | PS3 | 4.2 | 436 | 2026-12-14 |  | [release](https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.6.4) |
-| [Jet Set Radio Future (Jet Set Radio Future Unleashed)](https://github.com/JuMatt/JetSetRadioFuture-Unleashed) ⚠️ | og xbox | 4.2 | 359 | 2026-12-14 |  | [release](https://github.com/JuMatt/JetSetRadioFuture-Unleashed/releases/tag/v0.6.11) |
-| [Killzone 2 (K2XPC)](https://github.com/dodoflump/K2XPC) ⚠️ | PS3 | 4.2 | 320 | 2026-12-23 |  | [release](https://github.com/dodoflump/K2XPC/releases/tag/v1.0.9) |
-| [Killzone Shadow Fall (killzone-shadowfall-pc)](https://github.com/lesca-191204/killzone-shadowfall-pc) ⚠️ | PS4 | 4.2 | 398 | 2026-11-05 |  | [release](https://github.com/lesca-191204/killzone-shadowfall-pc/releases/tag/v0.8.1) |
+| [God of War III Remastered (GOW3rehooked)](https://github.com/cuesta4/GOW3rehooked) ⚠️ | PS4 | 4.2 | 530 | 2026-12-20 |  | [release](https://github.com/cuesta4/GOW3rehooked/releases/tag/v0.4.1-beta) |
+| [GoldenEye PC Port](https://github.com/jkdansereau/goldeneye-pc-port) ⚠️ | N64 | 4.2 | 372 | 2026-11-28 |  | [release](https://github.com/jkdansereau/goldeneye-pc-port/releases/tag/v0.7.0) |
+| [Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2) ⚠️ | Mobile | 4.2 | 504 | 2026-12-20 |  | [release](https://github.com/reG2-project/reG2/releases/tag/v0.10.1) |
+| [Grandia III](https://github.com/GranasSabre/Grandia3-OpenSkies) | PS2 | 4.2 | 72 | 2026-12-24 |  | [release](https://github.com/GranasSabre/Grandia3-OpenSkies/releases/tag/v1.0.13) |
+| [Gravity Rush Remastered (Gravity Rush Remastered Native PC Port)](https://github.com/LucaPazienza/gravityrush_pc) ⚠️ | PS4 | 4.2 | 463 | 2026-11-06 |  | [release](https://github.com/LucaPazienza/gravityrush_pc/releases/tag/v0.1.15) · [reddit](https://www.reddit.com/r/decomps/comments/1xe81y2/ "u/chicagogamecollector · 26 upvotes · 1 comments") |
+| [Gravity Rush Remastered / Gravity Rush 2 (GRport)](https://github.com/qnfn/GRport) ⚠️ | PS4 | 4.2 | 231 | 2026-11-24 |  | [release](https://github.com/qnfn/GRport/releases/tag/v0.5.3) |
+| [Halo 3 (Halo 3 PC Port)](https://github.com/madebyjordan/halo-3-reloaded) | Xbox 360 | 4.2 | 52 | 2026-12-18 |  | [release](https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v0.20.4) |
+| [Heroes of Might and Magic IV (ReHoMM4)](https://github.com/evilHazzarD/ReHoMM4) | PC | 4.2 | 49 | 2026-12-11 |  | [release](https://github.com/evilHazzarD/ReHoMM4/releases/tag/v0.5.7) |
+| [inFAMOUS 2 (inFAMOUS 2: native PC port)](https://github.com/SamiEnazi/infamous2-port) ⚠️ | PS3 | 4.2 | 436 | 2026-12-24 |  | [release](https://github.com/SamiEnazi/infamous2-port/releases/tag/v0.7.2) |
+| [Jet Set Radio Future (Jet Set Radio Future Unleashed)](https://github.com/JuMatt/JetSetRadioFuture-Unleashed) ⚠️ | og xbox | 4.2 | 360 | 2026-12-14 |  | [release](https://github.com/JuMatt/JetSetRadioFuture-Unleashed/releases/tag/v0.6.11) |
+| [Killzone 2 (K2XPC)](https://github.com/dodoflump/K2XPC) ⚠️ | PS3 | 4.2 | 365 | 2026-12-23 |  | [release](https://github.com/dodoflump/K2XPC/releases/tag/v1.0.9) |
+| [Killzone Shadow Fall (killzone-shadowfall-pc)](https://github.com/lesca-191204/killzone-shadowfall-pc) ⚠️ | PS4 | 4.2 | 399 | 2026-11-05 |  | [release](https://github.com/lesca-191204/killzone-shadowfall-pc/releases/tag/v0.8.1) |
 | [King's Field II (verdite3)](https://github.com/verdite-project/verdite3) | PS1 | 4.2 | 64 | 2026-11-20 |  | [release](https://github.com/verdite-project/verdite3/releases/tag/v0.3.1) |
-| [Kingdom Hearts 358/2 Days (khdays-port)](https://github.com/Yokimitsuro/khdays-port) ⚠️ | DS | 4.2 | 271 | 2026-11-06 |  | [release](https://github.com/Yokimitsuro/khdays-port/releases/tag/v0.1.5) |
+| [Kingdom Hearts 358/2 Days (khdays-port)](https://github.com/Yokimitsuro/khdays-port) ⚠️ | DS | 4.2 | 273 | 2026-11-06 |  | [release](https://github.com/Yokimitsuro/khdays-port/releases/tag/v0.1.5) |
 | [Luigi's Mansion (Luigi's Mansion Android Port)](https://github.com/JayElDragon/luigis-mansion-android) | GameCube | 4.2 | 66 | 2026-11-19 |  | [release](https://github.com/JayElDragon/luigis-mansion-android/releases/tag/V3.2) |
 | [Mario Kart 64 (SpaghettiPad)](https://github.com/chrissotraidis/spaghettipad) | N64 | 4.2 | 60 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/spaghettipad/releases/tag/v0.2.4) |
-| [Mario Kart World (switch2mac)](https://github.com/azmasm/hermit) ⚠️ | switch2 | 4.2 | 201 | 2026-12-23 |  | [release](https://github.com/azmasm/hermit/releases/tag/v0.5.1) |
+| [Mario Kart World (switch2mac)](https://github.com/azmasm/hermit) ⚠️ | switch2 | 4.2 | 202 | 2026-12-24 |  | [release](https://github.com/azmasm/hermit/releases/tag/v0.5.1) |
 | [MediEvil (PS4)](https://github.com/bc160201983/medievil_2019_pc_port) ⚠️ | PS4 | 4.2 | 325 | 2026-12-21 |  | [release](https://github.com/bc160201983/medievil_2019_pc_port/releases/tag/v1.4.0) |
 | [MegaZeux](https://github.com/MegaZeux/megazeux) | PC | 4.2 | 156 | 2026-12-22 |  | [release](https://github.com/MegaZeux/megazeux/releases/tag/v2.93d) |
-| [Metal Gear Solid: The Twin Snakes (Rickubik)](https://github.com/Rickubik/Rickubik-TwinSnakes-PC) | GameCube | 4.2 | 68 | 2026-12-22 |  | [release](https://github.com/Rickubik/Rickubik-TwinSnakes-PC/releases/tag/v2.1.10) |
+| [Metal Gear Solid: The Twin Snakes (Rickubik)](https://github.com/Rickubik/Rickubik-TwinSnakes-PC) | GameCube | 4.2 | 73 | 2026-12-22 |  | [release](https://github.com/Rickubik/Rickubik-TwinSnakes-PC/releases/tag/v2.1.10) |
 | [Midnight Club: Los Angeles (MCLA-NX)](https://github.com/Wivi2013/mcla-nx) | Xbox 360 | 4.2 | 38 | 2026-11-30 |  | [release](https://github.com/Wivi2013/mcla-nx/releases/tag/Beta-2) |
-| [Monster Hunter Generations Ultimate (gu-native)](https://github.com/khorne-hub/gu-native) ⚠️ | Switch | 4.2 | 387 | 2026-12-13 |  | [release](https://github.com/khorne-hub/gu-native/releases/tag/v1.2.1) |
+| [Monster Hunter Generations Ultimate (gu-native)](https://github.com/khorne-hub/gu-native) ⚠️ | Switch | 4.2 | 388 | 2026-12-13 |  | [release](https://github.com/khorne-hub/gu-native/releases/tag/v1.2.1) |
 | [Nanosaur](https://github.com/jorio/Nanosaur) | PC | 4.2 | 482 | 2026-04-27 |  | [release](https://github.com/jorio/Nanosaur/releases/tag/v1.4.4) |
 | [Naruto Shippuden: Ultimate Ninja Storm 2](https://github.com/Masterllgod/naruto-storm-2-port-nativo) | Xbox 360 | 4.2 | 77 | 2026-11-03 |  | [release](https://github.com/Masterllgod/naruto-storm-2-port-nativo/releases/tag/v0.5.43) |
 | [Naruto Shippuden: Ultimate Ninja Storm Revolution](https://github.com/Masterllgod/naruto-storm-revolution-port-nativo) | Xbox 360 | 4.2 | 41 | 2026-11-03 |  | [release](https://github.com/Masterllgod/naruto-storm-revolution-port-nativo/releases/tag/v1.1.11) |
 | [Need for Speed: Hot Pursuit 2 (Need for Speed: Hot Pursuit 2 — Native PC Port)](https://github.com/Romalu86/NFSHP2_NativePS2Port) | PS2 | 4.2 | 51 | 2026-11-20 |  | [release](https://github.com/Romalu86/NFSHP2_NativePS2Port/releases/tag/Release_1.0.1_hotfix) |
-| [Need for Speed: Hot Pursuit 2 (nfshp2-port-win)](https://github.com/ZloiKILLER/nfshp2-port-win) | PS2 | 4.2 | 175 | 2026-12-18 |  | [release](https://github.com/ZloiKILLER/nfshp2-port-win/releases/tag/0.18) |
+| [Need for Speed: Hot Pursuit 2 (nfshp2-port-win)](https://github.com/ZloiKILLER/nfshp2-port-win) | PS2 | 4.2 | 177 | 2026-12-18 |  | [release](https://github.com/ZloiKILLER/nfshp2-port-win/releases/tag/0.18) |
 | [Need for Speed: Most Wanted (Black Edition) (nfsmw-linux)](https://github.com/Katon17/nfsmw-linux) | og xbox | 4.2 | 31 | 2026-12-20 |  | [release](https://github.com/Katon17/nfsmw-linux/releases/tag/v0.1.17) |
-| [Need for Speed: Underground 2 (Switch port)](https://github.com/antoxa2584x/nfsu2-sw) ⚠️ | Xbox | 4.2 | 233 | 2026-10-18 |  | [release](https://github.com/antoxa2584x/nfsu2-sw/releases/tag/v0.6.0) |
-| [Nox (OpenNox)](https://github.com/opennox/opennox) | PC | 4.2 | 657 | 2026-09-21 |  | [release](https://github.com/opennox/opennox/releases/tag/v1.9.0-alpha13) |
-| [Odamex](https://github.com/odamex/odamex) ⚠️ | PC | 4.2 | 310 | 2026-12-17 |  | [release](https://github.com/odamex/odamex/releases/tag/12.4.0) |
-| [Odin Sphere Leifthrasir (Odin Sphere Leifthrasir PC Port)](https://github.com/saulob/odin-sphere-leifthrasir-pc) ⚠️ | PS4 | 4.2 | 261 | 2026-12-23 |  | [release](https://github.com/saulob/odin-sphere-leifthrasir-pc/releases/tag/v0.4.0) |
-| [openQ4](https://github.com/DarkMatter-Productions/openQ4) ⚠️ | PC | 4.2 | 263 | 2026-12-23 |  | [release](https://github.com/DarkMatter-Productions/openQ4/releases/tag/v0.15.0) |
-| [OutRunners](https://github.com/cheviman/outrunners-port) | Arcade | 4.2 | 183 | 2026-12-22 |  | [release](https://github.com/cheviman/outrunners-port/releases/tag/v2.0.5) |
+| [Need for Speed: Underground 2 (Switch port)](https://github.com/antoxa2584x/nfsu2-sw) ⚠️ | Xbox | 4.2 | 234 | 2026-10-18 |  | [release](https://github.com/antoxa2584x/nfsu2-sw/releases/tag/v0.6.0) |
+| [Nox (OpenNox)](https://github.com/opennox/opennox) | PC | 4.2 | 659 | 2026-09-21 |  | [release](https://github.com/opennox/opennox/releases/tag/v1.9.0-alpha13) |
+| [Odin Sphere Leifthrasir](https://github.com/saulob/odin-sphere-leifthrasir-pc) ⚠️ | PS4 | 4.2 | 263 | 2026-12-23 |  | [release](https://github.com/saulob/odin-sphere-leifthrasir-pc/releases/tag/v0.4.0) |
+| [openQ4](https://github.com/SLOPGATE/openQ4) ⚠️ | PC | 4.2 | 265 | 2026-12-23 |  | [release](https://github.com/SLOPGATE/openQ4/releases/tag/v0.15.0) |
+| [OutRunners](https://github.com/cheviman/outrunners-port) | Arcade | 4.2 | 184 | 2026-12-24 |  | [release](https://github.com/cheviman/outrunners-port/releases/tag/v2.0.7) |
 | [Paper Mario (PaperPad)](https://github.com/chrissotraidis/paperpad) | N64 | 4.2 | 44 | 2026-12-10 |  | [release](https://github.com/chrissotraidis/paperpad/releases/tag/v0.2.5) |
 | [Parasite Eve II (PE2PC)](https://github.com/Snaity-CORE/pe2-pc-port) | PS1 | 4.2 | 125 | 2026-12-15 |  | [release](https://github.com/Snaity-CORE/pe2-pc-port/releases/tag/v0.10.0) |
-| [Plants vs. Zombies Garden Warfare (GardenGate)](https://github.com/nocss42/GardenGate) | PC | 4.2 | 117 | 2026-12-11 |  | [release](https://github.com/nocss42/GardenGate/releases/tag/1.2.3) |
+| [Plants vs. Zombies Garden Warfare (GardenGate)](https://github.com/nocss42/GardenGate) | PC | 4.2 | 118 | 2026-12-11 |  | [release](https://github.com/nocss42/GardenGate/releases/tag/1.2.3) |
 | [Pokémon Brilliant Diamond and Shining Pearl (strahlender-xnu)](https://github.com/Veemyu/strahlender-xnu) | Switch | 4.2 | 175 | 2026-11-05 |  | [release](https://github.com/Veemyu/strahlender-xnu/releases/tag/installer-v0.1.6) |
 | [Pokémon HeartGold and SoulSilver (CLN Pokemon HGSS PSvita)](https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita) | DS | 4.2 | 32 | 2026-12-14 |  | [release](https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/tag/v1.0.0) |
-| [Pokémon XD: Gale of Darkness (Pokemon XD PC Port)](https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port) | GameCube | 4.2 | 152 | 2026-12-22 |  | [release](https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/tag/v0.9.19) |
+| [Pokémon XD: Gale of Darkness (Pokemon XD PC Port)](https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port) | GameCube | 4.2 | 153 | 2026-12-22 |  | [release](https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/tag/v0.9.19) |
 | [Ratchet & Clank (2016) (RatchetPort)](https://github.com/shehab4546/RatchetPort) | PS4 | 4.2 | 194 | 2026-10-28 |  | [release](https://github.com/shehab4546/RatchetPort/releases/tag/v2.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xeljag/ "u/shehab4546 · 56 upvotes · 14 comments") |
-| [Ratchet & Clank: Going Commando (RAC-RS 2)](https://github.com/AsobiCodes/rac-rs2) | PS2 | 4.2 | 56 | 2026-12-14 |  | [release](https://github.com/AsobiCodes/rac-rs2/releases/tag/v0.4.1) |
+| [Ratchet & Clank: Going Commando (RAC-RS 2)](https://github.com/AsobiCodes/rac-rs2) | PS2 | 4.2 | 57 | 2026-12-14 |  | [release](https://github.com/AsobiCodes/rac-rs2/releases/tag/v0.4.1) |
 | [Ratchet & Clank: Up Your Arsenal](https://github.com/sneid1/ratchet3-pc-remaster) | PS2 | 4.2 | 77 | 2026-12-13 |  | [release](https://github.com/sneid1/ratchet3-pc-remaster/releases/tag/v0.4.8) |
-| [Resident Evil 4 (Nightjar)](https://github.com/st4rwhx/Resident-Evil-4-Native-Port) | GameCube | 4.2 | 129 | 2026-12-10 |  | [release](https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261204-2) |
-| [Resident Evil: Dead Aim (Dead Aim PC Port)](https://github.com/haaisexyz/dead-aim-pc-port-public) | PS2 | 4.2 | 54 | 2026-12-23 |  | [release](https://github.com/haaisexyz/dead-aim-pc-port-public/releases/tag/v1.3.4) |
-| [Road Rash (road-sdl2-rash)](https://github.com/speedydevil007/road-sdl2-rash) | PC | 4.2 | 48 | 2026-12-22 |  | [release](https://github.com/speedydevil007/road-sdl2-rash/releases/tag/v1.3.5) |
+| [Resident Evil 4 (Nightjar)](https://github.com/st4rwhx/Resident-Evil-4-Native-Port) | GameCube | 4.2 | 130 | 2026-12-10 |  | [release](https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261204-2) |
+| [Resident Evil: Dead Aim (Dead Aim PC Port)](https://github.com/haaisexyz/dead-aim-pc-port-public) | PS2 | 4.2 | 55 | 2026-12-23 |  | [release](https://github.com/haaisexyz/dead-aim-pc-port-public/releases/tag/v1.3.4) |
+| [Road Rash (road-sdl2-rash)](https://github.com/speedydevil007/road-sdl2-rash) | PC | 4.2 | 49 | 2026-12-24 |  | [release](https://github.com/speedydevil007/road-sdl2-rash/releases/tag/v1.3.8) |
 | [SegaSonic the Hedgehog (segasonic-port)](https://github.com/cheviman/segasonic-port) | Arcade | 4.2 | 69 | 2026-11-27 |  | [release](https://github.com/cheviman/segasonic-port/releases/tag/v1.5.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xf5stq/ "u/chevoz · 118 upvotes · 23 comments") |
-| [Shin Megami Tensei: Persona 3 Portable (P3P3DS)](https://github.com/endercodezz/P3P3DS) | PSP | 4.2 | 85 | 2026-12-20 |  | [release](https://github.com/endercodezz/P3P3DS/releases/tag/v0.4.1) |
-| [Skate 2 (skate2-rust-port)](https://github.com/skate6743/skate2-rust-port) | Xbox 360 | 4.2 | 173 | 2026-12-21 |  | [release](https://github.com/skate6743/skate2-rust-port/releases/tag/v0.3.8) |
-| [Sleeping Dogs (Sleeping Dogs Nintendo Switch port (Sleeping_Dogs-nx))](https://github.com/BanhMi93P/sleeping-dogs-nx) | Xbox 360 | 4.2 | 36 | 2026-12-02 |  | [release](https://github.com/BanhMi93P/sleeping-dogs-nx/releases/tag/v1.0.6) |
+| [Serious Sam: The First Encounter (SeriousSamClassic (tx00100xt) + CecilBotMod)](https://github.com/tx00100xt/SeriousSamClassic) | PC | 4.2 | 200 | 2026-01-13 |  | [release](https://github.com/tx00100xt/SeriousSamClassic/releases/tag/1.10.7) |
+| [Shin Megami Tensei: Persona 3 Portable (P3P3DS)](https://github.com/endercodezz/P3P3DS) | PSP | 4.2 | 85 | 2026-12-23 |  | [release](https://github.com/endercodezz/P3P3DS/releases/tag/v0.4.1) |
+| [Skate 2 (skate2-rust-port)](https://github.com/skate6743/skate2-rust-port) | Xbox 360 | 4.2 | 172 | 2026-12-23 |  | [release](https://github.com/skate6743/skate2-rust-port/releases/tag/v0.3.8) |
+| [Sleeping Dogs (Sleeping Dogs Nintendo Switch port (Sleeping_Dogs-nx))](https://github.com/BanhMi93P/sleeping-dogs-nx) | Xbox 360 | 4.2 | 37 | 2026-12-02 |  | [release](https://github.com/BanhMi93P/sleeping-dogs-nx/releases/tag/v1.0.6) |
 | [Sopwith (SDL Sopwith)](https://github.com/fragglet/sdl-sopwith) | DOS | 4.2 | 124 | 2026-11-13 |  | [release](https://github.com/fragglet/sdl-sopwith/releases/tag/sdl-sopwith-2.9.0) |
-| [Spelunky (ported build from released source))](https://github.com/yancharkin/SpelunkyClassicHD) | PC | 4.2 | 263 | 2026-08-25 |  | [release](https://github.com/yancharkin/SpelunkyClassicHD/releases/tag/1.2.2) |
-| [Splatoon (SPLATOON-1-PC-PORT)](https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port) | Wii U | 4.2 | 178 | 2026-12-23 |  | [release](https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port/releases/tag/v2.0.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xf2j2b/ "u/Intelligent-Toe9555 · 78 upvotes · 18 comments") |
-| [Star Fox Adventures (Foxhollow)](https://github.com/JackPriceBurns/foxhollow) | GameCube | 4.2 | 108 | 2026-10-25 |  | [release](https://github.com/JackPriceBurns/foxhollow/releases) |
-| [Star Trek: Voyager - Elite Force (Star Trek: Voyager - Elite Force (Android))](https://github.com/imjustadudegamer/VoyagerSP-Android) | PC | 4.2 | 30 | 2026-12-09 |  | [release](https://github.com/imjustadudegamer/VoyagerSP-Android/releases/tag/v1.3.0) |
-| [Star Wars: Episode III - Revenge of the Sith (SWROTS-PC)](https://github.com/jedijosh920/SWROTS-PC) | Xbox | 4.2 | 152 | 2026-11-07 |  |  |
+| [Spelunky (ported build from released source))](https://github.com/yancharkin/SpelunkyClassicHD) | PC | 4.2 | 262 | 2026-08-25 |  | [release](https://github.com/yancharkin/SpelunkyClassicHD/releases/tag/1.2.2) |
+| [Splatoon (SPLATOON-1-PC-PORT)](https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port) | Wii U | 4.2 | 179 | 2026-12-23 |  | [release](https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port/releases/tag/v2.0.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xf2j2b/ "u/Intelligent-Toe9555 · 78 upvotes · 18 comments") |
+| [Star Fox Adventures (Foxhollow)](https://github.com/JackPriceBurns/foxhollow) | GameCube | 4.2 | 109 | 2026-10-25 |  | [release](https://github.com/JackPriceBurns/foxhollow/releases) |
+| [Star Wars: Episode III - Revenge of the Sith (SWROTS-PC)](https://github.com/jedijosh920/SWROTS-PC) | Xbox | 4.2 | 155 | 2026-11-07 |  |  |
 | [Starbound (OpenStarbound Mobile)](https://github.com/RohanBhattacharyya/oSBM) | PC | 4.2 | 121 | 2026-12-02 |  | [release](https://github.com/RohanBhattacharyya/oSBM/releases/tag/v1.1) |
 | [Super Smash Bros. Melee (web ports (Melee-X Xbox, Melee360, Vita, webmelee.gg))](https://github.com/TechProGabe/Melee-X) | GameCube | 4.2 | 36 | 2026-10-26 |  | [release](https://github.com/TechProGabe/Melee-X/releases/tag/v4.2) |
-| [Taradino](https://github.com/fabiangreffrath/taradino) | DOS | 4.2 | 63 | 2026-12-23 |  | [release](https://github.com/fabiangreffrath/taradino/releases/tag/20261220) |
+| [Taradino](https://github.com/fabiangreffrath/taradino) | DOS | 4.2 | 64 | 2026-12-23 |  | [release](https://github.com/fabiangreffrath/taradino/releases/tag/20261220) |
 | [Teenage Mutant Ninja Turtles (TMNT port)](https://github.com/cheviman/tmnt-port) | Arcade | 4.2 | 161 | 2026-12-15 |  | [release](https://github.com/cheviman/tmnt-port/releases/tag/v1.1.4) |
-| [The Last Guardian (HayatoG)](https://github.com/HayatoG/tlg_pc) ⚠️ | PS4 | 4.2 | 635 | 2026-12-01 |  | [release](https://github.com/HayatoG/tlg_pc/releases/tag/v2026.11.14-ee3327d) |
+| [The Last Guardian (HayatoG)](https://github.com/HayatoG/tlg_pc) ⚠️ | PS4 | 4.2 | 636 | 2026-12-01 |  | [release](https://github.com/HayatoG/tlg_pc/releases/tag/v2026.11.14-ee3327d) |
 | [The Last Guardian (SulphurS16)](https://github.com/SulphurS16/TLG-Port) ⚠️ | PS4 | 4.2 | 245 | 2026-11-23 |  | [release](https://github.com/SulphurS16/TLG-Port/releases/tag/v0.8.3) |
-| [The Legend of Zelda: A Link Between Worlds (A Link Between Screens)](https://github.com/gminustwo/albs) ⚠️ | 3DS | 4.2 | 247 | 2026-12-21 |  | [release](https://github.com/gminustwo/albs/releases/tag/v0.1.1) |
+| [The Legend of Zelda: A Link Between Worlds (A Link Between Screens)](https://github.com/gminustwo/albs) ⚠️ | 3DS | 4.2 | 251 | 2026-12-24 |  | [release](https://github.com/gminustwo/albs/releases/tag/v0.1.3) |
 | [The Legend of Zelda: Majora's Mask (MaskPad)](https://github.com/chrissotraidis/maskpad) | N64 | 4.2 | 58 | 2026-12-02 |  | [release](https://github.com/chrissotraidis/maskpad/releases/tag/v0.2.4) |
 | [The Legend of Zelda: Ocarina of Time (PS3, Ship of Gadeguion)](https://github.com/Gadega/ship-of-gadeguion) | N64 | 4.2 | 59 | 2026-12-19 |  | [release](https://github.com/Gadega/ship-of-gadeguion/releases/tag/v1.3.0) |
 | [The Legend of Zelda: Ocarina of Time (Ship of Harkinian, Android and iOS)](https://github.com/linkzenic/Shipwright-Ports) | N64 | 4.2 | 158 | 2026-12-11 |  | [release](https://github.com/linkzenic/Shipwright-Ports/releases/tag/v9.3.3-ports.1) |
-| [The Legend of Zelda: Oracle of Ages/Seasons](https://github.com/thibautbus/top) | Game Boy Color | 4.2 | 187 | 2026-12-14 |  | [release](https://github.com/thibautbus/top/releases/tag/v1.6.0) |
+| [The Legend of Zelda: Oracle of Ages/Seasons](https://github.com/thibautbus/top) | Game Boy Color | 4.2 | 188 | 2026-12-14 |  | [release](https://github.com/thibautbus/top/releases/tag/v1.6.0) |
 | [The Legend of Zelda: The Wind Waker (SwitchWaker)](https://github.com/centollOS/SwitchWaker) | GameCube | 4.2 | 123 | 2026-11-02 |  | [release](https://github.com/centollOS/SwitchWaker/releases/tag/v1.0.2) |
-| [The Order: 1886 (TOport)](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port) ⚠️ | PS4 | 4.2 | 332 | 2026-12-02 |  |  |
-| [The Simpsons Arcade Game](https://github.com/cheviman/simpsons-port) | Arcade | 4.2 | 185 | 2026-12-12 |  | [release](https://github.com/cheviman/simpsons-port/releases/tag/v1.0.6) |
-| [TimeSplitters: Future Perfect (timesplitters-future-perfect-pc)](https://github.com/TheDoffman/timesplitters-future-perfect-pc) | Xbox | 4.2 | 184 | 2026-12-04 |  | [release](https://github.com/TheDoffman/timesplitters-future-perfect-pc/releases/tag/launcher-v1.8.4) · [reddit](https://www.reddit.com/r/decomps/comments/1xfj3c9/ "u/mutantx20 · 20 upvotes · 9 comments") |
+| [The Order: 1886 (TOport)](https://github.com/IgorAugustoHH/The-Order-1886-PC-Port) ⚠️ | PS4 | 4.2 | 333 | 2026-12-02 |  |  |
+| [The Simpsons Arcade Game](https://github.com/cheviman/simpsons-port) | Arcade | 4.2 | 186 | 2026-12-12 |  | [release](https://github.com/cheviman/simpsons-port/releases/tag/v1.0.6) |
+| [TimeSplitters: Future Perfect (timesplitters-future-perfect-pc)](https://github.com/TheDoffman/timesplitters-future-perfect-pc) | Xbox | 4.2 | 187 | 2026-12-04 |  | [release](https://github.com/TheDoffman/timesplitters-future-perfect-pc/releases/tag/launcher-v1.8.4) · [reddit](https://www.reddit.com/r/decomps/comments/1xfj3c9/ "u/mutantx20 · 20 upvotes · 9 comments") |
 | [Tribal Trouble](https://github.com/Tribal-Trouble/tribaltrouble) | PC | 4.2 | 52 | 2026-12-23 |  | [release](https://github.com/Tribal-Trouble/tribaltrouble/releases/tag/v2.2.207-103.1010) |
 | [Tsukihime -A piece of blue glass moon- (tsukire-pc-port)](https://github.com/Broomstick-Girl-Magical-Amber/tsukire-pc-port) | Switch | 4.2 | 45 | 2026-12-08 |  | [release](https://github.com/Broomstick-Girl-Magical-Amber/tsukire-pc-port/releases/tag/1.3.0) |
 | [Uncharted: The Nathan Drake Collection (BilalReloaded)](https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port) ⚠️ | PS4 | 4.2 | 931 | 2026-12-23 |  | [release](https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port/releases/tag/v0.9.3) |
-| [Unicorn Overlord (unicorn_overlord_pc)](https://github.com/hachi23/unicorn_overlord_pc) ⚠️ | PS4 | 4.2 | 347 | 2026-12-15 |  | [release](https://github.com/hachi23/unicorn_overlord_pc/releases/tag/v1.8.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xa5yr4/ "u/HachiXYuki · 51 upvotes · 17 comments") |
+| [Unicorn Overlord (unicorn_overlord_pc)](https://github.com/hachi23/unicorn_overlord_pc) ⚠️ | PS4 | 4.2 | 348 | 2026-12-15 |  | [release](https://github.com/hachi23/unicorn_overlord_pc/releases/tag/v1.8.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xa5yr4/ "u/HachiXYuki · 51 upvotes · 17 comments") |
 | [WipEout Omega Collection](https://github.com/AbdelmoumenDeghbouche/wipeout_pc) ⚠️ | PS4 | 4.2 | 470 | 2026-12-15 |  | [release](https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/tag/windows-v0.2.82) |
 | [Wolfenstein 3D (ReflectionHLE (Reflection Keen))](https://github.com/ReflectionHLE/ReflectionHLE) | DOS | 4.2 | 146 | 2026-10-31 |  | [release](https://github.com/ReflectionHLE/ReflectionHLE/releases/tag/release-20260606) |
-| [Xenogears (Xenogears PC port (Project Exodus))](https://github.com/EtherAura/xenogears-pc) | PS1 | 4.2 | 50 | 2026-12-23 |  | [release](https://github.com/EtherAura/xenogears-pc/releases/tag/v2026.12.21.0) |
+| [Xenogears (Xenogears PC port (Project Exodus))](https://github.com/EtherAura/xenogears-pc) | PS1 | 4.2 | 50 | 2026-12-24 |  | [release](https://github.com/EtherAura/xenogears-pc/releases/tag/v2026.12.21.0) |
 | [Xenosaga Trilogy (Linux port)](https://github.com/xenosagaport/xenosaga-trilogy-port) | PS2 | 4.2 | 42 | 2026-12-17 |  | [release](https://github.com/xenosagaport/xenosaga-trilogy-port/releases/tag/v0.1.9) |
-| [Zero Hour Reforged](https://github.com/olcayseygan/CnCGeneralsZH-Reforged) ⚠️ | PC | 4.2 | 386 | 2026-12-22 |  | [release](https://github.com/olcayseygan/CnCGeneralsZH-Reforged/releases/tag/v5.1.0) |
+| [Zero Hour Reforged](https://github.com/olcayseygan/CnCGeneralsZH-Reforged) ⚠️ | PC | 4.2 | 387 | 2026-12-22 |  | [release](https://github.com/olcayseygan/CnCGeneralsZH-Reforged/releases/tag/v5.1.0) |
 | [Diablo II: Resurrected (d2r-mobile)](https://github.com/d2r-mobile/d2r-mobile) | Switch | 4.1 | 442 | 2026-11-06 |  | [release](https://github.com/d2r-mobile/d2r-mobile/releases/tag/v1.0.1) |
 | [Doomsday Engine](https://github.com/skyjake/Doomsday-Engine) | DOS | 4.1 | 308 | 2026-11-02 |  | [release](https://github.com/skyjake/Doomsday-Engine/releases/tag/v2.3.0) |
 | [Driveclub (Driveclub-PC)](https://github.com/ondrejeder/Driveclub-pc-wrapper) | PS4 | 4.1 | 226 | 2026-10-23 |  | [release](https://github.com/ondrejeder/Driveclub-pc-wrapper/releases/tag/0.2.5) |
 | [Gears of War 2 (Gears of War 2 PC port)](https://github.com/santiquiroz/gears-of-war-2-pc-port) | Xbox 360 | 4.1 | 228 | 2026-12-16 |  | [release](https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.21) |
 | [Habitat (NeoHabitat)](https://github.com/frandallfarmer/neohabitat) | Commodore 64/8-bit | 4.1 | 252 | 2026-12-10 |  | [release](https://github.com/frandallfarmer/neohabitat/releases/tag/Stable-2020-09-08) |
 | [Super Mario All-Stars (Darhkfox)](https://github.com/Darhkfox/SuperMarioAllStars) | SNES | 4.1 | 416 | 2026-11-06 |  | [release](https://github.com/Darhkfox/SuperMarioAllStars/releases/tag/v1.1.1) |
-| [The Order: 1886 (PC port)](https://github.com/saxons-kicks/theorder1886-port) | PS4 | 4.1 | 422 | 2026-11-24 |  | [release](https://github.com/saxons-kicks/theorder1886-port/releases/tag/windows-v0.9.1) |
-| [Vangers](https://github.com/KranX/Vangers) | PC | 4.0 | 751 | 2026-12-18 |  | [release](https://github.com/KranX/Vangers/releases/tag/2.0) |
+| [The Order: 1886 (PC port)](https://github.com/saxons-kicks/theorder1886-port) | PS4 | 4.1 | 420 | 2026-11-24 |  | [release](https://github.com/saxons-kicks/theorder1886-port/releases/tag/windows-v0.9.1) |
+| [Vangers](https://github.com/KranX/Vangers) | PC | 4.0 | 751 | 2026-12-24 |  | [release](https://github.com/KranX/Vangers/releases/tag/2.0) |
 | [2 Ship 2 Harkinian (2 Ship 2 Harkinian Android Port)](https://github.com/Waterdish/2ship2harkinian-Android) | Mobile | 4.0 | 378 | 2025-06-14 |  | [release](https://github.com/Waterdish/2ship2harkinian-Android/releases/tag/v1.1.2P1) |
 | [Aliens versus Predator: Extinction (AVP-Extinction-Port)](https://github.com/Adolini1715/AVP-Extinction-Port) | Xbox | 4.0 | 26 | 2026-12-10 |  | [release](https://github.com/Adolini1715/AVP-Extinction-Port/releases/tag/v0.1.4) |
 | [American McGee's Alice (American McGee's Alice PS Vita port)](https://github.com/Anezium/American-McGees-Alice-PSVita-Port) | PC | 4.0 | 15 | 2026-12-21 |  | [release](https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/tag/v2.0.6) |
@@ -2144,26 +2145,25 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Angry Birds Epic: All Stars (fan) (angrybirdsas_nx)](https://github.com/xflipperkast/angrybirdsas_nx) | Switch | 4.0 | 11 | 2026-12-14 |  | [release](https://github.com/xflipperkast/angrybirdsas_nx/releases/tag/v1.0.5) |
 | [Banjo-Tooie (banjo-tooie-scurvy-dog-port)](https://github.com/some-scurvy-dog/banjo-tooie-scurvy-dog-port) ⚠️ | N64 | 4.0 | 121 | 2026-11-29 |  |  |
 | [Barony (barony-android-port)](https://github.com/DifferentNet/barony-android-port) | Mobile | 4.0 | 19 | 2026-10-16 |  |  |
-| [Black (BlackQuest)](https://github.com/Slimybirch/BlackXR) | PS2 | 4.0 | 15 | 2026-12-11 |  | [release](https://github.com/Slimybirch/BlackXR/releases/tag/v0.8.7) |
+| [Black (BlackQuest)](https://github.com/Slimybirch/BlackXR) | PS2 | 4.0 | 15 | 2026-12-11 |  | [release](https://github.com/Slimybirch/BlackXR/releases/tag/v0.9.1) |
 | [Bloodborne (Bloodborne Mac)](https://github.com/bloodborne-native/bloodborne-mac) ⚠️ | PS4 | 4.0 | 106 | 2026-12-15 |  | [release](https://github.com/bloodborne-native/bloodborne-mac/releases/tag/v0.10.3) |
-| [Buffy the Vampire Slayer: Chaos Bleeds (Buffy Chaos Bleeds PC)](https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc) ⚠️ | og xbox | 4.0 | 57 | 2026-12-17 |  | [release](https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc/releases/tag/v1.1.0) |
+| [Buffy the Vampire Slayer: Chaos Bleeds (Buffy Chaos Bleeds PC)](https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc) ⚠️ | og xbox | 4.0 | 57 | 2026-12-24 |  | [release](https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc/releases/tag/v1.2.2) |
 | [Burnout 3: Takedown (Burnout 3: Takedown Vita)](https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita) | PS2 | 4.0 | 17 | 2026-12-21 |  | [release](https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases/tag/v0.9.5) |
-| [Call of Duty 2: Big Red One (CoD2-BRO-Native-Loader)](https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader) ⚠️ | og xbox | 4.0 | 132 | 2026-11-24 |  | [release](https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader/releases/tag/v1.0.11) |
-| [Catherine: Full Body (Catherine: Full Body PC Port)](https://github.com/ThreeToucansInATrenchcoat/catherinefullbody) ⚠️ | Switch | 4.0 | 117 | 2026-12-22 |  | [release](https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/tag/v2.0.6) |
+| [Call of Duty 2: Big Red One (CoD2-BRO-Native-Loader)](https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader) ⚠️ | og xbox | 4.0 | 133 | 2026-11-24 |  | [release](https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader/releases/tag/v1.0.11) |
+| [Catherine: Full Body (Catherine: Full Body PC Port)](https://github.com/ThreeToucansInATrenchcoat/catherinefullbody) ⚠️ | Switch | 4.0 | 119 | 2026-12-23 |  | [release](https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/tag/v2.0.6) |
 | [Clonk Rage (LegacyClonk)](https://github.com/legacyclonk/LegacyClonk) | PC | 4.0 | 121 | 2026-08-14 |  | [release](https://github.com/legacyclonk/LegacyClonk/releases/tag/v365) |
-| [Crusader: No Remorse (Crusader: No Remorse - SDL port)](https://github.com/sebsebseb1982/crusader-no-remorse-decomp) ⚠️ | DOS | 4.0 | 68 | 2026-12-22 |  | [release](https://github.com/sebsebseb1982/crusader-no-remorse-decomp/releases/tag/v1.131.1) |
+| [Crusader: No Remorse (Crusader: No Remorse - SDL port)](https://github.com/sebsebseb1982/crusader-no-remorse-decomp) ⚠️ | DOS | 4.0 | 68 | 2026-12-24 |  | [release](https://github.com/sebsebseb1982/crusader-no-remorse-decomp/releases/tag/v1.132.0) |
 | [Dead or Alive 2 Ultimate (DOA2U Native PC Port)](https://github.com/NoRain211/Shizzo2U) ⚠️ | og xbox | 4.0 | 156 | 2026-12-23 |  | [release](https://github.com/NoRain211/Shizzo2U/releases/tag/v0.8.1) |
 | [Descent (D1X 3DS)](https://github.com/iNdioNicarao/dxx-3ds) | DOS | 4.0 | 13 | 2026-10-24 |  | [release](https://github.com/iNdioNicarao/dxx-3ds/releases/tag/v2.1.2) |
 | [Diablo II: Resurrected (D2R Metal)](https://github.com/PowerBeef/d2r-metal) ⚠️ | PC | 4.0 | 45 | 2026-12-19 |  | [release](https://github.com/PowerBeef/d2r-metal/releases/tag/v2.2.1) |
-| [Digimon World 2003 (dw3-native-port)](https://github.com/Feerdus95/dw3-native-port) | PS1 | 4.0 | 17 | 2026-12-22 |  | [release](https://github.com/Feerdus95/dw3-native-port/releases/tag/v1.9.0) |
-| [Donkey Kong Country Returns HD (Country-Box)](https://github.com/zWalt01/Country-Box) ⚠️ | Switch | 4.0 | 126 | 2026-12-12 |  | [release](https://github.com/zWalt01/Country-Box/releases/tag/v1.0.12) |
-| [Doom (QuestZDoom)](https://github.com/Team-Beef-Studios/QuestZDoom) | DOS | 4.0 | 73 | 2026-08-03 |  | [release](https://github.com/Team-Beef-Studios/QuestZDoom/releases/tag/1.6.2) |
+| [Digimon World 2003 (dw3-native-port)](https://github.com/Feerdus95/dw3-native-port) | PS1 | 4.0 | 18 | 2026-12-24 |  | [release](https://github.com/Feerdus95/dw3-native-port/releases/tag/v2.0.0) |
+| [Donkey Kong Country Returns HD (Country-Box)](https://github.com/zWalt01/Country-Box) ⚠️ | Switch | 4.0 | 127 | 2026-12-12 |  | [release](https://github.com/zWalt01/Country-Box/releases/tag/v1.0.12) |
+| [Doom (QuestZDoom)](https://github.com/Team-Beef-Studios/QuestZDoom) | DOS | 4.0 | 74 | 2026-08-03 |  | [release](https://github.com/Team-Beef-Studios/QuestZDoom/releases/tag/1.6.2) |
 | [Doom / Heretic / Hexen (Russian Doom)](https://github.com/Russian-Doom/russian-doom) | DOS | 4.0 | 89 | 2026-05-11 |  | [release](https://github.com/Russian-Doom/russian-doom/releases/tag/6.3) |
 | [Doom 3 (Doom3Quest)](https://github.com/Team-Beef-Studios/Doom3Quest) | PC | 4.0 | 138 | 2026-09-05 |  | [release](https://github.com/Team-Beef-Studios/Doom3Quest/releases/tag/v1.4.8) |
 | [Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi R36 (BT3 and BT4 handheld ports))](https://github.com/impressivestay6355-cmyk/tenkaichi-r36) | PS2 | 4.0 | 10 | 2026-11-21 |  | [release](https://github.com/impressivestay6355-cmyk/tenkaichi-r36/releases/tag/1.10) |
 | [Dragon Quest IX: Sentinels of the Starry Skies (dqix-enhanced)](https://github.com/sackchief/dqix-enhanced) ⚠️ | DS | 4.0 | 112 | 2026-12-22 |  | [release](https://github.com/sackchief/dqix-enhanced/releases/tag/v36.8) · [reddit](https://www.reddit.com/r/decomps/comments/1x9fm5s/ "None · None upvotes · None comments") |
 | [Drug Wars (Dope Wars)](https://github.com/benmwebb/dopewars) ⚠️ | PC | 4.0 | 121 | 2026-11-18 |  | [release](https://github.com/benmwebb/dopewars/releases/tag/v1.7.0) |
-| [dxx-redux](https://github.com/dxx-redux/dxx-redux) | PC | 4.0 | 82 | 2026-09-15 |  | [release](https://github.com/dxx-redux/dxx-redux/releases/tag/v1.1) |
 | [F-Zero GX (F-ZERO GLINUX)](https://github.com/Mabec-games/F-ZERO-GLINUX) ⚠️ | GameCube | 4.0 | 151 | 2026-11-27 |  | [release](https://github.com/Mabec-games/F-ZERO-GLINUX/releases/tag/v0.9.5) · [reddit](https://www.reddit.com/r/decomps/comments/1xgrk1m/ "u/chicagogamecollector · 7 upvotes · 0 comments") |
 | [Fear Effect (Fear Effect — native PC port)](https://github.com/iva1nn/project-helix) ⚠️ | PS1 | 4.0 | 60 | 2026-12-05 |  | [release](https://github.com/iva1nn/project-helix/releases/tag/v1.3.0) |
 | [Gran Turismo 2 (GT2 Android)](https://github.com/PhantasmProject/gt2-android) | PS1 | 4.0 | 16 | 2026-11-23 |  | [release](https://github.com/PhantasmProject/gt2-android/releases/tag/0.9.5.4) |
@@ -2173,82 +2173,83 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Jet Set Radio Future (JSRF-PC)](https://github.com/spriteice/JSRF-PC) ⚠️ | og xbox | 4.0 | 57 | 2026-12-18 |  | [release](https://github.com/spriteice/JSRF-PC/releases/tag/b2.2-hotfix) |
 | [King's Field](https://github.com/verdite-project/verdite2) ⚠️ | PS1 | 4.0 | 104 | 2026-12-22 |  | [release](https://github.com/verdite-project/verdite2/releases/tag/v0.8.1) |
 | [Kingdom Hearts: Chain of Memories (ReKHCoM)](https://github.com/MatyMeatBoy/ReKHCoM) ⚠️ | GBA | 4.0 | 103 | 2026-12-15 |  | [release](https://github.com/MatyMeatBoy/ReKHCoM/releases/tag/v3.0.0) |
-| [Kirby and the Forgotten Land (Inhale)](https://github.com/mario-ttide/Inhale) ⚠️ | switch2 | 4.0 | 165 | 2026-12-20 |  | [release](https://github.com/mario-ttide/Inhale/releases/tag/v0.9.1) |
+| [Kirby and the Forgotten Land (Inhale)](https://github.com/mario-ttide/Inhale) ⚠️ | switch2 | 4.0 | 168 | 2026-12-20 |  | [release](https://github.com/mario-ttide/Inhale/releases/tag/v0.9.1) |
 | [Knack II (Knack II — Native PC Port)](https://github.com/Hyant4/Knack-II-pc-port) ⚠️ | PS4 | 4.0 | 84 | 2026-11-24 |  | [release](https://github.com/Hyant4/Knack-II-pc-port/releases/tag/knack2-Version-0.18.7) · [reddit](https://www.reddit.com/r/decomps/comments/1xdy2kg/ "u/Inside_Kick8622 · 78 upvotes · 16 comments") |
 | [l'Abbaye des Morts (l'Abbaye des Morts (SDL2))](https://github.com/nevat/abbayedesmorts-gpl) | PC | 4.0 | 110 | 2026-07-03 |  | [release](https://github.com/nevat/abbayedesmorts-gpl/releases/tag/v2.0.5) |
 | [Mario Party 4 (Party Board, zeranemesis)](https://github.com/zeranemesis/Marioparty4) ⚠️ | GameCube | 4.0 | 95 | 2026-11-10 |  |  |
-| [Mario Party 6 (mp6-native-port)](https://github.com/iirg4x/mp6-native-port) ⚠️ | GameCube | 4.0 | 43 | 2026-10-23 |  | [release](https://github.com/iirg4x/mp6-native-port/releases/tag/v0.5.0) |
-| [Master of Magic (ReMoM)](https://github.com/jbalcomb/ReMoM) ⚠️ | DOS | 4.0 | 46 | 2026-12-01 |  | [release](https://github.com/jbalcomb/ReMoM/releases/tag/v0.99.2) |
+| [Mario Party 6 (mp6-native-port)](https://github.com/iirg4x/mp6-native-port) ⚠️ | GameCube | 4.0 | 44 | 2026-10-23 |  | [release](https://github.com/iirg4x/mp6-native-port/releases/tag/v0.5.0) |
+| [Master of Magic (ReMoM)](https://github.com/jbalcomb/ReMoM) ⚠️ | DOS | 4.0 | 47 | 2026-12-01 |  | [release](https://github.com/jbalcomb/ReMoM/releases/tag/v0.99.2) |
+| [Medal of Honor: European Assault (Medal of Honor: European Assault — PC Port)](https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port) ⚠️ | og xbox | 4.0 | 38 | 2026-12-24 |  | [release](https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port/releases/tag/v0.9.4-beta) · [reddit](https://www.reddit.com/r/decomps/comments/1xegdei/ "u/No-King1197 · 70 upvotes · 26 comments") |
 | [Mickey & Donald Collection](https://github.com/Darhkfox/MickeyAndDonaldCollection) ⚠️ | Genesis | 4.0 | 101 | 2026-11-25 |  | [release](https://github.com/Darhkfox/MickeyAndDonaldCollection/releases/tag/v1.3.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xaxcph/ "u/Darhkwing · 31 upvotes · 8 comments") |
-| [Midnight Club 3: DUB Edition Remix (mc3port)](https://github.com/SickSartori/mc3port) ⚠️ | og xbox | 4.0 | 75 | 2026-12-20 |  | [release](https://github.com/SickSartori/mc3port/releases/tag/v0.4.4) |
+| [Midnight Club 3: DUB Edition Remix (mc3port)](https://github.com/SickSartori/mc3port) ⚠️ | og xbox | 4.0 | 77 | 2026-12-20 |  | [release](https://github.com/SickSartori/mc3port/releases/tag/v0.4.4) |
 | [MLB The Show 26 (MLB The Show 26: native Windows port)](https://github.com/sam110411/fastball) ⚠️ | Switch | 4.0 | 69 | 2026-12-21 |  | [release](https://github.com/sam110411/fastball/releases/tag/v0.2.2) |
-| [ModNation Racers (ModNation Racers PC)](https://github.com/quackmeansquack/mnr-pc-public) ⚠️ | PS3 | 4.0 | 39 | 2026-12-23 |  | [release](https://github.com/quackmeansquack/mnr-pc-public/releases/tag/v2026.12.23.0139) |
+| [ModNation Racers (ModNation Racers PC)](https://github.com/quackmeansquack/mnr-pc-public) ⚠️ | PS3 | 4.0 | 39 | 2026-12-24 |  | [release](https://github.com/quackmeansquack/mnr-pc-public/releases/tag/v2026.12.24.0106) |
 | [Monster Hunter Freedom Unite (Project Cuga)](https://github.com/SirNubs/Project-Cuga) | PSP | 4.0 | 22 | 2026-10-26 |  |  |
-| [Mortal Kombat: Deadly Alliance (MK3D Rollback)](https://github.com/Jstackzz/MK-3D-rollback) ⚠️ | og xbox | 4.0 | 74 | 2026-12-21 |  | [release](https://github.com/Jstackzz/MK-3D-rollback/releases/tag/v2.0.34) |
+| [Mortal Kombat: Deadly Alliance (MK3D Rollback)](https://github.com/Jstackzz/MK-3D-rollback) ⚠️ | og xbox | 4.0 | 74 | 2026-12-24 |  | [release](https://github.com/Jstackzz/MK-3D-rollback/releases/tag/v2.0.37) |
 | [Naruto Shippuden: Ultimate Ninja Storm Generations](https://github.com/Masterllgod/naruto-storm-generations-port-nativo) ⚠️ | Xbox 360 | 4.0 | 126 | 2026-11-03 |  | [release](https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.4.16) |
-| [Naruto: The Broken Bond (Auremana666)](https://github.com/Auremana666/Naruto-The-Broken-Bond-PC-Port) ⚠️ | Xbox 360 | 4.0 | 74 | 2026-10-31 |  | [release](https://github.com/Auremana666/Naruto-The-Broken-Bond-PC-Port/releases/tag/v2.7) |
+| [Naruto: The Broken Bond (Auremana666)](https://github.com/Auremana666/Naruto-The-Broken-Bond-PC-Port) ⚠️ | Xbox 360 | 4.0 | 73 | 2026-10-31 |  | [release](https://github.com/Auremana666/Naruto-The-Broken-Bond-PC-Port/releases/tag/v2.7) |
 | [Need for Speed: Underground 2 (Need for Speed Underground 2 — Revived (Android))](https://github.com/mininxd/NFSU2-Revived-Android) ⚠️ | PC | 4.0 | 110 | 2026-11-26 |  | [release](https://github.com/mininxd/NFSU2-Revived-Android/releases/tag/v1.0.7) |
 | [NHL 24 (nhl24pc)](https://github.com/HajDEO/nhl24pc) ⚠️ | PS4 | 4.0 | 156 | 2026-11-25 |  | [release](https://github.com/HajDEO/nhl24pc/releases/tag/v0.9.5) |
 | [Parasite Eve II (Parasite Eve II native PC port)](https://github.com/khasinski/parasite-eve-ii-pc) | PS1 | 4.0 | 26 | 2026-12-06 |  | [release](https://github.com/khasinski/parasite-eve-ii-pc/releases/tag/0.4.0) |
 | [Power Drift (LikeTheWind)](https://github.com/hojoworks/likethewind) ⚠️ | Arcade | 4.0 | 34 | 2026-11-20 |  | [release](https://github.com/hojoworks/likethewind/releases/tag/v1.6) |
 | [Prehistorik 2 (missingno7 pre2_port (dos_re))](https://github.com/missingno7/pre2_port) ⚠️ | DOS | 4.0 | 32 | 2026-12-09 |  | [release](https://github.com/missingno7/pre2_port/releases/tag/v0.4.0) |
 | [Prince of Persia 2: The Shadow and the Flame](https://github.com/ToolAssisted-run/SDLPoP2) | PC | 4.0 | 6 | 2026-12-09 |  | [release](https://github.com/ToolAssisted-run/SDLPoP2/releases/tag/dev) |
-| [PROTOTYPE and PROTOTYPE 2](https://github.com/petrishevgeorgii-debug/prototype-pc-slop) ⚠️ | PS4 | 4.0 | 49 | 2026-12-12 |  | [release](https://github.com/petrishevgeorgii-debug/prototype-pc-slop/releases/tag/v2.1.0) |
+| [PROTOTYPE and PROTOTYPE 2](https://github.com/petrishevgeorgii-debug/prototype-pc-slop) ⚠️ | PS4 | 4.0 | 50 | 2026-12-12 |  | [release](https://github.com/petrishevgeorgii-debug/prototype-pc-slop/releases/tag/v2.1.0) |
 | [Quake (QuakeQuest)](https://github.com/Team-Beef-Studios/QuakeQuest) | DOS | 4.0 | 146 | 2026-08-01 |  | [release](https://github.com/Team-Beef-Studios/QuakeQuest/releases/tag/v1.6.0) |
 | [Quake II (Quake2Quest)](https://github.com/Team-Beef-Studios/Quake2Quest) | PC | 4.0 | 100 | 2026-06-16 |  | [release](https://github.com/Team-Beef-Studios/Quake2Quest/releases/tag/v1.1.1) |
 | [Raptor: Call of the Shadows (raptor-reclawed)](https://github.com/Alexbeav/raptor-reclawed) | DOS | 4.0 | 13 | 2026-10-04 |  | [release](https://github.com/Alexbeav/raptor-reclawed/releases/tag/v1.6) |
-| [Ratchet & Clank (rac1-native)](https://github.com/RAC-Native/rac1-native-game) ⚠️ | PS2 | 4.0 | 109 | 2026-12-08 |  | [release](https://github.com/RAC-Native/rac1-native-game/releases/tag/v0.8.3) |
+| [Ratchet & Clank (rac1-native)](https://github.com/RAC-Native/rac1-native-game) ⚠️ | PS2 | 4.0 | 110 | 2026-12-23 |  | [release](https://github.com/RAC-Native/rac1-native-game/releases/tag/v0.9.0) |
 | [Return to Castle Wolfenstein (RTCWQuest)](https://github.com/Team-Beef-Studios/RTCWQuest) | PC | 4.0 | 81 | 2026-06-15 |  | [release](https://github.com/Team-Beef-Studios/RTCWQuest/releases/tag/v1.4.1) |
 | [Scooby-Doo Mystery](https://github.com/janezkranjc/scooby-doo-mistery-mouse-version) | Genesis | 4.0 | 24 | 2026-12-13 |  | [release](https://github.com/janezkranjc/scooby-doo-mistery-mouse-version/releases/tag/v0.4.5) |
-| [Serious Sam: The First Encounter (SeriousSamClassic (tx00100xt) + CecilBotMod)](https://github.com/tx00100xt/SeriousSamClassic) | PC | 4.0 | 199 | 2026-01-13 |  | [release](https://github.com/tx00100xt/SeriousSamClassic/releases/tag/1.10.7) |
 | [Sid Meier's Civilization (Civ64)](https://github.com/Buyukcaglar/Civ64) ⚠️ | PC | 4.0 | 46 | 2026-12-04 |  | [release](https://github.com/Buyukcaglar/Civ64/releases/tag/v1.3.5) · [reddit](https://www.reddit.com/r/decomps/comments/1xfuvz2/ "u/Buyukcaglar · 40 upvotes · 5 comments") |
 | [Sid Meier's Colonization (win-port)](https://github.com/OpenCol/win-port) | PC | 4.0 | 12 | 2026-10-31 |  | [release](https://github.com/OpenCol/win-port/releases/tag/v1.0.0) |
 | [Sin & Punishment: Star Successor](https://github.com/meathax/sinandpun) ⚠️ | Wii | 4.0 | 78 | 2026-12-16 |  | [release](https://github.com/meathax/sinandpun/releases/tag/v1.0.22) |
-| [Skate 3 (Skate3-Port)](https://github.com/darchap/Skate3-Port) | Xbox 360 | 4.0 | 19 | 2026-09-22 |  | [release](https://github.com/darchap/Skate3-Port/releases/tag/v1.3.3) |
 | [SkyRoads (skyroads-sdl)](https://github.com/pedrocatalao/skyroads-sdl) | PC | 4.0 | 47 | 2026-09-17 |  | [release](https://github.com/pedrocatalao/skyroads-sdl/releases/tag/1.6) |
 | [Smash T.V.](https://github.com/meathax/smashport) ⚠️ | Arcade | 4.0 | 66 | 2026-12-22 |  | [release](https://github.com/meathax/smashport/releases/tag/v1.0.34) |
 | [Sonic Adventure (Sonic Adventure DC Decomp (Japanese-source native-port research))](https://github.com/wigwoo1/Sonic-Adventure-DC-Decomp) | Dreamcast | 4.0 | 10 | 2026-12-12 |  |  |
 | [Space Rangers HD: A War Apart (SpaceRangersHD_FPC)](https://github.com/pakompom/SpaceRangersHD_FPC) ⚠️ | PC | 4.0 | 122 | 2026-12-22 |  | [release](https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261222-110123-f4eb381156a1) |
 | [Star Fox Adventures (Star Fox Adventures for PS Vita)](https://github.com/tchisholm20/starfox-adventures-vita) | GameCube | 4.0 | 15 | 2026-11-14 |  | [release](https://github.com/tchisholm20/starfox-adventures-vita/releases/tag/v0.2.0) |
+| [Star Trek: Voyager - Elite Force (Star Trek: Voyager - Elite Force (Android))](https://github.com/imjustadudegamer/VoyagerSP-Android) | PC | 4.0 | 29 | 2026-12-09 |  | [release](https://github.com/imjustadudegamer/VoyagerSP-Android/releases/tag/v1.3.0) |
 | [Star Wars: Obi-Wan (Obi-Wan PC port)](https://github.com/The128ReBits/obiwan-pc-port) | Xbox | 4.0 | 16 | 2026-12-14 |  | [release](https://github.com/The128ReBits/obiwan-pc-port/releases/tag/v0.5.5) |
-| [Super Mario 3D World + Bowser's Fury (3DNewWorld)](https://github.com/gminustwo/3dnew-world) ⚠️ | Switch | 4.0 | 141 | 2026-12-22 |  | [release](https://github.com/gminustwo/3dnew-world/releases/tag/v1.4.0) |
-| [Super Mario Bros. 35](https://github.com/gminustwo/bros35) ⚠️ | Switch | 4.0 | 109 | 2026-12-20 |  | [release](https://github.com/gminustwo/bros35/releases/tag/v1.0.4) |
+| [Super Mario 3D World + Bowser's Fury (3DNewWorld)](https://github.com/gminustwo/3dnew-world) ⚠️ | Switch | 4.0 | 144 | 2026-12-22 |  | [release](https://github.com/gminustwo/3dnew-world/releases/tag/v1.4.0) |
+| [Super Mario Bros. 35](https://github.com/gminustwo/bros35) ⚠️ | Switch | 4.0 | 110 | 2026-12-20 |  | [release](https://github.com/gminustwo/bros35/releases/tag/v1.0.4) |
 | [Syphon Filter: The Omega Strain](https://github.com/zm2283145/syphon-filter-omega-strain-playtest) | PS2 | 4.0 | 26 | 2026-12-03 |  |  |
-| [Tekken Tag Tournament (Tekken Tag Tournament PC port)](https://github.com/adanft/TekkenTagDecomp) | Arcade | 4.0 | 22 | 2026-12-13 |  | [release](https://github.com/adanft/TekkenTagDecomp/releases/tag/v0.2.1) |
+| [Tekken Tag Tournament (Tekken Tag Tournament PC port)](https://github.com/adanft/TekkenTagDecomp) | Arcade | 4.0 | 24 | 2026-12-13 |  | [release](https://github.com/adanft/TekkenTagDecomp/releases/tag/v0.2.1) |
 | [Terep2 (Deformers) (Terep2-RE (TeREp2))](https://github.com/harrison3000/terep2-re) | PC | 4.0 | 11 | 2026-11-11 |  | [release](https://github.com/harrison3000/terep2-re/releases/tag/v0.1-beta2) |
 | [The Legend of Zelda: Majora’s Mask 3D](https://github.com/Volpe34/MM3D-PC) ⚠️ | 3DS | 4.0 | 67 | 2026-10-24 |  | [release](https://github.com/Volpe34/MM3D-PC/releases/tag/v0.1.9) |
 | [The Legend of Zelda: Ocarina of Time ( OnionOS Port)](https://github.com/cacuracaptors/oot-miyoomini) | N64 | 4.0 | 14 | 2026-12-06 |  | [release](https://github.com/cacuracaptors/oot-miyoomini/releases/tag/v1.2.4) |
 | [The Legend of Zelda: Ocarina of Time (Switch 2) (NX2navi)](https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port) | Switch 2 | 4.0 | 21 | 2026-11-16 |  | [release](https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port/releases/tag/v0.12.0) |
-| [The Legend of Zelda: Ocarina of Time, Switch 2 (NotRexed)](https://github.com/ZuanCrisp/Zelda-OOT-Port) ⚠️ | switch2 | 4.0 | 49 | 2026-11-23 |  | [release](https://github.com/ZuanCrisp/Zelda-OOT-Port/releases/tag/v3.0.2) |
-| [The Order: 1886 (a-port-of-the-order-1886-thats-actually-alive)](https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive) ⚠️ | PS4 | 4.0 | 181 | 2026-12-22 |  | [release](https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.84) |
+| [The Legend of Zelda: Ocarina of Time, Switch 2 (NotRexed)](https://github.com/ZuanCrisp/Zelda-OOT-Port) ⚠️ | switch2 | 4.0 | 50 | 2026-11-23 |  | [release](https://github.com/ZuanCrisp/Zelda-OOT-Port/releases/tag/v3.0.2) |
+| [The Order: 1886 (a-port-of-the-order-1886-thats-actually-alive)](https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive) ⚠️ | PS4 | 4.0 | 183 | 2026-12-22 |  | [release](https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.84) |
 | [Time Gate: Knight's Chase (Time Gate: Classic Reborn)](https://github.com/nayo186/TimeGateClassicReborn) | DOS | 4.0 | 17 | 2026-12-18 |  | [release](https://github.com/nayo186/TimeGateClassicReborn/releases/tag/v1.0.10) |
 | [Tony Hawk's Pro Skater (Tony Was A Pro Skater)](https://github.com/LANCommander/TonyWasAProSkater) ⚠️ | PS1 | 4.0 | 57 | 2026-10-24 |  | [release](https://github.com/LANCommander/TonyWasAProSkater/releases/tag/v1.4.0) |
 | [Top Gear](https://github.com/thebradshaw/topgear-pc) ⚠️ | SNES | 4.0 | 61 | 2026-12-22 |  | [release](https://github.com/thebradshaw/topgear-pc/releases/tag/v2.4.0) |
 | [Wipeout (wipeout-dc)](https://github.com/jnmartin84/wipeout-dc) | PS1 | 4.0 | 180 | 2026-04-01 |  | [release](https://github.com/jnmartin84/wipeout-dc/releases/tag/v2-rescuebugfix) |
 | [BLACK (black-pc)](https://github.com/Spark198rus/black-pc) ⚠️ | og xbox | 3.9 | 416 | 2026-11-14 |  | [release](https://github.com/Spark198rus/black-pc/releases/tag/v0.4.0) · [reddit](https://www.reddit.com/r/decomps/comments/1x5rbwl/ "u/Dry-Recognition-8837 · 98 upvotes · 28 comments") |
-| [Bloodborne (macOS)](https://github.com/Wooloomooloo2/bloodborne_mac_port) ⚠️ | PS4 | 3.9 | 355 | 2026-11-23 |  | [release](https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/tag/mac-v0.5.17) |
+| [Bloodborne (macOS)](https://github.com/Wooloomooloo2/bloodborne_mac_port) ⚠️ | PS4 | 3.9 | 356 | 2026-11-23 |  | [release](https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/tag/mac-v0.5.17) |
 | [Diablo (DevilTouch)](https://github.com/chrissotraidis/deviltouch) | PC | 3.9 | 41 | 2026-12-02 |  |  |
 | [Forza Motorsport 4 (hl360-forza4)](https://github.com/0herculabs/hl360-forza4) ⚠️ | Xbox 360 | 3.9 | 239 | 2026-11-10 |  | [release](https://github.com/0herculabs/hl360-forza4/releases/tag/v0.3.11) |
-| [Gears of War 2 (gears2-nx)](https://github.com/VasilkovND/gears2-nx) | Xbox 360 | 3.9 | 44 | 2026-11-07 |  | [release](https://github.com/VasilkovND/gears2-nx/releases/tag/v1.1.0) |
+| [Gears of War 2 (gears2-nx)](https://github.com/VasilkovND/gears2-nx) | Xbox 360 | 3.9 | 45 | 2026-11-07 |  | [release](https://github.com/VasilkovND/gears2-nx/releases/tag/v1.1.0) |
 | [inFAMOUS Second Son (inFAMOUS Second Son - PC Port)](https://github.com/Castlesea/infamous-second-son-pc-port) ⚠️ | PS4 | 3.9 | 207 | 2026-12-06 |  | [release](https://github.com/Castlesea/infamous-second-son-pc-port/releases/tag/v0.3.1) |
 | [Jet Grind Radio (PSP)](https://github.com/beckerd/psp_jgr_portable) | Dreamcast | 3.9 | 48 | 2026-12-08 |  | [release](https://github.com/beckerd/psp_jgr_portable/releases/tag/1.1.0) |
 | [No One Lives Forever 2 (nolf2src)](https://github.com/nolffan/nolf2src) | PC | 3.9 | 57 | 2026-12-22 |  |  |
 | [Raptor: Call of the Shadows (skynettx raptor)](https://github.com/skynettx/raptor) | DOS | 3.9 | 147 | 2026-09-28 |  | [release](https://github.com/skynettx/raptor/releases/tag/v0.8.2) |
 | [Sakura Wars](https://github.com/HekamiAeon/Sakura-Wars-PS4RT) | PS4 | 3.9 | 52 | 2026-11-27 |  | [release](https://github.com/HekamiAeon/Sakura-Wars-PS4RT/releases/tag/v1.2) |
-| [Scud Race](https://github.com/wanszai/Scud-Race) ⚠️ | Arcade | 3.9 | 236 | 2026-11-01 |  | [release](https://github.com/wanszai/Scud-Race/releases/tag/0.0.17) |
+| [Scud Race](https://github.com/wanszai/Scud-Race) ⚠️ | Arcade | 3.9 | 238 | 2026-11-01 |  | [release](https://github.com/wanszai/Scud-Race/releases/tag/0.0.17) |
 | [Star Fox (starwing-3ds)](https://github.com/EstebanPdN/starwing-3ds) | SNES | 3.9 | 33 | 2026-11-25 |  | [release](https://github.com/EstebanPdN/starwing-3ds/releases/tag/v2.0) |
 | [Star Ocean: Integrity and Faithlessness](https://github.com/HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT) | PS4 | 3.9 | 34 | 2026-11-27 |  | [release](https://github.com/HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT/releases/tag/v1.3) |
-| [Super Mario Odyssey (SMO Android Port)](https://github.com/Deez-coder/SMO-android-port) | Switch | 3.9 | 120 | 2026-11-26 |  | [release](https://github.com/Deez-coder/SMO-android-port/releases/tag/b0.6) |
-| [Super Smash Bros. Melee (Melee-PS3)](https://github.com/Mayo1970/melee-ps3) | GameCube | 3.9 | 35 | 2026-11-07 |  | [release](https://github.com/Mayo1970/melee-ps3/releases/tag/1.0.3) |
-| [The Legend of Zelda: Twilight Princess (DuskOnVita)](https://github.com/NathanKneT/DuskOnVita) | GameCube | 3.9 | 36 | 2026-12-15 |  | [release](https://github.com/NathanKneT/DuskOnVita/releases/tag/v0.9.2) |
+| [Super Mario Odyssey (SMO Android Port)](https://github.com/Deez-coder/SMO-android-port) | Switch | 3.9 | 119 | 2026-11-26 |  | [release](https://github.com/Deez-coder/SMO-android-port/releases/tag/b0.6) |
+| [Super Smash Bros. Melee (Melee-PS3)](https://github.com/Mayo1970/melee-ps3) | GameCube | 3.9 | 36 | 2026-11-07 |  | [release](https://github.com/Mayo1970/melee-ps3/releases/tag/1.0.3) |
+| [The Legend of Zelda: Twilight Princess (DuskOnVita)](https://github.com/NathanKneT/DuskOnVita) | GameCube | 3.9 | 36 | 2026-12-23 |  | [release](https://github.com/NathanKneT/DuskOnVita/releases/tag/v0.9.5) |
 | [Vagrant Story (VS-NativePort)](https://github.com/JEschete/VS-NativePort) | PS1 | 3.9 | 116 | 2026-12-21 |  | [release](https://github.com/JEschete/VS-NativePort/releases/tag/0.0.11) |
 | [DXX-Rebirth](https://github.com/dxx-rebirth/dxx-rebirth) ⚠️ | DOS | 3.8 | 652 | 2026-12-14 |  |  |
-| [50 Cent: Bulletproof (50 Cent: Bulletproof PC Port)](https://github.com/Atecep/50Cent-Bulletproof-PC-Port) ⚠️ | og xbox | 3.8 | 20 | 2026-12-06 |  | [release](https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/tag/v0.8.5) |
+| [50 Cent: Bulletproof (50 Cent: Bulletproof PC Port)](https://github.com/Atecep/50Cent-Bulletproof-PC-Port) ⚠️ | og xbox | 3.8 | 21 | 2026-12-06 |  | [release](https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/tag/v0.8.5) |
 | [Ace Combat 04: Shattered Skies (Ace Combat 04: Shattered Skies - PC Port)](https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port) ⚠️ | PS2 | 3.8 | 20 | 2026-12-17 |  | [release](https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port/releases/tag/v2.2.5-beta) |
 | [Apocalypse (Project Repocalypse)](https://github.com/MustafaSamer93/Apocalypse-PC-Native-Port) ⚠️ | PS1 | 3.8 | 25 | 2026-11-18 |  | [release](https://github.com/MustafaSamer93/Apocalypse-PC-Native-Port/releases/tag/v1.1) |
 | [Aquaria (Aquaria OSE)](https://github.com/AquariaOSE/Aquaria) | PC | 3.8 | 333 | 2026-11-15 |  | [release](https://github.com/AquariaOSE/Aquaria/releases/tag/OSE-v1.002) |
 | [BattleTanx: Global Assault (Native PC Port)](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PC-Port) ⚠️ | N64 | 3.8 | 23 | 2026-10-15 |  | [release](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PC-Port/releases/tag/v0.2.5) |
 | [Brave Fencer Musashi (brave-fencer-musashi-decomp-port)](https://github.com/Blizz127/Brave-Fencer-Musashi-decomp-port) ⚠️ | PS1 | 3.8 | 18 | 2026-11-29 |  | [release](https://github.com/Blizz127/Brave-Fencer-Musashi-decomp-port/releases/tag/bfm-desktop-524cecda1) |
+| [ClayFighter 64](https://github.com/djultra64/ClayFighter64) ⚠️ | N64 | 3.8 | 14 | 2026-12-24 |  | [release](https://github.com/djultra64/ClayFighter64/releases/tag/v2.2.1) |
 | [Command & Conquer (Tiberian Dawn for Android and Meta Quest)](https://github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest) | DOS | 3.8 | 11 | 2026-09-12 |  | [release](https://github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest/releases/tag/v0.2.3-preview.20) |
 | [Crash Team Racing (CTR-PC-Port)](https://github.com/NyperYuhgard/CTR-PC-Port) | PS1 | 3.8 | 16 | 2026-08-03 |  |  |
 | [Eternal Poison (eppc - Eternal Poison PC)](https://github.com/marlonmikami/eppc) ⚠️ | PS2 | 3.8 | 21 | 2026-12-21 |  |  |
@@ -2256,7 +2257,7 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Golden Sun: Dark Dawn (Bright Dawn)](https://github.com/BoneyKK/Bright-Dawn) ⚠️ | DS | 3.8 | 21 | 2026-12-11 |  |  |
 | [Heavy Metal: F.A.K.K. 2 (Heavy Metal: F.A.K.K. 2 - Rust Port)](https://github.com/retro-gaming-tools/hmf2-rust) ⚠️ | PC | 3.8 | 17 | 2026-12-16 |  |  |
 | [Heroes of Might and Magic V (HommaRe)](https://github.com/livmaster-dev/HommaRe-public) ⚠️ | PC | 3.8 | 22 | 2026-11-19 |  | [release](https://github.com/livmaster-dev/HommaRe-public/releases/tag/v0.1-playable-457) |
-| [Initial D Street Stage (Initial D Street Stage PSP PC)](https://github.com/cassnadra/initialdpsponpc) ⚠️ | PSP | 3.8 | 12 | 2026-12-23 |  | [release](https://github.com/cassnadra/initialdpsponpc/releases/tag/v0.99.0) |
+| [Initial D Street Stage (Initial D Street Stage PSP PC)](https://github.com/cassnadra/initialdpsponpc) ⚠️ | PSP | 3.8 | 12 | 2026-12-24 |  | [release](https://github.com/cassnadra/initialdpsponpc/releases/tag/v0.99.0) |
 | [Jedi Knight II: Jedi Outcast (JK2MV)](https://github.com/mvdevs/jk2mv) | PC | 3.8 | 145 | 2025-06-13 |  | [release](https://github.com/mvdevs/jk2mv/releases/tag/1.4.1) |
 | [Mario Kart Wii - Service Pack (mkw-sp)](https://github.com/mkw-sp/mkw-sp) | Wii | 3.8 | 107 | 2025-12-11 |  | [release](https://github.com/mkw-sp/mkw-sp/releases/tag/v0.1.12) |
 | [Monster Hunter Freedom Unite (Freedom Unbound)](https://github.com/Dudux42/FreedomUnbound) ⚠️ | PSP | 3.8 | 28 | 2026-12-23 |  | [release](https://github.com/Dudux42/FreedomUnbound/releases/tag/v0.1.8-alpha) |
@@ -2267,6 +2268,7 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Quake (DarkPlaces)](https://github.com/DarkPlacesEngine/DarkPlaces) | DOS | 3.8 | 464 | 2026-11-05 |  | [release](https://github.com/DarkPlacesEngine/DarkPlaces/releases/tag/v20140513) |
 | [Quake (FTEQW)](https://github.com/fte-team/fteqw) | PC | 3.8 | 378 | 2026-11-02 |  | [release](https://github.com/fte-team/fteqw/releases/tag/2025-09-27) |
 | [Race into Space](https://github.com/raceintospace/raceintospace) | DOS | 3.8 | 239 | 2026-12-08 |  | [release](https://github.com/raceintospace/raceintospace/releases/tag/v2.0.0) |
+| [Skate 3 (Skate3-Port)](https://github.com/darchap/Skate3-Port) | Xbox 360 | 3.8 | 19 | 2026-09-22 |  | [release](https://github.com/darchap/Skate3-Port/releases/tag/v1.3.3) |
 | [Speed-Academy](https://github.com/kugelrund/Speed-Academy) | PC | 3.8 | 23 | 2026-07-26 |  | [release](https://github.com/kugelrund/Speed-Academy/releases/tag/v1.10) |
 | [Speed-Outcast](https://github.com/kugelrund/Speed-Outcast) | PC | 3.8 | 19 | 2026-06-02 |  | [release](https://github.com/kugelrund/Speed-Outcast/releases/tag/v1.3-1) |
 | [Star Trek: Voyager - Elite Force (Star Trek: Voyager - Elite Force Holomatch)](https://github.com/imjustadudegamer/VoyagerHM-Android) | PC | 3.8 | 12 | 2026-07-11 |  | [release](https://github.com/imjustadudegamer/VoyagerHM-Android/releases/tag/v0.9.8) |
@@ -2286,15 +2288,14 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [F-Zero X (f0x)](https://github.com/chrissotraidis/f0x) | N64 | 3.7 | 12 | 2026-12-02 |  | [release](https://github.com/chrissotraidis/f0x/releases/tag/v0.1.3) |
 | [Forza Motorsport 3 (hl360-forza3)](https://github.com/0herculabs/hl360-forza3) ⚠️ | Xbox 360 | 3.7 | 125 | 2026-10-17 |  | [release](https://github.com/0herculabs/hl360-forza3/releases/tag/0.1.3) |
 | [Gears of War 3 (Gears of War 3 PC port)](https://github.com/KiltedKernel/COGBox-trilogy) | Xbox 360 | 3.7 | 26 | 2026-11-11 |  | [release](https://github.com/KiltedKernel/COGBox-trilogy/releases/tag/v0.2.1) |
-| [God of War: Sons of Sparta (God of War: Sons of Sparta PC Port)](https://github.com/saulob/god-of-war-sons-of-sparta-pc) ⚠️ | PS4 | 3.7 | 130 | 2026-12-10 |  | [release](https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/tag/v0.2.0) |
+| [God of War: Sons of Sparta (God of War: Sons of Sparta PC Port)](https://github.com/saulob/god-of-war-sons-of-sparta-pc) ⚠️ | PS4 | 3.7 | 132 | 2026-12-10 |  | [release](https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/tag/v0.2.0) |
 | [Grand Theft Auto Advanced](https://github.com/AnriTool/AdvanceLiberty-Enhanced) | GBA | 3.7 | 4 | 2026-11-11 |  | [release](https://github.com/AnriTool/AdvanceLiberty-Enhanced/releases/tag/v0.1.4) |
 | [Hollow Knight (HK: Dual Souls)](https://github.com/igawa6/dualsouls) | PC | 3.7 | 80 | 2026-08-23 |  | [release](https://github.com/igawa6/dualsouls/releases/tag/1.0.3) |
 | [Hydro Thunder / Offroad Thunder / Arctic Thunder (VCThunder)](https://github.com/mourix/VCThunder) ⚠️ | Arcade | 3.7 | 82 | 2026-11-17 |  | [release](https://github.com/mourix/VCThunder/releases/tag/v0.5) |
-| [Medal of Honor: European Assault (Medal of Honor: European Assault — PC Port)](https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port) ⚠️ | og xbox | 3.7 | 36 | 2026-11-20 |  | [release](https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port/releases/tag/v0.9.3-beta) · [reddit](https://www.reddit.com/r/decomps/comments/1xegdei/ "u/No-King1197 · 70 upvotes · 26 comments") |
 | [Metroid Prime (Prime-X)](https://github.com/TechProGabe/Prime-X) | GameCube | 3.7 | 12 | 2026-11-03 |  | [release](https://github.com/TechProGabe/Prime-X/releases/tag/v1.0-beta4) |
 | [Minecraft Classic (MinecraftC)](https://github.com/johnpayne-dev/MinecraftC) | PC | 3.7 | 348 | 2025-06-23 |  | [release](https://github.com/johnpayne-dev/MinecraftC/releases/tag/v1.2) |
 | [Naruto: Rise of a Ninja (Port Nativo)](https://github.com/Masterllgod/naruto-rise-of-a-ninja-port-nativo) ⚠️ | Xbox 360 | 3.7 | 39 | 2026-10-14 |  | [release](https://github.com/Masterllgod/naruto-rise-of-a-ninja-port-nativo/releases/tag/v0.2) |
-| [Panzer Dragoon Saga (Lagi)](https://github.com/noradninja/Lagi) | Saturn | 3.7 | 10 | 2026-12-21 |  |  |
+| [Panzer Dragoon Saga (Lagi)](https://github.com/noradninja/Lagi) | Saturn | 3.7 | 10 | 2026-12-23 |  |  |
 | [Paper Mario (PaperBoat Android Port)](https://github.com/JayElDragon/Paper-Boat-Android-Port) | N64 | 3.7 | 29 | 2026-12-12 |  | [release](https://github.com/JayElDragon/Paper-Boat-Android-Port/releases/tag/V1.2) |
 | [Rayman Revolution (Rayman Re-Revolution)](https://github.com/got4n/rayman2-revolution-pc) | PS2 | 3.7 | 22 | 2026-12-10 |  | [release](https://github.com/got4n/rayman2-revolution-pc/releases/tag/1.1.0) |
 | [Silent Hill (SH-3DS)](https://github.com/platonovns/sh-3ds) | PS1 | 3.7 | 24 | 2026-12-16 |  | [release](https://github.com/platonovns/sh-3ds/releases/tag/sh-3ds-v0.9.5.1) |
@@ -2302,16 +2303,16 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Spyro: A Hero's Tail (Spyro: A Hero's Tail PC port)](https://github.com/Starkka15/spyro-aht-pc) | GameCube | 3.7 | 23 | 2026-12-02 |  | [release](https://github.com/Starkka15/spyro-aht-pc/releases/tag/v1.1.1) |
 | [Star Fox 64 (StarshipPad)](https://github.com/chrissotraidis/starshippad) | N64 | 3.7 | 20 | 2026-12-02 |  | [release](https://github.com/chrissotraidis/starshippad/releases/tag/v0.2.3) |
 | [Stuntman (Stuntman PC)](https://github.com/LAB0ULANGE/stuntman-pc) ⚠️ | PS2 | 3.7 | 37 | 2026-11-07 |  |  |
-| [Super Smash Bros. Melee (melee360, Xbox 360)](https://github.com/codepdbh/melee360) | GameCube | 3.7 | 13 | 2026-11-25 |  |  |
+| [Super Smash Bros. Melee (melee360, Xbox 360)](https://github.com/codepdbh/melee360) | GameCube | 3.7 | 14 | 2026-11-25 |  |  |
 | [The Beatles: Rock Band (The Beatles: Rock Band for PC)](https://github.com/mercurialw0rld/thebeatlesrockband-pcport) | Xbox 360 | 3.7 | 28 | 2026-11-10 |  | [release](https://github.com/mercurialw0rld/thebeatlesrockband-pcport/releases/tag/v0.7.3) |
 | [The Last of Us](https://github.com/HayatoG/tlou_pc) | PS4 | 3.7 | 16 | 2026-10-17 |  | [release](https://github.com/HayatoG/tlou_pc/releases/tag/v2026.10.17-a8dd0b8) |
-| [The Order: 1886](https://github.com/quinaaa/Order1886-PC) | PS4 | 3.7 | 12 | 2026-10-29 |  | [release](https://github.com/quinaaa/Order1886-PC/releases/tag/v0.2.2) |
+| [The Order: 1886](https://github.com/quinaaa/Order1886-PC) | PS4 | 3.7 | 11 | 2026-10-29 |  | [release](https://github.com/quinaaa/Order1886-PC/releases/tag/v0.2.2) |
 | [Valkyria Revolution](https://github.com/HekamiAeon/valkyria-revolution-ps4rt) | PS4 | 3.7 | 18 | 2026-11-27 |  | [release](https://github.com/HekamiAeon/valkyria-revolution-ps4rt/releases/tag/v1.3) |
 | [Area 51 (Area 51 (Source Restoration))](https://github.com/ProjectDreamland/area51) | PC | 3.6 | 586 | 2025-08-02 |  | [release](https://github.com/ProjectDreamland/area51/releases/tag/2005-03-31) |
 | [Abuse (Abuse (SDL2))](https://github.com/Xenoveritas/abuse) | PC | 3.5 | 172 | 2026-10-28 |  | [release](https://github.com/Xenoveritas/abuse/releases/tag/v0.9.1) |
 | [Call of Duty: Finest Hour (Finest Hour Remastered)](https://github.com/crazyriddler/FinestHourRemastered) ⚠️ | og xbox | 3.5 | 216 | 2026-11-23 |  | [release](https://github.com/crazyriddler/FinestHourRemastered/releases/tag/update) |
 | [EA Sports UFC 4 (UFC4-PC-Port)](https://github.com/schans-arg/UFC4-PC-Port) | PS4 | 3.5 | 38 | 2026-10-17 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xdou3d/ "u/gamer7799 · 16 upvotes · 7 comments") |
-| [Grand Theft Auto IV (reliberty)](https://github.com/azhvibes/reliberty) | Xbox 360 | 3.5 | 57 | 2026-12-21 |  | [release](https://github.com/azhvibes/reliberty/releases/tag/v0.10.0) |
+| [Grand Theft Auto IV (reliberty)](https://github.com/azhvibes/reliberty) | Xbox 360 | 3.5 | 59 | 2026-12-21 |  | [release](https://github.com/azhvibes/reliberty/releases/tag/v0.10.0) |
 | [Liero](https://github.com/gliptic/liero) | PC | 3.5 | 291 | 2026-06-23 |  | [release](https://github.com/gliptic/liero/releases/tag/v1.36) |
 | [Mario Kart 64 (3DS Port Complete)](https://github.com/Epic0522/MarioKart64-3DSPort-Complete) | N64 | 3.5 | 33 | 2026-10-07 |  | [release](https://github.com/Epic0522/MarioKart64-3DSPort-Complete/releases/tag/1.0) |
 | [Mario Party 4 (Party Board)](https://github.com/mariopartyrd/partyboard) | GameCube | 3.5 | 63 | 2026-10-27 |  |  |
@@ -2328,21 +2329,20 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Wolfenstein 3D (Intenseflow)](https://github.com/fabiangreffrath/intenseflow) | PC | 3.5 | 47 | 2026-12-21 |  | [release](https://github.com/fabiangreffrath/intenseflow/releases/tag/20261214) |
 | [007: Nightfire (Nightfire — native PC port)](https://github.com/Jeffsteelflex/nightfire-port) ⚠️ | PS2 | 3.5 | 17 | 2026-11-01 |  | [release](https://github.com/Jeffsteelflex/nightfire-port/releases/tag/v0.5) |
 | [Carmageddon (Carmageddon Android Port)](https://github.com/armac911/Carmageddon-Android-Port) ⚠️ | Mobile | 3.5 | 13 | 2026-11-27 |  |  |
-| [ClayFighter 64](https://github.com/djultra64/ClayFighter64) ⚠️ | N64 | 3.5 | 14 | 2026-10-27 |  | [release](https://github.com/djultra64/ClayFighter64/releases/tag/v2.1.1) |
 | [Diablo III (Souls-of-the-Reaper)](https://github.com/Boron853/Souls-of-the-Reaper) ⚠️ | PC | 3.5 | 75 | 2026-07-25 |  | [release](https://github.com/Boron853/Souls-of-the-Reaper/releases/tag/beta-1.3) |
 | [Pokémon Platinum](https://github.com/xgcModding/platinum) ⚠️ | DS | 3.5 | 28 | 2026-10-27 |  | [release](https://github.com/xgcModding/platinum/releases/tag/0.3) |
-| [SunDog: Frozen Legacy](https://github.com/laanwj/sundog) | Atari ST | 3.5 | 101 | 2025-11-18 |  | [release](https://github.com/laanwj/sundog/releases/tag/v0.4.0) |
+| [SunDog: Frozen Legacy](https://github.com/laanwj/sundog) | Atari ST | 3.5 | 102 | 2025-11-18 |  | [release](https://github.com/laanwj/sundog/releases/tag/v0.4.0) |
 | [System Shock for Android (system-shock-android)](https://github.com/raposomiguel50/system-shock-android) ⚠️ | PC | 3.5 | 30 | 2026-09-08 |  | [release](https://github.com/raposomiguel50/system-shock-android/releases/tag/v1.0.0) |
-| [Command & Conquer: Red Alert (ra-port)](https://github.com/dk8827/ra-port) | DOS | 3.4 | 256 | 2026-10-31 |  |  |
+| [Command & Conquer: Red Alert (ra-port)](https://github.com/dk8827/ra-port) | DOS | 3.4 | 257 | 2026-10-31 |  |  |
 | [Doom (DOOM 32X: Resurrection)](https://github.com/viciious/d32xr) | DOS | 3.4 | 225 | 2026-12-22 |  |  |
 | [Mario Kart 8 Deluxe (mush8, iOS/macOS)](https://github.com/c22dev/mush8) | Switch | 3.4 | 750 | 2026-11-17 |  |  |
-| [Meridian 59](https://github.com/Meridian59/Meridian59) | PC | 3.4 | 527 | 2026-12-22 |  |  |
+| [Meridian 59](https://github.com/Meridian59/Meridian59) | PC | 3.4 | 527 | 2026-12-23 |  |  |
 | [Quake (quakespasm)](https://github.com/sezero/quakespasm) | DOS | 3.4 | 420 | 2026-12-22 |  |  |
-| [Silent Hill (SilentEngine)](https://github.com/Sezzary/SilentEngine) | PS1 | 3.4 | 236 | 2026-11-15 |  |  |
-| [13 Sentinels: Aegis Rim (13 Sentinels: Aegis Rim - PC Port)](https://github.com/saulob/13-sentinels-aegis-rim-pc) ⚠️ | PS4 | 3.4 | 184 | 2026-11-09 |  | [release](https://github.com/saulob/13-sentinels-aegis-rim-pc/releases/tag/v0.1.0) |
+| [Silent Hill (SilentEngine)](https://github.com/Sezzary/SilentEngine) | PS1 | 3.4 | 238 | 2026-11-15 |  |  |
+| [13 Sentinels: Aegis Rim (13 Sentinels: Aegis Rim - PC Port)](https://github.com/saulob/13-sentinels-aegis-rim-pc) ⚠️ | PS4 | 3.4 | 185 | 2026-11-09 |  | [release](https://github.com/saulob/13-sentinels-aegis-rim-pc/releases/tag/v0.1.0) |
 | [Anodyne ( AnodyneFNA)](https://github.com/PixieCatSupreme/AnodyneSharp) | PC | 3.4 | 56 | 2026-02-04 |  |  |
 | [Black (Black (Xbox, 2006) — Native Linux Port)](https://github.com/Katon17/black-linux) | og xbox | 3.4 | 14 | 2026-12-16 |  | [release](https://github.com/Katon17/black-linux/releases/tag/v0.1.3) |
-| [Call to Power II (civctp2)](https://github.com/civctp2/civctp2) ⚠️ | PC | 3.4 | 120 | 2026-12-22 |  | [release](https://github.com/civctp2/civctp2/releases/tag/Apolyton-Edition-2025-01-20) |
+| [Call to Power II (civctp2)](https://github.com/civctp2/civctp2) ⚠️ | PC | 3.4 | 121 | 2026-12-22 |  | [release](https://github.com/civctp2/civctp2/releases/tag/Apolyton-Edition-2025-01-20) |
 | [Daikatana (Daikatana Restoration Project)](https://github.com/atsb/daikatana-restoration-project) | PC | 3.4 | 28 | 2026-12-11 |  | [release](https://github.com/atsb/daikatana-restoration-project/releases/tag/1.4) |
 | [Gravity Rush Remastered](https://github.com/rodrigojacarei/grr_pc) | PS4 | 3.4 | 15 | 2026-10-30 |  | [release](https://github.com/rodrigojacarei/grr_pc/releases/tag/v2026.10.30-1856116) |
 | [Gravity Rush Remastered / Gravity Rush 2](https://github.com/Prathewsh/gravityrush_pc) | PS4 | 3.4 | 16 | 2026-12-22 |  | [release](https://github.com/Prathewsh/gravityrush_pc/releases/tag/v0.1.0) |
@@ -2379,15 +2379,15 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Bugdom 2](https://github.com/jorio/Bugdom2) | PC | 3.1 | 76 | 2025-03-08 |  | [release](https://github.com/jorio/Bugdom2/releases/tag/v4.0.0) |
 | [Gran Turismo 2 (GT2 Multiplayer)](https://github.com/ianitsky/gt2-multiplayer) ⚠️ | PS1 | 3.1 | 34 | 2026-09-13 |  | [release](https://github.com/ianitsky/gt2-multiplayer/releases/tag/1.0.1) |
 | [Otto Matic](https://github.com/jorio/OttoMatic) | Mac | 3.1 | 187 | 2025-09-28 |  | [release](https://github.com/jorio/OttoMatic/releases/tag/4.0.1) |
-| [Snatcher](https://github.com/bgyss/snatcher-port) ⚠️ | Sega CD | 3.1 | 22 | 2026-10-17 |  |  |
+| [Snatcher](https://github.com/bgyss/snatcher-port) ⚠️ | Sega CD | 3.1 | 22 | 2026-12-24 |  |  |
 | [Sonic the Hedgehog (s1-port)](https://github.com/foreverWIP/s1-port) | Genesis | 3.1 | 37 | 2025-06-23 |  |  |
 | [Theme Hospital (CorsixTH for Android)](https://github.com/alanwoolley/CorsixTH-Android) | Mobile | 3.1 | 119 | 2025-01-01 |  |  |
 | [SimCity (micropolisJS)](https://github.com/graememcc/micropolisJS) | Mac | 3.0 | 743 | 2025-07-13 |  |  |
-| [Duke Nukem 3D (JFDuke3D)](https://github.com/jonof/jfduke3d) | DOS | 3.0 | 145 | 2026-12-07 |  |  |
+| [Duke Nukem 3D (JFDuke3D)](https://github.com/jonof/jfduke3d) | DOS | 3.0 | 146 | 2026-12-07 |  |  |
 | [Half-Life (webXash))](https://github.com/x8BitRain/webXash) | PC | 3.0 | 188 | 2026-12-15 |  |  |
 | [Hexen II (uHexen2 (Hammer of Thyrion))](https://github.com/sezero/uhexen2) | PC | 3.0 | 120 | 2026-12-21 |  |  |
 | [jfsw](https://github.com/jonof/jfsw) | DOS | 3.0 | 104 | 2026-12-07 |  |  |
-| [Sensible World of Soccer 96/97 (OpenSWOS)](https://github.com/benbaker76/OpenSWOS) | Amiga | 3.0 | 107 | 2026-12-22 |  |  |
+| [Sensible World of Soccer 96/97 (OpenSWOS)](https://github.com/benbaker76/OpenSWOS) | Amiga | 3.0 | 108 | 2026-12-23 |  |  |
 | [Super Smash Bros. Melee (OpenSmash (Melee engine: opensmash-melee-pc))](https://github.com/turtlesoupy/opensmash) | GameCube | 3.0 | 167 | 2026-10-30 |  |  |
 | [Driver: You Are the Wheelman](https://github.com/CipherForgex/Native-Windows-x64-port-DRIVER/tree/main/Driver%20Windows) | PS1 | 2.9 | 1 | 2026-12-01 |  |  |
 | [Plants vs. Zombies (PlantsVsZombies.NET)](https://github.com/Mewnojs/PlantsVsZombies.NET) | Mobile | 2.8 | 162 | 2026-03-15 |  |  |
@@ -2400,7 +2400,7 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [God of War II (God of War II: native PC port)](https://github.com/cxldsakeb/GoW2-nativo-PS2) | PS2 | 2.6 | 47 | 2026-10-28 |  |  |
 | [jftekwar](https://github.com/jonof/jftekwar) | DOS | 2.6 | 30 | 2026-12-07 |  |  |
 | [jfwhaven](https://github.com/jonof/jfwhaven) | DOS | 2.6 | 32 | 2026-12-07 |  |  |
-| [Mario Kart World (kartnative)](https://github.com/pahorema/kartnative) | switch2 | 2.6 | 75 | 2026-11-02 |  |  |
+| [Mario Kart World (kartnative)](https://github.com/pahorema/kartnative) | switch2 | 2.6 | 74 | 2026-11-02 |  |  |
 | [Marvel vs. Capcom 2](https://github.com/g-guthrie/mvc2-port-and-decomp) | PS2 | 2.6 | 31 | 2026-11-13 |  |  |
 | [Monster Hunter 3 Ultimate](https://github.com/glinesbdev/mh3u-port) | Wii U | 2.6 | 34 | 2026-11-11 |  |  |
 | [Quake II Mission Pack: Ground Zero (Ground Zero for Yamagi Quake II)](https://github.com/yquake2/rogue) | PC | 2.6 | 53 | 2026-12-18 |  |  |
@@ -2408,11 +2408,11 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Quake II: Zaero (Zaero for Yamagi Quake II)](https://github.com/yquake2/zaero) | PC | 2.6 | 30 | 2026-11-11 |  |  |
 | [Rayman (Rayverse)](https://github.com/Falcury/rayverse) | Atari Jaguar | 2.6 | 42 | 2026-11-29 |  |  |
 | [Super Mario Galaxy (PS2 fan port)](https://github.com/danielnuld/smg-ps2) | Wii | 2.6 | 39 | 2026-12-09 |  |  |
-| [Super Smash Bros. Ultimate (SSBU (PS4 port of WindowSmash))](https://github.com/iHaiDeeZ/SSBU) | Switch | 2.6 | 53 | 2026-10-29 |  |  |
+| [Super Smash Bros. Ultimate (SSBU (PS4 port of WindowSmash))](https://github.com/iHaiDeeZ/SSBU) | Switch | 2.6 | 54 | 2026-10-29 |  |  |
 | [Tyrquake](https://github.com/libretro/tyrquake) | DOS | 2.6 | 51 | 2026-12-23 |  |  |
 | [Wolfenstein 3D (Iron Wolf)](https://github.com/Ragnaroek/iron-wolf) | DOS | 2.6 | 88 | 2026-12-04 |  |  |
 | [Animal Crossing (forest (ACreTeam official PC port))](https://github.com/ACreTeam/forest) | GameCube | 2.4 | 89 | 2026-04-15 |  |  |
-| [Animal Forest (animal_forest_psp)](https://github.com/bruder-grimm/animal_forest_psp) | N64 | 2.4 | 15 | 2026-10-24 |  |  |
+| [Animal Forest (animal_forest_psp)](https://github.com/bruder-grimm/animal_forest_psp) | N64 | 2.4 | 16 | 2026-10-24 |  |  |
 | [Command & Conquer: Generals Zero Hour (NewShoes)](https://github.com/Agusx1211/NewShoes) | PC | 2.4 | 28 | 2026-12-20 |  |  |
 | [Deadpool (deadpool-nx)](https://github.com/panalexeu/deadpool-nx) | Xbox 360 | 2.4 | 10 | 2026-11-17 |  |  |
 | [Doom (Silent Space Marine)](https://github.com/GMH-Code/Dwasm) | DOS | 2.4 | 45 | 2026-04-14 |  |  |
@@ -2435,6 +2435,7 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Super Smash Bros. (ssb64-dc)](https://github.com/beigeceleron/ssb64-dc) | N64 | 2.4 | 17 | 2026-10-10 |  |  |
 | [The Legend of Zelda: Tears of the Kingdom (T5eng)](https://github.com/T5eng/nxnative_totk) | Switch | 2.4 | 21 | 2026-10-19 |  |  |
 | [Tomodachi Life: Living the Dream](https://github.com/kuosuko/tomodachi-native) | Switch | 2.4 | 12 | 2026-10-18 |  |  |
+| [Twisted Metal (twisted-metal-2012-ps3-native-port)](https://github.com/franklincg/twisted-metal-2012-ps3-native-port) | PS3 | 2.4 | 30 | 2026-09-15 |  |  |
 | [Virtua Tennis 3 (Virtua Tennis 3 Port)](https://github.com/hjcoggan/vt3-port) | PC | 2.4 | 10 | 2026-11-22 |  |  |
 | [Xevious (xevious (arcade -> 68k transcode))](https://github.com/jotd666/xevious) | Arcade | 2.4 | 13 | 2026-11-04 |  |  |
 | [Animal Crossing (Animal Crossing PC Port - Deluxe Edition)](https://github.com/imcynic/ACGC-Deluxe-PC-Port) | GameCube | 2.2 | 25 | 2026-03-25 |  |  |
@@ -2447,7 +2448,6 @@ Native PC/handheld ports built on top of a decompilation or released source code
 | [Super Mario 64 (libsm64-rust)](https://github.com/nickmass/libsm64-rust) | N64 | 2.2 | 45 | 2025-11-16 |  |  |
 | [Super Metroid (sm-3ds)](https://github.com/CharlesAverill/sm-3ds) | SNES | 2.2 | 13 | 2026-01-14 |  |  |
 | [The Legend of Zelda: Twilight Princess (tp-port (mbayonal))](https://github.com/mbayonal/tp-port) | GameCube | 2.2 | 17 | 2026-01-21 |  |  |
-| [Twisted Metal (twisted-metal-2012-ps3-native-port)](https://github.com/franklincg/twisted-metal-2012-ps3-native-port) | PS3 | 2.2 | 29 | 2026-09-15 |  |  |
 | [Duke Nukem: Zero Hour (DukeNukemZeroHourPort (Gillou68310))](https://github.com/Gillou68310/DukeNukemZeroHourPort) | N64 | 2.0 | 12 | 2025-11-06 |  |  |
 | [Salamander (lifeforce-snes)](https://github.com/rumbleminze/lifeforce-snes) | Arcade | 2.0 | 25 | 2025-06-22 |  |  |
 | [SkyRoads (skyroads-port (1:1 C11))](https://github.com/ammaarreshi/skyroads-port) ⚠️ | DOS | 2.0 | 27 | 2026-06-11 |  |  |
@@ -2463,21 +2463,21 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 
 | Game | Platform | Score | ⭐ | Last commit | Progress | Links |
 |---|---|---|---|---|---|---|
-| [Plants vs. Zombies (PvZ-Portable)](https://github.com/wszqkzqk/PvZ-Portable) | PC | 4.8 | 1.0k | 2026-12-21 |  | [play](https://wszqkzqk.github.io/PvZ-Portable/pvz-portable.html) · [release](https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.3.2) |
-| [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) | PC | 4.8 | 13.7k | 2026-12-23 |  | [release](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/0.I-1) |
-| [Diablo](https://github.com/diasurgical/devilution) | PC | 4.8 | 9.0k | 2026-12-23 |  |  |
+| [Plants vs. Zombies (PvZ-Portable)](https://github.com/wszqkzqk/PvZ-Portable) | PC | 4.8 | 1.1k | 2026-12-24 |  | [play](https://wszqkzqk.github.io/PvZ-Portable/pvz-portable.html) · [release](https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.3.3) |
+| [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) | PC | 4.8 | 13.7k | 2026-12-24 |  | [release](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/0.I-1) |
+| [Diablo](https://github.com/diasurgical/devilution) | PC | 4.8 | 9.0k | 2026-12-24 |  |  |
 | [OpenSC2K](https://github.com/OpenSC2K/OpenSC2K) | PC | 4.8 | 5.4k | 2026-11-19 |  | [release](https://github.com/OpenSC2K/OpenSC2K/releases/tag/v0.4.0) |
-| [Transport Tycoon Deluxe (OpenTTD)](https://github.com/OpenTTD/OpenTTD) | PC | 4.8 | 8.6k | 2026-12-22 |  | [release](https://github.com/OpenTTD/OpenTTD/releases/tag/16.0) · [video](https://www.youtube.com/watch?v=ZBzRh6lD9J8) |
-| [Unciv](https://github.com/yairm210/Unciv) | PC | 4.8 | 11.8k | 2026-12-23 |  | [release](https://github.com/yairm210/Unciv/releases/tag/5.0.8) |
-| [OpenZ](https://github.com/playopenz/OpenZ) | PC | 4.6 | 436 | 2026-12-13 |  | [release](https://github.com/playopenz/OpenZ/releases/tag/v1.6) |
-| [World of Warcraft 1.12 (benilla)](https://github.com/benilla-dev/benilla) ⚠️ | PC | 4.6 | 1.0k | 2026-12-22 |  | [release](https://github.com/benilla-dev/benilla/releases/tag/v0.3.1) |
+| [Transport Tycoon Deluxe (OpenTTD)](https://github.com/OpenTTD/OpenTTD) | PC | 4.8 | 8.6k | 2026-12-23 |  | [release](https://github.com/OpenTTD/OpenTTD/releases/tag/16.0) · [video](https://www.youtube.com/watch?v=ZBzRh6lD9J8) |
+| [Unciv](https://github.com/yairm210/Unciv) | PC | 4.8 | 11.8k | 2026-12-24 |  | [release](https://github.com/yairm210/Unciv/releases/tag/5.0.9) |
+| [OpenZ](https://github.com/playopenz/OpenZ) | PC | 4.6 | 440 | 2026-12-24 |  | [release](https://github.com/playopenz/OpenZ/releases/tag/v1.7.1) |
+| [World of Warcraft 1.12 (benilla)](https://github.com/benilla-dev/benilla) ⚠️ | PC | 4.6 | 1.0k | 2026-12-24 |  | [release](https://github.com/benilla-dev/benilla/releases/tag/v0.3.1) |
 | [C-Dogs SDL](https://github.com/cxong/cdogs-sdl) | PC | 4.5 | 1.1k | 2026-12-05 |  | [release](https://github.com/cxong/cdogs-sdl/releases/tag/2.5.0) |
 | [Caesar III (Augustus)](https://github.com/Keriew/augustus) | PC | 4.5 | 2.2k | 2026-12-23 |  | [release](https://github.com/Keriew/augustus/releases/tag/v4.0.0) |
 | [Caesar III (Julius)](https://github.com/bvschaik/julius) | PC | 4.5 | 3.5k | 2026-12-21 |  | [release](https://github.com/bvschaik/julius/releases/tag/v1.8.0) · [video](https://www.youtube.com/watch?v=OXONBt5U-U0) |
 | [Cave Story (doukutsu-rs)](https://github.com/doukutsu-rs/doukutsu-rs) | PC | 4.5 | 1.3k | 2026-12-23 |  | [release](https://github.com/doukutsu-rs/doukutsu-rs/releases/tag/1.0.0) |
 | [ClassiCube](https://github.com/ClassiCube/ClassiCube) | PC | 4.5 | 2.1k | 2026-12-22 |  | [release](https://github.com/ClassiCube/ClassiCube/releases/tag/1.4.0) |
 | [Collapse (Collapse Launcher)](https://github.com/CollapseLauncher/Collapse) | PC | 4.5 | 1.8k | 2026-12-20 |  | [release](https://github.com/CollapseLauncher/Collapse/releases/tag/CL-v1.84.11) |
-| [Cubyz](https://github.com/PixelGuys/Cubyz) | PC | 4.5 | 3.8k | 2026-12-21 |  | [release](https://github.com/PixelGuys/Cubyz/releases/tag/0.5.0) |
+| [Cubyz](https://github.com/PixelGuys/Cubyz) | PC | 4.5 | 3.8k | 2026-12-23 |  | [release](https://github.com/PixelGuys/Cubyz/releases/tag/0.5.0) |
 | [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity) | PC | 4.5 | 3.6k | 2026-12-19 |  | [release](https://github.com/Interkarma/daggerfall-unity/releases/tag/v1.1.1-cve-2025) |
 | [dhewm3](https://github.com/dhewm/dhewm3) | PC | 4.5 | 2.2k | 2026-11-09 |  | [release](https://github.com/dhewm/dhewm3/releases/tag/1.5.5) |
 | [Diablo (DevilutionX)](https://github.com/diasurgical/DevilutionX) ⚠️ | PC | 4.5 | 10.1k | 2026-12-20 |  | [release](https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5) · [video](https://www.youtube.com/watch?v=4fxOMpYWBGg) |
@@ -2485,7 +2485,7 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [fheroes2](https://github.com/ihhub/fheroes2) | PC | 4.5 | 3.8k | 2026-12-22 |  | [release](https://github.com/ihhub/fheroes2/releases/tag/1.1.18) |
 | [Flare: Empyrean Campaign](https://github.com/flareteam/flare-game) | PC | 4.5 | 1.4k | 2026-12-20 |  | [release](https://github.com/flareteam/flare-game/releases/tag/v1.15) |
 | [Freedoom](https://github.com/freedoom/freedoom) | PC | 4.5 | 1.4k | 2026-12-07 |  | [release](https://github.com/freedoom/freedoom/releases/tag/v0.13.0) |
-| [freeorion](https://github.com/freeorion/freeorion) | PC | 4.5 | 1.1k | 2026-12-22 |  | [release](https://github.com/freeorion/freeorion/releases/tag/v0.5.1.2) |
+| [freeorion](https://github.com/freeorion/freeorion) | PC | 4.5 | 1.1k | 2026-12-24 |  | [release](https://github.com/freeorion/freeorion/releases/tag/v0.5.1.2) |
 | [FreeSO](https://github.com/riperiperi/FreeSO) | PC | 4.5 | 1.0k | 2026-12-16 |  | [release](https://github.com/riperiperi/FreeSO/releases/tag/v1.0.3) |
 | [Friday Night Funkin](https://github.com/FunkinCrew/Funkin) | PC | 4.5 | 3.9k | 2026-11-02 |  | [release](https://github.com/FunkinCrew/Funkin/releases/tag/v0.8.6) |
 | [Heroes of Might and Magic III (VCMI)](https://github.com/vcmi/vcmi) ⚠️ | PC | 4.5 | 6.1k | 2026-12-23 |  | [release](https://github.com/vcmi/vcmi/releases/tag/1.7.5) · [video](https://www.youtube.com/watch?v=zxC7wLITNpg) |
@@ -2496,63 +2496,62 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [Luanti](https://github.com/luanti-org/luanti) ⚠️ | PC | 4.5 | 14.0k | 2026-12-22 |  | [release](https://github.com/luanti-org/luanti/releases/tag/5.18.1) |
 | [MacNativeGames](https://github.com/ly05010419/MacNativeGames) ⚠️ | Switch | 4.5 | 8.8k | 2026-12-23 |  | [release](https://github.com/ly05010419/MacNativeGames/releases/tag/v2026.10.25) · [reddit](https://www.reddit.com/r/decomps/comments/1xa082b/ "u/Twistymitten433 · 1391 upvotes · 197 comments") |
 | [Minecraft: Java Edition (Amethyst)](https://github.com/AngelAuraMC/Amethyst-Android) | Mobile | 4.5 | 2.5k | 2026-11-24 |  | [release](https://github.com/AngelAuraMC/Amethyst-Android/releases/tag/1.1.7) |
-| [Minecraft: Java Edition (Horizon)](https://github.com/horizon-rust/horizon) ⚠️ | PC | 4.5 | 15.9k | 2026-12-23 |  | [release](https://github.com/horizon-rust/horizon/releases/tag/v0.2.97) |
+| [Minecraft: Java Edition (Horizon)](https://github.com/horizon-rust/horizon) ⚠️ | PC | 4.5 | 16.0k | 2026-12-24 |  | [release](https://github.com/horizon-rust/horizon/releases/tag/v0.2.97) |
 | [New Super Mario Bros. DS (Mario vs Luigi Online)](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi) | DS | 4.5 | 1.1k | 2026-12-14 |  | [release](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/releases/tag/v2.2.1.0) |
-| [openage](https://github.com/SFTtech/openage) ⚠️ |  | 4.5 | 14.7k | 2026-12-17 |  | [release](https://github.com/SFTtech/openage/releases/tag/v0.6.0) · [video](https://www.youtube.com/watch?v=fQGbXmkSArs) |
+| [openage](https://github.com/SFTtech/openage) ⚠️ |  | 4.5 | 14.7k | 2026-12-23 |  | [release](https://github.com/SFTtech/openage/releases/tag/v0.6.0) · [video](https://www.youtube.com/watch?v=fQGbXmkSArs) |
 | [openblack](https://github.com/openblack/openblack) | PC | 4.5 | 1.6k | 2026-11-01 |  | [release](https://github.com/openblack/openblack/releases/tag/v0.1.0) |
 | [OpenDUNE](https://github.com/OpenDUNE/OpenDUNE) | DOS | 4.5 | 1.7k | 2026-11-28 |  | [release](https://github.com/OpenDUNE/OpenDUNE/releases/tag/0.9) |
-| [OpenGothic](https://github.com/Try/OpenGothic) | PC | 4.5 | 1.7k | 2026-12-16 |  |  |
-| [OpenLoco](https://github.com/OpenLoco/OpenLoco) | PC | 4.5 | 2.0k | 2026-12-21 |  | [release](https://github.com/OpenLoco/OpenLoco/releases/tag/v26.12) |
+| [OpenGothic](https://github.com/Try/OpenGothic) | PC | 4.5 | 1.7k | 2026-12-23 |  |  |
+| [OpenLoco](https://github.com/OpenLoco/OpenLoco) | PC | 4.5 | 2.0k | 2026-12-23 |  | [release](https://github.com/OpenLoco/OpenLoco/releases/tag/v26.12) |
 | [OpenSoldat](https://github.com/opensoldat/opensoldat) | PC | 4.5 | 1.5k | 2026-10-18 |  | [release](https://github.com/opensoldat/opensoldat/releases/tag/continuous) |
 | [OpenTESArena](https://github.com/afritz1/OpenTESArena) | DOS | 4.5 | 1.5k | 2026-12-18 |  | [release](https://github.com/afritz1/OpenTESArena/releases/tag/opentesarena-0.18.0) |
 | [Rigel Engine](https://github.com/lethal-guitar/RigelEngine) | DOS | 4.5 | 1.0k | 2026-09-28 |  | [release](https://github.com/lethal-guitar/RigelEngine/releases/tag/v0.9.1) |
-| [RollerCoaster Tycoon 2 (OpenRCT2)](https://github.com/OpenRCT2/OpenRCT2) ⚠️ | PC | 4.5 | 16.7k | 2026-12-20 |  | [release](https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.8) · [video](https://www.youtube.com/watch?v=8dXoNlAR0X4) |
-| [Space Station 14](https://github.com/space-wizards/space-station-14) |  | 4.5 | 3.9k | 2026-12-23 |  | [release](https://github.com/space-wizards/space-station-14/releases/tag/v2026.07.27.1) |
-| [Star Wars: Dark Forces (The Force Engine)](https://github.com/TheForceEngine/TheForceEngine) | DOS | 4.5 | 1.2k | 2026-12-23 |  | [release](https://github.com/TheForceEngine/TheForceEngine/releases/tag/v1.22.420) |
+| [RollerCoaster Tycoon 2 (OpenRCT2)](https://github.com/OpenRCT2/OpenRCT2) ⚠️ | PC | 4.5 | 16.7k | 2026-12-23 |  | [release](https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.8) · [video](https://www.youtube.com/watch?v=8dXoNlAR0X4) |
+| [Space Station 14](https://github.com/space-wizards/space-station-14) |  | 4.5 | 3.9k | 2026-12-24 |  | [release](https://github.com/space-wizards/space-station-14/releases/tag/v2026.07.27.1) |
+| [Star Wars: Dark Forces (The Force Engine)](https://github.com/TheForceEngine/TheForceEngine) | DOS | 4.5 | 1.2k | 2026-12-24 |  | [release](https://github.com/TheForceEngine/TheForceEngine/releases/tag/v.1.30.100) |
 | [Super Mario Bros. Remastered](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public) | NES | 4.5 | 3.4k | 2026-11-14 |  | [release](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/releases/tag/1.1-stable) |
 | [SurrealEngine](https://github.com/dpjudas/SurrealEngine) |  | 4.5 | 1.2k | 2026-12-21 |  | [release](https://github.com/dpjudas/SurrealEngine/releases/tag/nightly) |
-| [The Elder Scrolls III: Morrowind (OpenMW)](https://github.com/OpenMW/openmw) ⚠️ | PC | 4.5 | 6.9k | 2026-12-22 |  | [release](https://github.com/OpenMW/openmw/releases/tag/openmw-0.51.0) · [video](https://www.youtube.com/watch?v=bR-WZ8NOG_k) |
+| [The Elder Scrolls III: Morrowind (OpenMW)](https://github.com/OpenMW/openmw) ⚠️ | PC | 4.5 | 6.9k | 2026-12-23 |  | [release](https://github.com/OpenMW/openmw/releases/tag/openmw-0.51.0) · [video](https://www.youtube.com/watch?v=bR-WZ8NOG_k) |
 | [The Legend of Zelda: A Link to the Past (zelda3)](https://github.com/snesrev/zelda3) ⚠️ | SNES | 4.5 | 5.1k | 2026-10-02 |  | [release](https://github.com/snesrev/zelda3/releases/tag/v0.3) · [video](https://www.youtube.com/watch?v=xctizwBntag) |
-| [Tomb Raider I & II](https://github.com/LostArtefacts/TRX) | PC | 4.5 | 1.1k | 2026-12-22 |  | [release](https://github.com/LostArtefacts/TRX/releases/tag/trx-1.12) |
-| [triplea](https://github.com/triplea-game/triplea) |  | 4.5 | 1.6k | 2026-12-23 |  | [release](https://github.com/triplea-game/triplea/releases/tag/2026-12.16.15940) |
+| [Tomb Raider I & II](https://github.com/LostArtefacts/TRX) | PC | 4.5 | 1.1k | 2026-12-24 |  | [release](https://github.com/LostArtefacts/TRX/releases/tag/trx-1.12) |
+| [triplea](https://github.com/triplea-game/triplea) |  | 4.5 | 1.6k | 2026-12-24 |  | [release](https://github.com/triplea-game/triplea/releases/tag/2026-12.16.15943) |
 | [Unvanquished](https://github.com/Unvanquished/Unvanquished) |  | 4.5 | 1.1k | 2026-12-21 |  | [release](https://github.com/Unvanquished/Unvanquished/releases/tag/v0.56.2) |
-| [xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) | PC | 4.5 | 3.0k | 2026-12-22 |  |  |
-| [Underworld Revisited](https://github.com/PQMarine/UnderworldRevisited) | DOS | 4.4 | 60 | 2026-12-21 |  | [release](https://github.com/PQMarine/UnderworldRevisited/releases/tag/v0.32.0) |
+| [xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) | PC | 4.5 | 3.0k | 2026-12-23 |  |  |
+| [Underworld Revisited](https://github.com/PQMarine/UnderworldRevisited) | DOS | 4.4 | 61 | 2026-12-21 |  | [release](https://github.com/PQMarine/UnderworldRevisited/releases/tag/v0.32.0) |
 | [Aleph One](https://github.com/Aleph-One-Marathon/alephone) | PC | 4.3 | 840 | 2026-11-26 |  | [release](https://github.com/Aleph-One-Marathon/alephone/releases/tag/release-20260930) |
 | [Bitburner](https://github.com/bitburner-official/bitburner-src) ⚠️ | PC | 4.3 | 1.7k | 2026-12-05 |  | [release](https://github.com/bitburner-official/bitburner-src/releases/tag/v3.0.2) |
 | [Call of Duty: Modern Warfare 2 (IW4L)](https://github.com/vladtrc/iw4L) ⚠️ | PC | 4.3 | 1.2k | 2026-12-21 |  |  |
-| [Carmageddon (dethrace)](https://github.com/dethrace-labs/dethrace) ⚠️ | PC | 4.3 | 1.3k | 2026-12-22 |  | [release](https://github.com/dethrace-labs/dethrace/releases/tag/v0.11.0) · [video](https://www.youtube.com/watch?v=MMI45O0RKq0) |
-| [Carnage3D](https://github.com/codenamecpp/carnage3d) | PC | 4.3 | 602 | 2026-12-23 |  |  |
-| [Cataclysm: Bright Nights](https://github.com/cataclysmbn/Cataclysm-BN) ⚠️ | PC | 4.3 | 1.3k | 2026-12-23 |  | [release](https://github.com/cataclysmbn/Cataclysm-BN/releases/tag/v0.14.0) |
-| [Cataclysm: The Last Generation](https://github.com/Cataclysm-TLG/Cataclysm-TLG) | PC | 4.3 | 450 | 2026-12-22 |  | [release](https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/tag/cataclysm-tlg-1.0-2026-12-22-0007) |
+| [Carmageddon (dethrace)](https://github.com/dethrace-labs/dethrace) ⚠️ | PC | 4.3 | 1.3k | 2026-12-23 |  | [release](https://github.com/dethrace-labs/dethrace/releases/tag/v0.11.0) · [video](https://www.youtube.com/watch?v=MMI45O0RKq0) |
+| [Carnage3D](https://github.com/codenamecpp/carnage3d) | PC | 4.3 | 602 | 2026-12-24 |  |  |
+| [Cataclysm: Bright Nights](https://github.com/cataclysmbn/Cataclysm-BN) ⚠️ | PC | 4.3 | 1.3k | 2026-12-24 |  | [release](https://github.com/cataclysmbn/Cataclysm-BN/releases/tag/v0.14.0) |
+| [Cataclysm: The Last Generation](https://github.com/Cataclysm-TLG/Cataclysm-TLG) | PC | 4.3 | 450 | 2026-12-23 |  | [release](https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/tag/cataclysm-tlg-1.0-2026-12-24-0201) |
 | [Celeste 64: Fragments of the Mountain](https://github.com/EXOK/Celeste64) | PC | 4.3 | 2.1k | 2026-09-07 |  | [release](https://github.com/EXOK/Celeste64/releases/tag/v1.1.1) |
-| [Command & Conquer: Red Alert 2 / Yuri's Revenge (VERA20K)](https://github.com/YuriPlanet/vera20k) ⚠️ | PC | 4.3 | 1.5k | 2026-12-23 |  | [release](https://github.com/YuriPlanet/vera20k/releases/tag/v0.5.2) |
-| [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom) | PC | 4.3 | 989 | 2026-12-21 |  | [release](https://github.com/fabiangreffrath/crispy-doom/releases/tag/crispy-doom-7.2) |
+| [Command & Conquer: Red Alert 2 / Yuri's Revenge (VERA20K)](https://github.com/YuriPlanet/vera20k) ⚠️ | PC | 4.3 | 1.5k | 2026-12-24 |  | [release](https://github.com/YuriPlanet/vera20k/releases/tag/v0.5.2) |
+| [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom) | PC | 4.3 | 990 | 2026-12-23 |  | [release](https://github.com/fabiangreffrath/crispy-doom/releases/tag/crispy-doom-7.2) |
 | [Cytopia](https://github.com/CytopiaTeam/Cytopia) | PC | 4.3 | 2.2k | 2026-08-30 |  |  |
 | [Dead Space 2 (MarkerPatch)](https://github.com/Wemino/MarkerPatch) | PC | 4.3 | 414 | 2026-12-20 |  | [release](https://github.com/Wemino/MarkerPatch/releases/tag/3.3.1) |
 | [Descent 3 (Descent3 Open Source Engine)](https://github.com/DescentDevelopers/Descent3) ⚠️ | PC | 4.3 | 3.0k | 2026-12-21 |  | [release](https://github.com/DescentDevelopers/Descent3/releases/tag/v1.5.0) |
-| [Doom (Helion Engine)](https://github.com/Helion-Engine/Helion) | PC | 4.3 | 585 | 2026-12-22 |  | [release](https://github.com/Helion-Engine/Helion/releases/tag/1.1.0.0) |
+| [Doom (Helion Engine)](https://github.com/Helion-Engine/Helion) | PC | 4.3 | 586 | 2026-12-23 |  | [release](https://github.com/Helion-Engine/Helion/releases/tag/1.1.0.0) |
 | [DOSBox-X](https://github.com/joncampbell123/dosbox-x) ⚠️ | PC | 4.3 | 3.9k | 2026-12-21 |  | [release](https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2026.12.01) |
-| [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) ⚠️ | PC | 4.3 | 3.1k | 2026-12-23 |  | [release](https://github.com/crawl/crawl/releases/tag/0.35.0) |
-| [Dust Racing 2D](https://github.com/juzzlin/DustRacing2D) | PC | 4.3 | 345 | 2026-11-15 |  | [release](https://github.com/juzzlin/DustRacing2D/releases/tag/2.2.0) |
-| [EKA2l1](https://github.com/EKA2L1/EKA2L1) ⚠️ | Mobile | 4.3 | 2.1k | 2026-12-23 |  | [release](https://github.com/EKA2L1/EKA2L1/releases/tag/continous) |
-| [ezQuake](https://github.com/QW-Group/ezquake-source) |  | 4.3 | 430 | 2026-12-23 |  | [release](https://github.com/QW-Group/ezquake-source/releases/tag/3.6.9) |
-| [F.E.A.R. (EchoPatch)](https://github.com/Wemino/EchoPatch) | PC | 4.3 | 810 | 2026-12-11 |  | [release](https://github.com/Wemino/EchoPatch/releases/tag/5.0.2) |
+| [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) ⚠️ | PC | 4.3 | 3.1k | 2026-12-24 |  | [release](https://github.com/crawl/crawl/releases/tag/0.35.0) |
+| [Dust Racing 2D](https://github.com/juzzlin/DustRacing2D) | PC | 4.3 | 346 | 2026-11-15 |  | [release](https://github.com/juzzlin/DustRacing2D/releases/tag/2.2.0) |
+| [EKA2l1](https://github.com/EKA2L1/EKA2L1) ⚠️ | Mobile | 4.3 | 2.1k | 2026-12-24 |  | [release](https://github.com/EKA2L1/EKA2L1/releases/tag/continous) |
+| [ezQuake](https://github.com/QW-Group/ezquake-source) |  | 4.3 | 430 | 2026-12-24 |  | [release](https://github.com/QW-Group/ezquake-source/releases/tag/3.6.9) |
+| [F.E.A.R. (EchoPatch)](https://github.com/Wemino/EchoPatch) | PC | 4.3 | 812 | 2026-12-11 |  | [release](https://github.com/Wemino/EchoPatch/releases/tag/5.0.2) |
 | [Fallout 1 (Fallout Et Tu)](https://github.com/rotators/Fo1in2) | PC | 4.3 | 869 | 2026-12-20 |  | [release](https://github.com/rotators/Fo1in2/releases/tag/v2.0.3911) |
 | [Freeciv21](https://github.com/longturn/freeciv21) | PC | 4.3 | 279 | 2026-12-06 |  | [release](https://github.com/longturn/freeciv21/releases/tag/v3.1.3) |
-| [GemRB](https://github.com/gemrb/gemrb) ⚠️ |  | 4.3 | 1.3k | 2026-12-23 |  | [release](https://github.com/gemrb/gemrb/releases/tag/v0.9.5) |
-| [Gravity Rush 2 (GR2port)](https://github.com/junminlee2004/GR2port) | PS4 | 4.3 | 455 | 2026-12-23 |  | [release](https://github.com/junminlee2004/GR2port/releases/tag/v1.24) |
+| [GemRB](https://github.com/gemrb/gemrb) ⚠️ |  | 4.3 | 1.3k | 2026-12-24 |  | [release](https://github.com/gemrb/gemrb/releases/tag/v0.9.5) |
+| [Gravity Rush 2 (GR2port)](https://github.com/junminlee2004/GR2port) | PS4 | 4.3 | 460 | 2026-12-24 |  | [release](https://github.com/junminlee2004/GR2port/releases/tag/v1.25) |
 | [Hedge Mod Manager](https://github.com/thesupersonic16/HedgeModManager) | PC | 4.3 | 515 | 2026-12-22 |  | [release](https://github.com/thesupersonic16/HedgeModManager/releases/tag/7.15) |
 | [Jazz² Resurrection](https://github.com/deathkiller/jazz2) | PC | 4.3 | 606 | 2026-10-17 |  | [release](https://github.com/deathkiller/jazz2/releases/tag/3.9.0) |
-| [KeeperFX](https://github.com/dkfans/keeperfx) ⚠️ | PC | 4.3 | 1.1k | 2026-12-22 |  | [release](https://github.com/dkfans/keeperfx/releases/tag/v1.4.0) |
+| [KeeperFX](https://github.com/dkfans/keeperfx) ⚠️ | PC | 4.3 | 1.1k | 2026-12-24 |  | [release](https://github.com/dkfans/keeperfx/releases/tag/v1.4.0) |
 | [Lazuli](https://github.com/vxpm/lazuli) | GameCube | 4.3 | 280 | 2026-10-11 |  | [release](https://github.com/vxpm/lazuli/releases/tag/nightly-261012) |
-| [Libre TrainSim](https://github.com/Libre-TrainSim/Libre-TrainSim) | PC | 4.3 | 375 | 2026-12-02 |  | [release](https://github.com/Libre-TrainSim/Libre-TrainSim/releases/tag/v0.8.1) |
-| [LibreQuake](https://github.com/lavenderdotpet/LibreQuake) | PC | 4.3 | 886 | 2026-11-16 |  | [release](https://github.com/lavenderdotpet/LibreQuake/releases/tag/v0.09-beta) |
+| [Libre TrainSim](https://github.com/Libre-TrainSim/Libre-TrainSim) | PC | 4.3 | 376 | 2026-12-02 |  | [release](https://github.com/Libre-TrainSim/Libre-TrainSim/releases/tag/v0.8.1) |
+| [LibreQuake](https://github.com/lavenderdotpet/LibreQuake) | PC | 4.3 | 887 | 2026-11-16 |  | [release](https://github.com/lavenderdotpet/LibreQuake/releases/tag/v0.09-beta) |
 | [ludo](https://github.com/libretro/ludo) | PC | 4.3 | 709 | 2026-10-22 |  | [release](https://github.com/libretro/ludo/releases/tag/v0.22.5) |
 | [M.U.G.E.N (Ikemen GO)](https://github.com/ikemen-engine/Ikemen-GO) ⚠️ | PC | 4.3 | 1.7k | 2026-12-23 |  | [release](https://github.com/ikemen-engine/Ikemen-GO/releases/tag/v1.0.0) |
-| [MadnessPatch](https://github.com/Wemino/MadnessPatch) | PC | 4.3 | 526 | 2026-12-20 |  | [release](https://github.com/Wemino/MadnessPatch/releases/tag/4.0.7) |
+| [MadnessPatch](https://github.com/Wemino/MadnessPatch) | PC | 4.3 | 528 | 2026-12-20 |  | [release](https://github.com/Wemino/MadnessPatch/releases/tag/4.0.7) |
 | [Marvel Heroes (MHServerEmu)](https://github.com/Crypto137/MHServerEmu) | PC | 4.3 | 578 | 2026-12-18 |  | [release](https://github.com/Crypto137/MHServerEmu/releases/tag/1.0.3) |
-| [Metroid II: Return of Samus (AM2RLauncher)](https://github.com/AM2R-Community-Developers/AM2RLauncher) | PC | 4.3 | 555 | 2026-09-22 |  | [release](https://github.com/AM2R-Community-Developers/AM2RLauncher/releases/tag/2.3.0) |
 | [MGSM2Fix](https://github.com/nuggslet/MGSM2Fix) | PC | 4.3 | 430 | 2026-12-21 |  | [release](https://github.com/nuggslet/MGSM2Fix/releases/tag/v4.0.5) |
 | [Museum of All Things](https://github.com/m4ym4y/museum-of-all-things) | PC | 4.3 | 593 | 2026-12-09 |  | [release](https://github.com/m4ym4y/museum-of-all-things/releases/tag/v1.2.0) |
 | [Need For Speed 1-6](https://github.com/OpenNFS/OpenNFS) | PC | 4.3 | 884 | 2026-12-22 |  |  |
@@ -2560,8 +2559,8 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [NieR Reincarnation (nier-reincarnation-pc)](https://github.com/AllenWalkerED/nier-reincarnation-pc) | Mobile | 4.3 | 460 | 2026-11-28 |  | [release](https://github.com/AllenWalkerED/nier-reincarnation-pc/releases/tag/v1.4) |
 | [NXEngine-evo](https://github.com/nxengine/nxengine-evo) | PC | 4.3 | 556 | 2026-10-23 |  | [release](https://github.com/nxengine/nxengine-evo/releases/tag/v2.6.5-1) |
 | [Oddworld 1-2](https://github.com/AliveTeam/alive_reversing) | PS1 | 4.3 | 465 | 2026-10-26 |  | [release](https://github.com/AliveTeam/alive_reversing/releases/tag/github-v1.1.0) |
-| [Open Fodder](https://github.com/OpenFodder/openfodder) | ami | 4.3 | 636 | 2026-12-17 |  | [release](https://github.com/OpenFodder/openfodder/releases/tag/2.0.0) |
-| [OpenApocalypse](https://github.com/OpenApoc/OpenApoc) | DOS | 4.3 | 614 | 2026-12-14 |  | [release](https://github.com/OpenApoc/OpenApoc/releases/tag/20260408) |
+| [Open Fodder](https://github.com/OpenFodder/openfodder) | DOS | 4.3 | 637 | 2026-12-24 |  | [release](https://github.com/OpenFodder/openfodder/releases/tag/2.0.0) |
+| [OpenApocalypse](https://github.com/OpenApoc/OpenApoc) | DOS | 4.3 | 614 | 2026-12-23 |  | [release](https://github.com/OpenApoc/OpenApoc/releases/tag/20260408) |
 | [OpenCiv3](https://github.com/C7-Game/OpenCiv3) | PC | 4.3 | 716 | 2026-12-19 |  | [release](https://github.com/C7-Game/OpenCiv3/releases/tag/v0.3-dutch-2) |
 | [openomf](https://github.com/omf2097/openomf) | DOS | 4.3 | 514 | 2026-12-21 |  | [release](https://github.com/omf2097/openomf/releases/tag/0.8.6) |
 | [OpenTIE](https://github.com/elyosh/OpenTIE) | DOS | 4.3 | 387 | 2026-10-04 |  | [release](https://github.com/elyosh/OpenTIE/releases/tag/v0.0.7) |
@@ -2569,28 +2568,27 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [P.T.](https://github.com/LoreanXavier/pt-pc) ⚠️ | PS4 | 4.3 | 2.7k | 2026-12-13 |  | [release](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.3) |
 | [Project Reignition (Secret Rings)](https://github.com/kumapauz/project-reignition) | Wii | 4.3 | 324 | 2026-12-16 |  | [release](https://github.com/kumapauz/project-reignition/releases/tag/v0.4.2) |
 | [Python Patcher (07th-Mod Python Patcher)](https://github.com/07th-mod/python-patcher) | PC | 4.3 | 221 | 2026-11-04 |  | [release](https://github.com/07th-mod/python-patcher/releases/tag/v1.4.1) |
-| [ScummVM](https://github.com/scummvm/scummvm) ⚠️ |  | 4.3 | 2.9k | 2026-12-23 |  | [release](https://github.com/scummvm/scummvm/releases/tag/v2026.4.0) |
+| [ScummVM](https://github.com/scummvm/scummvm) ⚠️ |  | 4.3 | 2.9k | 2026-12-24 |  | [release](https://github.com/scummvm/scummvm/releases/tag/v2026.4.0) |
 | [sfall](https://github.com/sfall-team/sfall) |  | 4.3 | 454 | 2026-12-23 |  | [release](https://github.com/sfall-team/sfall/releases/tag/v4.5.2) |
 | [Shockolate](https://github.com/Interrupt/systemshock) | DOS | 4.3 | 922 | 2026-10-18 |  | [release](https://github.com/Interrupt/systemshock/releases/tag/v0.7.7) |
-| [Star Wars Jedi Knight: Dark Forces II (OpenJKDF2)](https://github.com/shinyquagsire23/OpenJKDF2) | PC | 4.3 | 809 | 2026-12-21 |  | [play](https://maxthomas.dev/openjkdf2/) |
-| [Syndicate Wars](https://github.com/swfans/syndwarsfx) | DOS | 4.3 | 287 | 2026-12-23 |  | [release](https://github.com/swfans/syndwarsfx/releases/tag/0.3.8.3283) |
+| [Star Wars Jedi Knight: Dark Forces II (OpenJKDF2)](https://github.com/shinyquagsire23/OpenJKDF2) | PC | 4.3 | 810 | 2026-12-21 |  | [play](https://maxthomas.dev/openjkdf2/) |
+| [Syndicate Wars](https://github.com/swfans/syndwarsfx) | DOS | 4.3 | 288 | 2026-12-23 |  | [release](https://github.com/swfans/syndwarsfx/releases/tag/0.3.8.3283) |
 | [That Trademark, the Roguelike (DRL)](https://github.com/chaosforgeorg/drl) ⚠️ | PC | 4.3 | 1.2k | 2026-12-17 |  | [release](https://github.com/chaosforgeorg/drl/releases/tag/0_10_12c) |
-| [The Last of Us Remastered](https://github.com/ravencaio/tlou-remastered-pc) | PS4 | 4.3 | 447 | 2026-12-10 |  | [release](https://github.com/ravencaio/tlou-remastered-pc/releases/tag/v0.6.6) |
+| [The Last of Us Remastered](https://github.com/ravencaio/tlou-remastered-pc) | PS4 | 4.3 | 448 | 2026-12-10 |  | [release](https://github.com/ravencaio/tlou-remastered-pc/releases/tag/v0.6.6) |
 | [The Legend of Zelda: Ocarina of Time (Switch 2) (Project ReLink)](https://github.com/pixl27/ProjectReLink) | Switch 2 | 4.3 | 604 | 2026-12-07 |  | [release](https://github.com/pixl27/ProjectReLink/releases/tag/v0.7.9.5) |
 | [The Sims 1 (FreeSims)](https://github.com/francot514/FreeSims) | PC | 4.3 | 349 | 2026-12-15 |  | [release](https://github.com/francot514/FreeSims/releases/tag/SimsVille-v1-2) |
-| [Theme Hospital (CorsixTH)](https://github.com/CorsixTH/CorsixTH) ⚠️ | PC | 4.3 | 4.8k | 2026-12-23 |  | [release](https://github.com/CorsixTH/CorsixTH/releases/tag/v0.70.3) · [video](https://www.youtube.com/watch?v=fKq04q6a53s) |
-| [Titanfall 2 (Northstar Launcher)](https://github.com/R2Northstar/NorthstarLauncher) | PC | 4.3 | 321 | 2026-11-06 |  | [release](https://github.com/R2Northstar/NorthstarLauncher/releases/tag/v1.31.14-rc2) |
+| [Theme Hospital (CorsixTH)](https://github.com/CorsixTH/CorsixTH) ⚠️ | PC | 4.3 | 4.8k | 2026-12-24 |  | [release](https://github.com/CorsixTH/CorsixTH/releases/tag/v0.70.3) · [video](https://www.youtube.com/watch?v=fKq04q6a53s) |
 | [Tomb Raider (CroftEngine)](https://github.com/stohrendorf/CroftEngine) | PC | 4.3 | 315 | 2026-10-04 |  | [release](https://github.com/stohrendorf/CroftEngine/releases/tag/v2.5.0) |
-| [Vange-rs](https://github.com/kvark/vange-rs) |  | 4.3 | 492 | 2026-12-20 |  | [release](https://github.com/kvark/vange-rs/releases/tag/terrain-paper) |
-| [VorpalFix](https://github.com/Wemino/VorpalFix) |  | 4.3 | 362 | 2026-12-11 |  | [release](https://github.com/Wemino/VorpalFix/releases/tag/4.2.1) |
+| [Vange-rs](https://github.com/kvark/vange-rs) |  | 4.3 | 493 | 2026-12-20 |  | [release](https://github.com/kvark/vange-rs/releases/tag/terrain-paper) |
+| [VorpalFix](https://github.com/Wemino/VorpalFix) |  | 4.3 | 363 | 2026-12-11 |  | [release](https://github.com/Wemino/VorpalFix/releases/tag/4.2.1) |
 | [Wargus](https://github.com/Wargus/wargus) | DOS | 4.3 | 461 | 2026-11-16 |  | [release](https://github.com/Wargus/wargus/releases/tag/v3.3.2) |
-| [Xenogears (Weltall)](https://github.com/Roman215/Weltall) | PS1 | 4.3 | 254 | 2026-12-02 |  | [release](https://github.com/Roman215/Weltall/releases/tag/v1.0.5) |
+| [Xenogears (Weltall)](https://github.com/Roman215/Weltall) | PS1 | 4.3 | 253 | 2026-12-23 |  | [release](https://github.com/Roman215/Weltall/releases/tag/v1.1.0) |
 | [xoreos](https://github.com/xoreos/xoreos) |  | 4.3 | 1.2k | 2026-09-04 |  | [release](https://github.com/xoreos/xoreos/releases/tag/v0.0.6) |
 | [Zelda II: The Adventure of Link (z2rs)](https://github.com/troyedwardsjr/z2rs) | NES | 4.3 | 228 | 2026-10-22 |  | [play](https://z2rs.com/) · [release](https://github.com/troyedwardsjr/z2rs/releases/tag/v0.6.0) · [reddit](https://www.reddit.com/r/decomps/comments/1woyfph/ "u/RouXanthica · 13 upvotes · 142 comments") |
 | [Zeus: Master of Olympus (eZeus)](https://github.com/MaurycyLiebner/eZeus) | PC | 4.3 | 211 | 2026-12-07 |  | [release](https://github.com/MaurycyLiebner/eZeus/releases/tag/0.8.2-beta.5) |
 | [OpenRA](https://github.com/OpenRA/OpenRA) ⚠️ | PC | 4.3 | 18.0k | 2026-12-20 |  | [release](https://github.com/OpenRA/OpenRA/releases/tag/release-20250330) |
 | [Awesome Open Source Games](https://github.com/michelpereira/awesome-open-source-games) |  | 4.2 | 3.5k | 2026-11-16 |  |  |
-| [freeciv](https://github.com/freeciv/freeciv) |  | 4.2 | 1.6k | 2026-12-22 |  |  |
+| [freeciv](https://github.com/freeciv/freeciv) |  | 4.2 | 1.6k | 2026-12-23 |  |  |
 | [NBA Street Vol. 2 (Streetball Revival)](https://github.com/luckvj/streetball-revival) ⚠️ | PS2 | 4.2 | 54 | 2026-12-20 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xg4jqv/ "u/UnLuckvj · 89 upvotes · 23 comments") |
 | [OpenXcom](https://github.com/OpenXcom/OpenXcom) |  | 4.2 | 2.3k | 2026-09-28 |  |  |
 | [permafrost-engine](https://github.com/eduard-permyakov/permafrost-engine) |  | 4.2 | 2.8k | 2026-12-20 |  |  |
@@ -2604,198 +2602,200 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [Ambermoon](https://github.com/Pyrdacor/Ambermoon.net) ⚠️ | PC | 4.2 | 567 | 2026-12-22 |  | [release](https://github.com/Pyrdacor/Ambermoon.net/releases/tag/v1.17.1) |
 | [Atari800](https://github.com/atari800/atari800) ⚠️ | PC | 4.2 | 436 | 2026-12-13 |  | [release](https://github.com/atari800/atari800/releases/tag/ATARI800_7_3_1) |
 | [Barony](https://github.com/TurningWheel/Barony) |  | 4.2 | 729 | 2026-02-21 |  | [release](https://github.com/TurningWheel/Barony/releases/tag/v5.0.2) |
-| [Battlefield 1943 (Battlefield 1943 Reborn)](https://github.com/TekRantGaming/Battlefield-1943-Reborn) ⚠️ | Xbox 360 | 4.2 | 228 | 2026-12-23 |  | [release](https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.13) |
-| [Bloodborne (Bloodborne-Android)](https://github.com/ducvd89/Bloodborne-Android) ⚠️ | PS4 | 4.2 | 475 | 2026-12-23 |  | [release](https://github.com/ducvd89/Bloodborne-Android/releases/tag/android-2.5.2) |
+| [Battlefield 1943 (Battlefield 1943 Reborn)](https://github.com/TekRantGaming/Battlefield-1943-Reborn) ⚠️ | Xbox 360 | 4.2 | 236 | 2026-12-23 |  | [release](https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/tag/v0.4.8.14) |
+| [Bloodborne (Bloodborne-Android)](https://github.com/ducvd89/Bloodborne-Android) ⚠️ | PS4 | 4.2 | 477 | 2026-12-23 |  | [release](https://github.com/ducvd89/Bloodborne-Android/releases/tag/android-2.5.2) |
 | [BStone](https://github.com/bibendovsky/bstone) | PC | 4.2 | 380 | 2026-05-27 |  | [release](https://github.com/bibendovsky/bstone/releases/tag/v1.3.4) |
-| [Burnout 3: Takedown (Burnout 3 Native)](https://github.com/u0rhs/burnout3-native) | PS2 | 4.2 | 160 | 2026-12-10 |  | [release](https://github.com/u0rhs/burnout3-native/releases/tag/v1.5.2) |
+| [Burnout 3: Takedown (Burnout 3 Native)](https://github.com/u0rhs/burnout3-native) | PS2 | 4.2 | 166 | 2026-12-10 |  | [release](https://github.com/u0rhs/burnout3-native/releases/tag/v1.5.2) |
 | [Colonization (FreeCol)](https://github.com/FreeCol/freecol) ⚠️ | PC | 4.2 | 739 | 2026-12-21 |  | [release](https://github.com/FreeCol/freecol/releases/tag/v1.2.0) |
 | [Combined Arms (Combined Arms (OpenRA))](https://github.com/Inq8/CAmod) | PC | 4.2 | 199 | 2026-12-21 |  | [release](https://github.com/Inq8/CAmod/releases/tag/1.10) |
-| [Command & Conquer: Generals (GeneralsX)](https://github.com/fbraz3/GeneralsX) ⚠️ | PC | 4.2 | 473 | 2026-12-23 |  | [release](https://github.com/fbraz3/GeneralsX/releases/tag/1.5.1) |
+| [Command & Conquer: Generals (GeneralsX)](https://github.com/fbraz3/GeneralsX) ⚠️ | PC | 4.2 | 474 | 2026-12-23 |  | [release](https://github.com/fbraz3/GeneralsX/releases/tag/1.5.2) |
 | [Cortex Command Community Project](https://github.com/cortex-command-community/Cortex-Command-Community-Project) ⚠️ | PC | 4.2 | 353 | 2026-11-12 |  | [release](https://github.com/cortex-command-community/Cortex-Command-Community-Project/releases/tag/v6.2.2) |
-| [Crash Team Racing (High Octane)](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) ⚠️ | PSP | 4.2 | 236 | 2026-10-31 |  | [play](https://rinnegatamante.github.io/Crash-Team-Racing-High-Octane/) · [release](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/releases/tag/v.1.5) |
+| [Crash Team Racing (High Octane)](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) ⚠️ | PSP | 4.2 | 237 | 2026-10-31 |  | [play](https://rinnegatamante.github.io/Crash-Team-Racing-High-Octane/) · [release](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/releases/tag/v.1.5) |
 | [Crimsonland](https://github.com/banteg/crimson) ⚠️ | PC | 4.2 | 204 | 2026-12-22 |  | [release](https://github.com/banteg/crimson/releases/tag/v0.25.0) |
 | [Crysis (C1-Launcher)](https://github.com/ccomrade/c1-launcher) | PC | 4.2 | 511 | 2026-01-19 |  | [release](https://github.com/ccomrade/c1-launcher/releases/tag/v8) |
 | [Dino Crisis (Dino Crisis - Modern Edition)](https://github.com/Rotmill/Dino-Crisis-Modern-Edition) ⚠️ | PS1 | 4.2 | 210 | 2026-12-12 |  | [release](https://github.com/Rotmill/Dino-Crisis-Modern-Edition/releases/tag/v1.08) |
 | [DOOM (DOOM-ASCII)](https://github.com/wojciech-graj/doom-ascii) ⚠️ | PC | 4.2 | 914 | 2026-10-06 |  | [release](https://github.com/wojciech-graj/doom-ascii/releases/tag/v0.3.2) |
 | [Doom (DoomLauncher)](https://github.com/nstlaurent/DoomLauncher) | PC | 4.2 | 339 | 2026-06-18 |  | [release](https://github.com/nstlaurent/DoomLauncher/releases/tag/3.8.2) |
-| [Dr. Robotnik's Ring Racers](https://github.com/KartKrewDev/RingRacers) | PC | 4.2 | 351 | 2026-08-31 |  | [release](https://github.com/KartKrewDev/RingRacers/releases/tag/v2.4) |
-| [Dragon Ball Z: Budokai Tenkaichi 4](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp) | PS2 | 4.2 | 156 | 2026-12-17 |  | [release](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R5.4) |
-| [Dune-II---The-Maker](https://github.com/stefanhendriks/Dune-II---The-Maker) ⚠️ | PC | 4.2 | 385 | 2026-12-23 |  | [release](https://github.com/stefanhendriks/Dune-II---The-Maker/releases/tag/v0.8.5) |
+| [Dr. Robotnik's Ring Racers](https://github.com/KartKrewDev/RingRacers) | PC | 4.2 | 352 | 2026-08-31 |  | [release](https://github.com/KartKrewDev/RingRacers/releases/tag/v2.4) |
+| [Dragon Ball Z: Budokai Tenkaichi 4](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp) | PS2 | 4.2 | 160 | 2026-12-17 |  | [release](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R5.4) |
+| [Dune-II---The-Maker](https://github.com/stefanhendriks/Dune-II---The-Maker) ⚠️ | PC | 4.2 | 386 | 2026-12-23 |  | [release](https://github.com/stefanhendriks/Dune-II---The-Maker/releases/tag/v0.8.5) |
 | [EmptyEpsilon](https://github.com/daid/EmptyEpsilon) ⚠️ | PC | 4.2 | 876 | 2026-12-22 |  | [release](https://github.com/daid/EmptyEpsilon/releases/tag/EE-2024.12.08) |
-| [Exult](https://github.com/exult/exult) ⚠️ | PC | 4.2 | 721 | 2026-12-14 |  | [release](https://github.com/exult/exult/releases/tag/v1.12.1) |
+| [Exult](https://github.com/exult/exult) ⚠️ | PC | 4.2 | 722 | 2026-12-23 |  | [release](https://github.com/exult/exult/releases/tag/v1.12.1) |
 | [Fallout (Fallout Community Edition)](https://github.com/alexbatalov/fallout1-ce) | PC | 4.2 | 3.0k | 2025-01-15 |  | [release](https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0) |
 | [Fallout 2 (Fallout 2 Community Edition)](https://github.com/alexbatalov/fallout2-ce) | PC | 4.2 | 2.6k | 2025-02-16 |  | [release](https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0) |
-| [Fallout: New Vegas (NVForever)](https://github.com/LootJunkieAzza/NVForever) ⚠️ | PC | 4.2 | 474 | 2026-12-23 |  |  |
 | [Feudal Tactics - Medieval Strategy Game](https://github.com/Sesu8642/FeudalTactics) | PC | 4.2 | 127 | 2026-11-29 |  | [release](https://github.com/Sesu8642/FeudalTactics/releases/tag/v1.5.5) |
 | [Final Fantasy IX (Memoria)](https://github.com/Albeoris/Memoria) ⚠️ | PC | 4.2 | 750 | 2026-12-12 |  | [release](https://github.com/Albeoris/Memoria/releases/tag/v2026.11.09) |
 | [FnQL](https://github.com/themuffinator/FnQL) |  | 4.2 | 31 | 2026-12-22 |  | [release](https://github.com/themuffinator/FnQL/releases/tag/0.1.0.166-20261205-3a26655d) |
 | [Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (G-Engine)](https://github.com/kromenak/gengine) | PC | 4.2 | 130 | 2026-12-21 |  | [release](https://github.com/kromenak/gengine/releases/tag/v0.5.1) |
 | [GLSMAC](https://github.com/afwbkbc/glsmac) ⚠️ | PC | 4.2 | 671 | 2026-12-17 |  | [release](https://github.com/afwbkbc/glsmac/releases/tag/v0.3-db4dbc9) |
 | [GoldenEye 007 (GoldenEye Metal)](https://github.com/ysrdevs/goldeneye-metal) | Xbox 360 | 4.2 | 94 | 2026-10-09 |  | [release](https://github.com/ysrdevs/goldeneye-metal/releases/tag/v0.5.1) |
-| [Gran Turismo 3 A-Spec (GT3 Revisited)](https://github.com/matt-pulsipher/GT3-revisited) ⚠️ | PS2 | 4.2 | 480 | 2026-12-23 |  | [release](https://github.com/matt-pulsipher/GT3-revisited/releases/tag/v0.10.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xfoc41/ "u/AMINOPlaysGames · 81 upvotes · 18 comments") |
-| [Gran Turismo 4 (GT4 Revisited)](https://github.com/matt-pulsipher/GT4-revisited) ⚠️ | PS2 | 4.2 | 396 | 2026-12-23 |  | [release](https://github.com/matt-pulsipher/GT4-revisited/releases/tag/v0.3.0) |
-| [Gran Turismo 6 (Gran Turismo 6 PC)](https://github.com/Mabec-games/Gran-Turismo-6-PC) ⚠️ | PS3 | 4.2 | 313 | 2026-12-11 |  | [release](https://github.com/Mabec-games/Gran-Turismo-6-PC/releases/tag/v1.2) |
+| [Gran Turismo 3 A-Spec (GT3 Revisited)](https://github.com/matt-pulsipher/GT3-revisited) ⚠️ | PS2 | 4.2 | 482 | 2026-12-24 |  | [release](https://github.com/matt-pulsipher/GT3-revisited/releases/tag/v0.10.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xfoc41/ "u/AMINOPlaysGames · 81 upvotes · 18 comments") |
+| [Gran Turismo 4 (GT4 Revisited)](https://github.com/matt-pulsipher/GT4-revisited) ⚠️ | PS2 | 4.2 | 403 | 2026-12-24 |  | [release](https://github.com/matt-pulsipher/GT4-revisited/releases/tag/v0.3.0) |
+| [Gran Turismo 6 (Gran Turismo 6 PC)](https://github.com/Mabec-games/Gran-Turismo-6-PC) ⚠️ | PS3 | 4.2 | 314 | 2026-12-11 |  | [release](https://github.com/Mabec-games/Gran-Turismo-6-PC/releases/tag/v1.2) |
 | [Half-Life (Lambda1VR)](https://github.com/Team-Beef-Studios/Lambda1VR) | PC | 4.2 | 256 | 2026-09-02 |  | [release](https://github.com/Team-Beef-Studios/Lambda1VR/releases/tag/v1.7.4) |
 | [heretic2](https://github.com/0lvin/heretic2) |  | 4.2 | 34 | 2026-12-22 |  | [release](https://github.com/0lvin/heretic2/releases/tag/8.71H17) |
 | [Heretic2R](https://github.com/m-x-d/Heretic2R) | PC | 4.2 | 288 | 2026-08-21 |  | [release](https://github.com/m-x-d/Heretic2R/releases/tag/R6) |
-| [HPEngine](https://github.com/artemnikonov/hpengine) | PC | 4.2 | 108 | 2026-12-22 |  | [release](https://github.com/artemnikonov/hpengine/releases/tag/v1.4.5) |
-| [Jagged Alliance Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) ⚠️ | PC | 4.2 | 557 | 2026-12-21 |  | [release](https://github.com/ja2-stracciatella/ja2-stracciatella/releases/tag/v0.22.1) |
+| [HPEngine](https://github.com/artemnikonov/hpengine) | PC | 4.2 | 111 | 2026-12-22 |  | [release](https://github.com/artemnikonov/hpengine/releases/tag/v1.4.5) |
+| [Jagged Alliance Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) ⚠️ | PC | 4.2 | 556 | 2026-12-21 |  | [release](https://github.com/ja2-stracciatella/ja2-stracciatella/releases/tag/v0.22.1) |
 | [Katawa Shoujo (Katawa Shoujo: Re-Engineered)](https://github.com/fleetingheart/ksre) | PC | 4.2 | 129 | 2026-11-28 |  | [release](https://github.com/fleetingheart/ksre/releases/tag/v2.0.5) |
 | [KeeperRL](https://github.com/miki151/keeperrl) |  | 4.2 | 1.0k | 2025-10-27 |  | [release](https://github.com/miki151/keeperrl/releases/tag/1_0_hotfix_19) |
-| [Kenshi (MeitouClient)](https://github.com/VlcekM/MeitouClient) ⚠️ | PC | 4.2 | 502 | 2026-12-23 |  | [release](https://github.com/VlcekM/MeitouClient/releases/tag/launcher-v1.30.0) |
-| [Knack (Knack for PC (knack_pc))](https://github.com/AbdelmoumenDeghbouche/knack_pc) | PS4 | 4.2 | 78 | 2026-12-15 |  | [release](https://github.com/AbdelmoumenDeghbouche/knack_pc/releases/tag/v0.1.19) |
+| [Kenshi (MeitouClient)](https://github.com/VlcekM/MeitouClient) ⚠️ | PC | 4.2 | 516 | 2026-12-24 |  | [release](https://github.com/VlcekM/MeitouClient/releases/tag/launcher-v1.30.0) |
+| [Knack (Knack for PC (knack_pc))](https://github.com/AbdelmoumenDeghbouche/knack_pc) | PS4 | 4.2 | 77 | 2026-12-15 |  | [release](https://github.com/AbdelmoumenDeghbouche/knack_pc/releases/tag/v0.1.19) |
 | [LEGO Universe (DarkflameServer)](https://github.com/DarkflameUniverse/DarkflameServer) ⚠️ | PC | 4.2 | 772 | 2026-12-23 |  | [release](https://github.com/DarkflameUniverse/DarkflameServer/releases/tag/v3.4.0) |
 | [LinCity-NG: A city simulation game](https://github.com/lincity-ng/lincity-ng) ⚠️ | PC | 4.2 | 662 | 2026-12-12 |  | [release](https://github.com/lincity-ng/lincity-ng/releases/tag/lincity-ng-2.15.0) |
 | [Lix](https://github.com/SimonN/LixD) | PC | 4.2 | 168 | 2026-10-11 |  | [release](https://github.com/SimonN/LixD/releases/tag/v0.10.36) |
 | [machines](https://github.com/WiredForWar/machines) | PC | 4.2 | 53 | 2026-10-03 |  | [release](https://github.com/WiredForWar/machines/releases/tag/v1.7.5) |
 | [Marble Blast Gold (MBHaxe)](https://github.com/RandomityGuy/MBHaxe) ⚠️ | PC | 4.2 | 237 | 2026-12-13 |  | [release](https://github.com/RandomityGuy/MBHaxe/releases/tag/1.4.2-mbu) |
 | [MartyPC](https://github.com/dbalsom/martypc) | PC | 4.2 | 963 | 2026-09-07 |  | [release](https://github.com/dbalsom/martypc/releases/tag/0.4.1) |
+| [Metroid II: Return of Samus (AM2RLauncher)](https://github.com/AM2R-Community-Developers/AM2RLauncher) | PC | 4.2 | 555 | 2026-09-22 |  | [release](https://github.com/AM2R-Community-Developers/AM2RLauncher/releases/tag/2.3.0) |
 | [Mr.Boom](https://github.com/Javanaise/mrboom-libretro) ⚠️ | DOS | 4.2 | 233 | 2026-12-03 |  | [release](https://github.com/Javanaise/mrboom-libretro/releases/tag/5.5) |
-| [Need for Speed: Most Wanted (MostWanted-Android)](https://github.com/RanggaCasper/MostWanted-Android) ⚠️ | Mobile | 4.2 | 533 | 2026-11-09 |  | [release](https://github.com/RanggaCasper/MostWanted-Android/releases/tag/v1.4.0) |
+| [Need for Speed: Most Wanted (MostWanted-Android)](https://github.com/RanggaCasper/MostWanted-Android) ⚠️ | Mobile | 4.2 | 536 | 2026-11-09 |  | [release](https://github.com/RanggaCasper/MostWanted-Android/releases/tag/v1.4.0) |
 | [Neverball](https://github.com/Neverball/neverball) ⚠️ | PC | 4.2 | 459 | 2026-12-22 |  |  |
-| [OmegA-engine](https://github.com/Bishop-333/OmegA-engine) | PC | 4.2 | 39 | 2026-12-23 |  | [release](https://github.com/Bishop-333/OmegA-engine/releases/tag/v3.4.2) |
+| [OmegA-engine](https://github.com/Bishop-333/OmegA-engine) | PC | 4.2 | 39 | 2026-12-24 |  | [release](https://github.com/Bishop-333/OmegA-engine/releases/tag/v3.4.2) |
 | [OpenCrystalCaves](https://github.com/OpenCrystalCaves/OpenCrystalCaves) | DOS | 4.2 | 93 | 2026-12-22 |  | [release](https://github.com/OpenCrystalCaves/OpenCrystalCaves/releases/tag/0.7.0) |
-| [OpenE2140](https://github.com/OpenE2140/OpenE2140) | PC | 4.2 | 83 | 2026-12-13 |  | [release](https://github.com/OpenE2140/OpenE2140/releases/tag/release-20261122) |
-| [OpenJazz](https://github.com/AlisterT/openjazz) | DOS | 4.2 | 437 | 2026-09-01 |  | [release](https://github.com/AlisterT/openjazz/releases/tag/20260301) |
+| [OpenE2140](https://github.com/OpenE2140/OpenE2140) | PC | 4.2 | 83 | 2026-12-23 |  | [release](https://github.com/OpenE2140/OpenE2140/releases/tag/release-20261122) |
+| [OpenJazz](https://github.com/AlisterT/openjazz) | DOS | 4.2 | 438 | 2026-09-01 |  | [release](https://github.com/AlisterT/openjazz/releases/tag/20260301) |
 | [OpenKrush](https://github.com/IceReaper/OpenKrush) | PC | 4.2 | 132 | 2026-12-11 |  | [release](https://github.com/IceReaper/OpenKrush/releases/tag/playtest-20261211) |
-| [OpenMoHAA](https://github.com/openmoh/openmohaa) | PC | 4.2 | 901 | 2026-04-23 |  | [release](https://github.com/openmoh/openmohaa/releases/tag/v0.82.1) |
+| [OpenMoHAA](https://github.com/openmoh/openmohaa) | PC | 4.2 | 902 | 2026-04-23 |  | [release](https://github.com/openmoh/openmohaa/releases/tag/v0.82.1) |
 | [OpenReliant](https://github.com/OpenReliant/openreliant) | PC | 4.2 | 62 | 2026-12-21 |  | [release](https://github.com/OpenReliant/openreliant/releases/tag/v1.0.2) |
 | [OpenSA](https://github.com/Dzierzan/OpenSA) |  | 4.2 | 127 | 2026-12-13 |  | [release](https://github.com/Dzierzan/OpenSA/releases/tag/20230905) |
 | [OpenXvT](https://github.com/elyosh/OpenXvT) | PC | 4.2 | 78 | 2026-12-17 |  | [release](https://github.com/elyosh/OpenXvT/releases/tag/v0.0.6) |
 | [OPHD](https://github.com/OutpostUniverse/OPHD) |  | 4.2 | 151 | 2026-12-07 |  | [release](https://github.com/OutpostUniverse/OPHD/releases/tag/v0.8.10) |
 | [OutRun](https://github.com/ZgzInfinity/OutRun) | PC | 4.2 | 99 | 2026-10-11 |  | [release](https://github.com/ZgzInfinity/OutRun/releases/tag/v5.0-Windows) |
-| [Pharaoh (Akhenaten)](https://github.com/dalerank/Akhenaten) ⚠️ | PC | 4.2 | 557 | 2026-12-20 |  | [release](https://github.com/dalerank/Akhenaten/releases/tag/ra2611) |
+| [Pharaoh (Akhenaten)](https://github.com/dalerank/Akhenaten) ⚠️ | PC | 4.2 | 560 | 2026-12-20 |  | [release](https://github.com/dalerank/Akhenaten/releases/tag/ra2611) |
 | [Pokémon Brilliant Diamond](https://github.com/u2-bot/uDPRE) | Switch | 4.2 | 96 | 2026-11-14 |  | [release](https://github.com/u2-bot/uDPRE/releases/tag/v0.5.15) |
 | [Pokémon Colosseum (Colosseum Launcher)](https://github.com/chasem-dev/orre-launcher) ⚠️ | GameCube | 4.2 | 258 | 2026-12-23 |  | [release](https://github.com/chasem-dev/orre-launcher/releases/tag/v0.7.1) |
 | [Project I.G.I.: I'm Going In (OpenIGI)](https://github.com/OpenIGI/OpenIGI) ⚠️ | PC | 4.2 | 210 | 2026-11-26 |  | [release](https://github.com/OpenIGI/OpenIGI/releases/tag/v0.6.9) |
 | [Railroad Tycoon (Rails)](https://github.com/bluddy/rails) | DOS | 4.2 | 31 | 2026-12-21 |  | [release](https://github.com/bluddy/rails/releases/tag/v0.1.11) |
 | [RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) ⚠️ | PC | 4.2 | 1.9k | 2026-08-07 |  | [release](https://github.com/RobertBeckebans/RBDOOM-3-BFG/releases/tag/v1.6.0) |
-| [remc2](https://github.com/turican0/remc2) | DOS | 4.2 | 158 | 2026-12-12 |  | [release](https://github.com/turican0/remc2/releases/tag/0.99) |
+| [remc2](https://github.com/turican0/remc2) | DOS | 4.2 | 158 | 2026-12-23 |  | [release](https://github.com/turican0/remc2/releases/tag/0.99) |
 | [Return To The Roots](https://github.com/Return-To-The-Roots/s25client) ⚠️ | DOS | 4.2 | 613 | 2026-11-30 |  | [release](https://github.com/Return-To-The-Roots/s25client/releases/tag/v0.9.5) |
 | [Riiablo](https://github.com/collinsmith/riiablo) | PC | 4.2 | 1.1k | 2025-01-13 |  |  |
-| [Rotp-Fusion](https://github.com/BrokenRegistry/Rotp-Fusion) |  | 4.2 | 77 | 2026-12-23 |  | [release](https://github.com/BrokenRegistry/Rotp-Fusion/releases/tag/2026/12/23/0723) |
+| [Rotp-Fusion](https://github.com/BrokenRegistry/Rotp-Fusion) |  | 4.2 | 77 | 2026-12-24 |  | [release](https://github.com/BrokenRegistry/Rotp-Fusion/releases/tag/2026/12/24/0530) |
 | [Sengoku Basara 4 Sumeragi (Basara 4 PC)](https://github.com/razzconnect/basara4-native-pc) | PS4 | 4.2 | 104 | 2026-11-20 |  | [release](https://github.com/razzconnect/basara4-native-pc/releases/tag/v1.0.9) |
-| [Silkroad Online (OpenSRO)](https://github.com/opensro-dev/opensro) | PC | 4.2 | 143 | 2026-12-23 |  | [play](https://opensro.online/) · [release](https://github.com/opensro-dev/opensro/releases/tag/release-2026-12-23-5c15b6b75) |
+| [Silkroad Online (OpenSRO)](https://github.com/opensro-dev/opensro) | PC | 4.2 | 141 | 2026-12-24 |  | [play](https://opensro.online/) · [release](https://github.com/opensro-dev/opensro/releases/tag/release-2026-12-23-5c15b6b75) |
 | [simutrans](https://github.com/simutrans/simutrans) |  | 4.2 | 113 | 2026-12-23 |  | [release](https://github.com/simutrans/simutrans/releases/tag/Nightly) |
 | [Soldier of Fortune (openMERC)](https://github.com/sidreshot/openMERC) | PC | 4.2 | 111 | 2026-12-22 |  | [release](https://github.com/sidreshot/openMERC/releases/tag/v0.2.6) · [reddit](https://www.reddit.com/r/decomps/comments/1xff6aj/ "u/ZBCCRYPTOCURRENCY · 14 upvotes · 6 comments") |
 | [spearmint](https://github.com/clover-moe/spearmint) |  | 4.2 | 281 | 2026-05-25 |  | [release](https://github.com/clover-moe/spearmint/releases/tag/release-1.0.3) |
-| [Spirited Drive](https://github.com/BytesNRust/spirited-drive) | PC | 4.2 | 91 | 2026-12-23 |  | [release](https://github.com/BytesNRust/spirited-drive/releases/tag/v0.19.0) |
+| [Spirited Drive](https://github.com/BytesNRust/spirited-drive) | PC | 4.2 | 91 | 2026-12-24 |  | [release](https://github.com/BytesNRust/spirited-drive/releases/tag/v0.19.0) |
 | [Splinter Cell (EnhancedSC)](https://github.com/Joshhhuaaa/EnhancedSC) | PC | 4.2 | 651 | 2026-09-01 |  | [release](https://github.com/Joshhhuaaa/EnhancedSC/releases/tag/v1.4b) |
 | [Star Wars Episode I: The Phantom Menace (OpenPhantom)](https://github.com/OpenPhantom/OpenPhantom) | PC | 4.2 | 94 | 2026-12-21 |  | [release](https://github.com/OpenPhantom/OpenPhantom/releases/tag/i2.0.1-christmas-beta) |
-| [Super Mario 3D Land (3DNewLand)](https://github.com/gminustwo/3DNewLand) ⚠️ | 3DS | 4.2 | 210 | 2026-12-19 |  | [release](https://github.com/gminustwo/3DNewLand/releases/tag/v0.2.1) |
-| [Super Mario 64 (Mario 64 MR)](https://github.com/lucas-martinic/mario64mr) ⚠️ | N64 | 4.2 | 309 | 2026-12-10 |  | [release](https://github.com/lucas-martinic/mario64mr/releases/tag/v1.4) |
+| [Super Mario 3D Land (3DNewLand)](https://github.com/gminustwo/3DNewLand) ⚠️ | 3DS | 4.2 | 213 | 2026-12-19 |  | [release](https://github.com/gminustwo/3DNewLand/releases/tag/v0.2.1) |
+| [Super Mario 64 (Mario 64 MR)](https://github.com/lucas-martinic/mario64mr) ⚠️ | N64 | 4.2 | 311 | 2026-12-10 |  | [release](https://github.com/lucas-martinic/mario64mr/releases/tag/v1.4) |
+| [Tekken 3 (OpenKumite)](https://github.com/openkumite/openkumite) | PS1 | 4.2 | 61 | 2026-12-24 |  | [release](https://github.com/openkumite/openkumite/releases/tag/v0.13.1) |
 | [The Elder Scrolls II: Daggerfall (daggerfall-unity-android)](https://github.com/Vwing/daggerfall-unity-android) | PC | 4.2 | 178 | 2026-10-17 |  | [release](https://github.com/Vwing/daggerfall-unity-android/releases/tag/v1.1.1.9) |
-| [The Legend of Zelda: A Link to the Past (ALTTP-DX)](https://github.com/YeOldPress/alttp-dx) | SNES | 4.2 | 36 | 2026-11-30 |  | [release](https://github.com/YeOldPress/alttp-dx/releases/tag/v1.8.1) |
+| [The Legend of Zelda: A Link to the Past (ALTTP-DX)](https://github.com/YeOldPress/alttp-dx) | SNES | 4.2 | 36 | 2026-12-24 |  | [release](https://github.com/YeOldPress/alttp-dx/releases/tag/v1.8.2) |
 | [The Legend of Zelda: A Link to the Past (xander-haj)](https://github.com/xander-haj/Z3R) | SNES | 4.2 | 36 | 2026-11-14 |  | [release](https://github.com/xander-haj/Z3R/releases/tag/v0.2.4) |
 | [The Legend of Zelda: Ocarina of Time (HeyListen)](https://github.com/Sacrappy/HeyListen) ⚠️ | switch2 | 4.2 | 347 | 2026-12-18 |  | [release](https://github.com/Sacrappy/HeyListen/releases/tag/v0.4.4) |
-| [The Legend of Zelda: Ocarina of Time (Hookshot)](https://github.com/ItsNotRexed/Hookshot) ⚠️ | switch2 | 4.2 | 947 | 2026-11-22 |  | [release](https://github.com/ItsNotRexed/Hookshot/releases/tag/v3.0.2) |
+| [The Legend of Zelda: Ocarina of Time (Hookshot)](https://github.com/ItsNotRexed/Hookshot) ⚠️ | switch2 | 4.2 | 951 | 2026-11-22 |  | [release](https://github.com/ItsNotRexed/Hookshot/releases/tag/v3.0.2) |
 | [The Settlers I](https://github.com/freeserf/freeserf) ⚠️ | PC | 4.2 | 352 | 2026-12-10 |  | [release](https://github.com/freeserf/freeserf/releases/tag/v0.5) |
 | [The X-Files Game (Shiloh)](https://github.com/Asterber/shiloh) | PC | 4.2 | 47 | 2026-12-13 |  | [release](https://github.com/Asterber/shiloh/releases/tag/v0.3.8) |
 | [thinker](https://github.com/induktio/thinker) | PC | 4.2 | 167 | 2026-12-20 |  | [release](https://github.com/induktio/thinker/releases/tag/v5.6.2) |
-| [Torchlight (Torchlight Rekindled)](https://github.com/GreenSwampDweller/torchlight-rekindled) | PC / Xbox 360 | 4.2 | 105 | 2026-12-07 |  | [release](https://github.com/GreenSwampDweller/torchlight-rekindled/releases/tag/1.2.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xaxzwr/ "u/GreenSwampDweller · 20 upvotes · 24 comments") |
-| [Total Annihilation (Nanolathe)](https://github.com/nanolathe-gg/nanolathe) ⚠️ | PC | 4.2 | 272 | 2026-12-23 |  | [release](https://github.com/nanolathe-gg/nanolathe/releases/tag/v0.3.0) |
-| [Ultima 5](https://github.com/synthwave-pixel/ultima5) |  | 4.2 | 67 | 2026-12-20 |  | [release](https://github.com/synthwave-pixel/ultima5/releases/tag/v1.1.263) |
+| [Torchlight (Torchlight Rekindled)](https://github.com/GreenSwampDweller/torchlight-rekindled) | PC / Xbox 360 | 4.2 | 104 | 2026-12-07 |  | [release](https://github.com/GreenSwampDweller/torchlight-rekindled/releases/tag/1.2.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xaxzwr/ "u/GreenSwampDweller · 20 upvotes · 24 comments") |
+| [Total Annihilation (Nanolathe)](https://github.com/nanolathe-gg/nanolathe) ⚠️ | PC | 4.2 | 273 | 2026-12-23 |  | [release](https://github.com/nanolathe-gg/nanolathe/releases/tag/v0.3.0) |
+| [Ultima 5](https://github.com/synthwave-pixel/ultima5) |  | 4.2 | 68 | 2026-12-20 |  | [release](https://github.com/synthwave-pixel/ultima5/releases/tag/v1.1.263) |
 | [Ultima Online (CrossUO)](https://github.com/crossuo/crossuo) | PC | 4.2 | 183 | 2026-12-13 |  | [release](https://github.com/crossuo/crossuo/releases/tag/v2.0.10) |
-| [Unity Underground](https://github.com/Kweepa/OpenUnderground) |  | 4.2 | 54 | 2026-12-22 |  | [release](https://github.com/Kweepa/OpenUnderground/releases/tag/UUBuild5Dec2026) |
-| [Urban Assault (UA_source)](https://github.com/Marisa-Chan/UA_source) | PC | 4.2 | 141 | 2026-12-01 |  | [release](https://github.com/Marisa-Chan/UA_source/releases/tag/2023-02-14) |
+| [Unity Underground](https://github.com/Kweepa/OpenUnderground) |  | 4.2 | 54 | 2026-12-23 |  | [release](https://github.com/Kweepa/OpenUnderground/releases/tag/UUBuild5Dec2026) |
+| [Urban Assault (UA_source)](https://github.com/Marisa-Chan/UA_source) | PC | 4.2 | 141 | 2026-12-24 |  | [release](https://github.com/Marisa-Chan/UA_source/releases/tag/2023-02-14) |
 | [Warcraft: Orcs & Humans (War1gus)](https://github.com/Wargus/war1gus) | DOS | 4.2 | 144 | 2026-12-19 |  | [release](https://github.com/Wargus/war1gus/releases/tag/v3.3.2) |
-| [Omnispeak](https://github.com/sulix/omnispeak) | PC | 4.1 | 322 | 2026-12-12 |  | [release](https://github.com/sulix/omnispeak/releases/tag/v1.1) |
+| [Omnispeak](https://github.com/sulix/omnispeak) | DOS | 4.1 | 322 | 2026-12-12 |  | [release](https://github.com/sulix/omnispeak/releases/tag/v1.1) |
+| [Falltergeist](https://github.com/falltergeist/falltergeist) | PC | 4.0 | 885 | 2026-12-23 |  | [release](https://github.com/falltergeist/falltergeist/releases/tag/0.4.0) |
 | [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed) ⚠️ | PC | 4.0 | 1.5k | 2026-11-29 |  |  |
 | [Super Mario World (smw)](https://github.com/snesrev/smw) | SNES | 4.0 | 659 | 2026-12-09 |  | [release](https://github.com/snesrev/smw/releases/tag/v0.1) |
 | [Aces of the Pacific Enhanced](https://github.com/kylofon/acesofthepacific-enhanced) ⚠️ | PC | 4.0 | 40 | 2026-11-30 |  | [release](https://github.com/kylofon/acesofthepacific-enhanced/releases/tag/v0.5.0) |
 | [Alone in the Dark (Alone in the Dark: Classic Reborn)](https://github.com/nayo186/AloneInTheDarkClassicReborn) ⚠️ | PC | 4.0 | 87 | 2026-12-18 |  | [release](https://github.com/nayo186/AloneInTheDarkClassicReborn/releases/tag/v1.8.15) |
-| [Alone in the Dark (Alone In The Dark: Re-Haunted)](https://github.com/spacefarergames/AloneInTheDarkReHaunted) ⚠️ | PC | 4.0 | 169 | 2026-11-25 |  | [release](https://github.com/spacefarergames/AloneInTheDarkReHaunted/releases/tag/2.5.0.0110) |
+| [Alone in the Dark (Alone In The Dark: Re-Haunted)](https://github.com/spacefarergames/AloneInTheDarkReHaunted) ⚠️ | PC | 4.0 | 170 | 2026-11-25 |  | [release](https://github.com/spacefarergames/AloneInTheDarkReHaunted/releases/tag/2.5.0.0110) |
 | [AstroMenace](https://github.com/viewizard/astromenace) ⚠️ | PC | 4.0 | 300 | 2026-08-06 |  | [release](https://github.com/viewizard/astromenace/releases/tag/v1.4.3) |
 | [Atomic Bomberman (FPC Atomic)](https://github.com/PascalCorpsman/fpc_atomic) ⚠️ | PC | 4.0 | 64 | 2026-12-05 |  | [release](https://github.com/PascalCorpsman/fpc_atomic/releases/tag/0.14002) |
 | [BetterSpades](https://github.com/xtreme8000/BetterSpades) | PC | 4.0 | 289 | 2025-07-30 |  | [release](https://github.com/xtreme8000/BetterSpades/releases/tag/v0.1.5) |
 | [Bugdom](https://github.com/jorio/Bugdom) | PC | 4.0 | 520 | 2025-03-08 |  | [release](https://github.com/jorio/Bugdom/releases/tag/1.3.4) |
-| [Chrono Trigger (BelthasarProject)](https://github.com/TemplarServant/BelthasarProject) ⚠️ | SNES | 4.0 | 79 | 2026-12-23 |  |  |
+| [Chrono Trigger (BelthasarProject)](https://github.com/TemplarServant/BelthasarProject) ⚠️ | SNES | 4.0 | 79 | 2026-12-24 |  |  |
 | [Counter-Strike: Football](https://github.com/solcloud/Counter-Strike) | PC | 4.0 | 989 | 2025-09-09 |  | [release](https://github.com/solcloud/Counter-Strike/releases/tag/8.4.4) |
-| [Crash Bandicoot: The Wrath of Cortex (CrashWOC: NuWorld)](https://github.com/denzi-gh/crashwoc-nuworld) ⚠️ | PS2 | 4.0 | 127 | 2026-12-22 |  | [release](https://github.com/denzi-gh/crashwoc-nuworld/releases/tag/v0.11.3) |
-| [CTW-Native](https://github.com/official-kryo-to/ctw-native) ⚠️ | Mobile | 4.0 | 108 | 2026-12-22 |  | [release](https://github.com/official-kryo-to/ctw-native/releases/tag/v0.7.0) |
-| [Cyberpunk 2077 (CyPort)](https://github.com/Thijs2004/CyPort) ⚠️ | Mobile | 4.0 | 163 | 2026-12-14 |  | [release](https://github.com/Thijs2004/CyPort/releases/tag/v1.8) |
+| [Crash Bandicoot: The Wrath of Cortex (CrashWOC: NuWorld)](https://github.com/denzi-gh/crashwoc-nuworld) ⚠️ | PS2 | 4.0 | 127 | 2026-12-23 |  | [release](https://github.com/denzi-gh/crashwoc-nuworld/releases/tag/v0.11.3) |
+| [CTW-Native](https://github.com/official-kryo-to/ctw-native) ⚠️ | Mobile | 4.0 | 108 | 2026-12-23 |  | [release](https://github.com/official-kryo-to/ctw-native/releases/tag/v0.8.0) |
+| [Cyberpunk 2077 (CyPort)](https://github.com/Thijs2004/CyPort) ⚠️ | Mobile | 4.0 | 166 | 2026-12-14 |  | [release](https://github.com/Thijs2004/CyPort/releases/tag/v1.8) |
 | [ddnet t-client](https://github.com/TaterClient/TClient) ⚠️ | PC | 4.0 | 150 | 2026-11-03 |  | [release](https://github.com/TaterClient/TClient/releases/tag/V10.9.0) |
 | [Dead or Alive Xtreme 3 Fortune (doax3-fortune-pc)](https://github.com/negroISO/doax3-fortune-pc) ⚠️ | PS4 | 4.0 | 31 | 2026-12-03 |  |  |
-| [Deus Ex (DX RUST)](https://github.com/Grissyelda/dx-rust) ⚠️ | PC | 4.0 | 109 | 2026-12-23 |  |  |
+| [Deus Ex (DX RUST)](https://github.com/Grissyelda/dx-rust) ⚠️ | PC | 4.0 | 111 | 2026-12-24 |  |  |
 | [DGEngine](https://github.com/dgcor/DGEngine) |  | 4.0 | 271 | 2025-07-21 |  | [release](https://github.com/dgcor/DGEngine/releases/tag/v1.2) |
-| [Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped) ⚠️ | PC | 4.0 | 128 | 2026-12-23 |  | [release](https://github.com/psi29a/d2decomped/releases/tag/v0.18.0) |
+| [Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped) ⚠️ | PC | 4.0 | 129 | 2026-12-24 |  | [release](https://github.com/psi29a/d2decomped/releases/tag/v0.18.0) |
 | [DirPlayer](https://github.com/igorlira/dirplayer-rs) ⚠️ | PC | 4.0 | 430 | 2026-09-06 |  | [release](https://github.com/igorlira/dirplayer-rs/releases/tag/v0.8.1) |
-| [Discord Times](https://github.com/indicozy/razdor) ⚠️ | PC | 4.0 | 30 | 2026-12-22 |  | [release](https://github.com/indicozy/razdor/releases/tag/v1.7.5) |
+| [Discord Times](https://github.com/indicozy/razdor) ⚠️ | PC | 4.0 | 30 | 2026-12-23 |  | [release](https://github.com/indicozy/razdor/releases/tag/v1.7.5) |
 | [Dune II (Dune Dynasty)](https://github.com/gameflorist/dunedynasty) ⚠️ | PC | 4.0 | 182 | 2026-12-03 |  | [release](https://github.com/gameflorist/dunedynasty/releases/tag/v1.6.4) |
 | [EmperorReborn](https://github.com/azmawee/EmperorReborn) ⚠️ | PC | 4.0 | 67 | 2026-11-24 |  | [release](https://github.com/azmawee/EmperorReborn/releases/tag/v2.5) |
-| [Enter the Matrix (Enter the Matrix Remastered)](https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered) ⚠️ | og xbox | 4.0 | 116 | 2026-12-22 |  | [release](https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered/releases/tag/v1.0.4) |
+| [Enter the Matrix (Enter the Matrix Remastered)](https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered) ⚠️ | og xbox | 4.0 | 119 | 2026-12-23 |  | [release](https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered/releases/tag/v1.0.5) |
 | [Fable II (FableDroid)](https://github.com/hardsilinder/FableDroid) ⚠️ | Mobile | 4.0 | 61 | 2026-11-25 |  | [release](https://github.com/hardsilinder/FableDroid/releases/tag/v0.9.0) |
-| [Fight Night Champion (FNC Reborn Android)](https://github.com/zorcerer/fncreborn-android) | Xbox 360 | 4.0 | 11 | 2026-12-14 |  | [release](https://github.com/zorcerer/fncreborn-android/releases/tag/v2.0.2) |
-| [Flipendo](https://github.com/kroplabeskidu/flipendo) ⚠️ | PC | 4.0 | 73 | 2026-11-22 |  | [release](https://github.com/kroplabeskidu/flipendo/releases/tag/v1.11) |
+| [Fight Night Champion (FNC Reborn Android)](https://github.com/zorcerer/fncreborn-android) | Xbox 360 | 4.0 | 10 | 2026-12-14 |  | [release](https://github.com/zorcerer/fncreborn-android/releases/tag/v2.0.2) |
+| [Flipendo](https://github.com/kroplabeskidu/flipendo) ⚠️ | PC | 4.0 | 72 | 2026-11-22 |  | [release](https://github.com/kroplabeskidu/flipendo/releases/tag/v1.11) |
 | [freeserf.net](https://github.com/Pyrdacor/freeserf.net) ⚠️ | PC | 4.0 | 186 | 2026-12-14 |  | [release](https://github.com/Pyrdacor/freeserf.net/releases/tag/v2.2.13) |
-| [GnollHack](https://github.com/hyvanmielenpelit/GnollHack) ⚠️ | PC | 4.0 | 176 | 2026-12-23 |  | [release](https://github.com/hyvanmielenpelit/GnollHack/releases/tag/4.3.0-64) |
-| [GODZILLA (Minus Two)](https://github.com/gminustwo/minustwo) ⚠️ | PS4 | 4.0 | 46 | 2026-12-13 |  | [release](https://github.com/gminustwo/minustwo/releases/tag/v1.5) |
-| [Gran Turismo 4 (Gran Turismo 4 ReGPU)](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU) ⚠️ | PS2 | 4.0 | 80 | 2026-12-23 |  | [release](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.9.10-beta) |
+| [GnollHack](https://github.com/hyvanmielenpelit/GnollHack) ⚠️ | PC | 4.0 | 176 | 2026-12-24 |  | [release](https://github.com/hyvanmielenpelit/GnollHack/releases/tag/4.3.0-64) |
+| [GODZILLA (Minus Two)](https://github.com/gminustwo/minustwo) ⚠️ | PS4 | 4.0 | 47 | 2026-12-13 |  | [release](https://github.com/gminustwo/minustwo/releases/tag/v1.5) |
+| [Gran Turismo 4 (Gran Turismo 4 ReGPU)](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU) ⚠️ | PS2 | 4.0 | 80 | 2026-12-24 |  | [release](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.10.2-beta) |
 | [Guitar Hero (Guitar Dream Engine)](https://github.com/mbracali/prj-gd-engine) ⚠️ | PS2 | 4.0 | 127 | 2026-12-21 |  | [release](https://github.com/mbracali/prj-gd-engine/releases/tag/gdul/v1.1.20) |
-| [Hot Shots Tennis](https://github.com/FIZL0/opentennis) ⚠️ | PS2 | 4.0 | 31 | 2026-12-22 |  | [release](https://github.com/FIZL0/opentennis/releases/tag/v2.5.2) |
-| [Interstate '76 (I26)](https://github.com/vahokif/I26) ⚠️ | PC | 4.0 | 83 | 2026-12-12 |  | [release](https://github.com/vahokif/I26/releases/tag/v0.13.0) |
+| [Hot Shots Tennis](https://github.com/FIZL0/opentennis) ⚠️ | PS2 | 4.0 | 31 | 2026-12-23 |  | [release](https://github.com/FIZL0/opentennis/releases/tag/v2.5.2) |
+| [Interstate '76 (I26)](https://github.com/vahokif/I26) ⚠️ | PC | 4.0 | 85 | 2026-12-24 |  | [release](https://github.com/vahokif/I26/releases/tag/v0.13.0) |
 | [Knytt Stories (YKnytt)](https://github.com/youkaicountry/yknytt) ⚠️ | PC | 4.0 | 110 | 2026-11-30 |  | [release](https://github.com/youkaicountry/yknytt/releases/tag/0.7.3) |
 | [LEGO Dimensions (LEGO Dimensions PC)](https://github.com/vascon-es/lego-dimensions-pc) ⚠️ | PS4 | 4.0 | 53 | 2026-12-17 |  | [release](https://github.com/vascon-es/lego-dimensions-pc/releases/tag/v4.5.3) |
-| [Little Big Adventure 2 (Twinsen's Odyssey)](https://github.com/LBALab/lba2-classic-community) ⚠️ | PC | 4.0 | 128 | 2026-12-22 |  | [release](https://github.com/LBALab/lba2-classic-community/releases/tag/v0.13.2) |
+| [Little Big Adventure 2 (Twinsen's Odyssey)](https://github.com/LBALab/lba2-classic-community) ⚠️ | PC | 4.0 | 129 | 2026-12-24 |  | [release](https://github.com/LBALab/lba2-classic-community/releases/tag/v0.13.2) |
 | [LittleBigPlanet 3 (LBPPC)](https://github.com/emurphy04/LBPPC) ⚠️ | PS4 | 4.0 | 137 | 2026-12-02 |  | [release](https://github.com/emurphy04/LBPPC/releases/tag/v0.2.0) |
 | [Magic Balls](https://github.com/turican0/MagicBalls) |  | 4.0 | 27 | 2026-10-28 |  | [release](https://github.com/turican0/MagicBalls/releases/tag/v261027-0) |
 | [Magic Carpet 2 (Magic Carpet 2 HD)](https://github.com/thobbsinteractive/magic-carpet-2-hd) ⚠️ | PC | 4.0 | 129 | 2026-12-20 |  | [release](https://github.com/thobbsinteractive/magic-carpet-2-hd/releases/tag/0.9.27.0-beta-stable-vr) |
 | [maxr](https://github.com/maxr-dot-org/maxr) ⚠️ | PC | 4.0 | 52 | 2026-12-05 |  | [release](https://github.com/maxr-dot-org/maxr/releases/tag/release-0.2.17) |
 | [ME3Tweaks Mod Manager](https://github.com/ME3Tweaks/ME3TweaksModManager) | PC | 4.0 | 195 | 2026-07-30 |  | [release](https://github.com/ME3Tweaks/ME3TweaksModManager/releases/tag/9.2.2.138) |
 | [MediEvil (MediEvil Dan’s Revival)](https://github.com/BevelTipDrip/medievil-dans-revival) ⚠️ | PS4 | 4.0 | 134 | 2026-12-22 |  | [release](https://github.com/BevelTipDrip/medievil-dans-revival/releases/tag/v2.5.3) |
-| [MegaGlest](https://github.com/MegaGlest/megaglest-source) ⚠️ | PC | 4.0 | 424 | 2026-05-31 |  | [release](https://github.com/MegaGlest/megaglest-source/releases/tag/3.13.0) |
+| [MegaGlest](https://github.com/MegaGlest/megaglest-source) ⚠️ | PC | 4.0 | 425 | 2026-05-31 |  | [release](https://github.com/MegaGlest/megaglest-source/releases/tag/3.13.0) |
 | [Metroid Prime Hunters (MphRead)](https://github.com/NoneGiven/MphRead) | DS | 4.0 | 121 | 2026-06-09 |  | [release](https://github.com/NoneGiven/MphRead/releases/tag/0.35.0.0) |
 | [Moon Child (Moon Child FE)](https://github.com/MorsGames/MoonChildFE) | PC | 4.0 | 85 | 2026-08-12 |  | [release](https://github.com/MorsGames/MoonChildFE/releases/tag/v1.1.1) |
-| [Open Annihilation](https://github.com/open-annihilation/open-annihilation) ⚠️ | PC | 4.0 | 127 | 2026-12-22 |  | [release](https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.9) |
+| [Open Annihilation](https://github.com/open-annihilation/open-annihilation) ⚠️ | PC | 4.0 | 127 | 2026-12-24 |  | [release](https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.11) |
 | [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE) ⚠️ |  | 4.0 | 1.7k | 2025-12-16 |  |  |
 | [OutRun (CannonBall DX)](https://github.com/Endprodukt/cannonball-dx) ⚠️ | Arcade | 4.0 | 137 | 2026-10-07 |  | [release](https://github.com/Endprodukt/cannonball-dx/releases/tag/1.04) |
-| [Pokemon Emerald (Bravely Emerald HD-2D)](https://github.com/marcoscodas/bravely-emerald) ⚠️ | GBA | 4.0 | 194 | 2026-12-19 |  | [release](https://github.com/marcoscodas/bravely-emerald/releases/tag/v1.0.3) |
-| [Race Driver: GRID](https://github.com/PipeKnight/drig-race-driver) ⚠️ | PC | 4.0 | 72 | 2026-12-23 |  | [release](https://github.com/PipeKnight/drig-race-driver/releases/tag/v0.1.3) |
+| [Pokemon Emerald (Bravely Emerald HD-2D)](https://github.com/marcoscodas/bravely-emerald) ⚠️ | GBA | 4.0 | 195 | 2026-12-19 |  | [release](https://github.com/marcoscodas/bravely-emerald/releases/tag/v1.0.3) |
+| [Race Driver: GRID](https://github.com/PipeKnight/drig-race-driver) ⚠️ | PC | 4.0 | 73 | 2026-12-24 |  | [release](https://github.com/PipeKnight/drig-race-driver/releases/tag/v0.1.3) |
 | [Rampage: Total Destruction](https://github.com/jjmhalew/RampageRE) ⚠️ | PS2 | 4.0 | 77 | 2026-12-15 |  | [release](https://github.com/jjmhalew/RampageRE/releases/tag/v1.2.9) |
 | [Ratchet & Clank (ReRAC)](https://github.com/re-rac/rerac) ⚠️ | PS2 | 4.0 | 119 | 2026-11-10 |  |  |
 | [REBLIVION](https://github.com/themuffinator/REBLIVION) | PC | 4.0 | 12 | 2026-12-18 |  | [release](https://github.com/themuffinator/REBLIVION/releases/tag/v0.2.0) |
-| [Romanov's Vengeance](https://github.com/MustaphaTR/Romanovs-Vengeance) |  | 4.0 | 351 | 2025-07-26 |  | [release](https://github.com/MustaphaTR/Romanovs-Vengeance/releases/tag/playtest-20241215) |
+| [Romanov's Vengeance](https://github.com/MustaphaTR/Romanovs-Vengeance) |  | 4.0 | 350 | 2025-07-26 |  | [release](https://github.com/MustaphaTR/Romanovs-Vengeance/releases/tag/playtest-20241215) |
 | [ScummVM AI Upscale](https://github.com/fleccy/scummvm-ai-upscale) |  | 4.0 | 25 | 2026-11-18 |  | [release](https://github.com/fleccy/scummvm-ai-upscale/releases/tag/v0.12.0) |
 | [SeriousSamClassic-VK](https://github.com/tx00100xt/SeriousSamClassic-VK) | PC | 4.0 | 168 | 2026-01-14 |  | [release](https://github.com/tx00100xt/SeriousSamClassic-VK/releases/tag/1.10.7) |
 | [Sheep, Dog 'n' Wolf (Sheep, Dog 'n' Wolf: Rewooled)](https://github.com/SDW-Community/Sheep-Dog-n-Wolf-Rewooled) ⚠️ | PS1 | 4.0 | 49 | 2026-12-04 |  | [release](https://github.com/SDW-Community/Sheep-Dog-n-Wolf-Rewooled/releases/tag/v1.1.5) |
 | [Space Empires 4](https://github.com/lowlevelmetal/OpenSE4) |  | 4.0 | 21 | 2026-10-16 |  |  |
-| [Star Wars: Battlefront I + II (openbf)](https://github.com/sprucey149/openbf) ⚠️ | PS2 | 4.0 | 59 | 2026-12-23 |  | [release](https://github.com/sprucey149/openbf/releases/tag/v0.4.1) · [reddit](https://www.reddit.com/r/decomps/comments/1x9jake/ "None · None upvotes · None comments") |
+| [Star Wars: Battlefront I + II (openbf)](https://github.com/sprucey149/openbf) ⚠️ | PS2 | 4.0 | 60 | 2026-12-23 |  | [release](https://github.com/sprucey149/openbf/releases/tag/v0.4.1) · [reddit](https://www.reddit.com/r/decomps/comments/1x9jake/ "None · None upvotes · None comments") |
 | [Super Mario Land 2: 6 Golden Coins](https://github.com/patricksmill/sml2-rs) ⚠️ | Game Boy | 4.0 | 32 | 2026-12-01 |  | [release](https://github.com/patricksmill/sml2-rs/releases/tag/v0.4.1) |
 | [Test Drive Enhanced](https://github.com/kylofon/testdrive-enhanced) ⚠️ | DOS | 4.0 | 35 | 2026-11-30 |  | [release](https://github.com/kylofon/testdrive-enhanced/releases/tag/v1.2.0) |
 | [Test Drive III Enhanced](https://github.com/kylofon/testdrive3-enhanced) ⚠️ | DOS | 4.0 | 47 | 2026-11-30 |  | [release](https://github.com/kylofon/testdrive3-enhanced/releases/tag/v0.4.0) |
-| [The House of the Dead (ReWrithe)](https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe) ⚠️ | Arcade | 4.0 | 195 | 2026-11-14 |  | [release](https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe/releases/tag/v1.4.1) |
+| [The House of the Dead (ReWrithe)](https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe) ⚠️ | Arcade | 4.0 | 198 | 2026-11-14 |  | [release](https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe/releases/tag/v1.4.1) |
 | [The Legend of Zelda: Link's Awakening (2019 remake) (ZLAA)](https://github.com/timbo722/ZLAA) | Switch | 4.0 | 10 | 2026-12-23 |  | [release](https://github.com/timbo722/ZLAA/releases/tag/v0.7.1) |
-| [The Legend of Zelda: Ocarina of Time (HookLink)](https://github.com/dsi-hub/HookLink) ⚠️ | switch2 | 4.0 | 173 | 2026-12-22 |  | [release](https://github.com/dsi-hub/HookLink/releases/tag/v7.0) |
-| [The Lord of the Rings: The Battle for Middle-earth II (OpenBFME)](https://github.com/Open-BFME/openbfme-godot) ⚠️ | PC | 4.0 | 101 | 2026-12-22 |  | [release](https://github.com/Open-BFME/openbfme-godot/releases/tag/v0.4.12) · [reddit](https://www.reddit.com/r/decomps/comments/1xag8lk/ "u/DaisyHasaCat · 54 upvotes · 13 comments") |
-| [The Sims 2 (NeoTS2)](https://github.com/Asli-s/NeoTS2) ⚠️ | PC | 4.0 | 141 | 2026-12-22 |  | [release](https://github.com/Asli-s/NeoTS2/releases/tag/v0.4.3) |
+| [The Legend of Zelda: Ocarina of Time (HookLink)](https://github.com/dsi-hub/HookLink) ⚠️ | switch2 | 4.0 | 174 | 2026-12-22 |  | [release](https://github.com/dsi-hub/HookLink/releases/tag/v7.0) |
+| [The Legend of Zelda: Oracle of Ages (ooa-godot)](https://github.com/SHOEGAZEssb/ooa-godot) | Game Boy Color | 4.0 | 22 | 2026-12-23 |  | [release](https://github.com/SHOEGAZEssb/ooa-godot/releases/tag/v0.0.8) |
+| [The Lord of the Rings: The Battle for Middle-earth II (OpenBFME)](https://github.com/Open-BFME/openbfme-godot) ⚠️ | PC | 4.0 | 101 | 2026-12-24 |  | [release](https://github.com/Open-BFME/openbfme-godot/releases/tag/v0.4.12) · [reddit](https://www.reddit.com/r/decomps/comments/1xag8lk/ "u/DaisyHasaCat · 54 upvotes · 13 comments") |
+| [The Sims 2 (NeoTS2)](https://github.com/Asli-s/NeoTS2) ⚠️ | PC | 4.0 | 145 | 2026-12-23 |  | [release](https://github.com/Asli-s/NeoTS2/releases/tag/v0.4.4) |
 | [The Wing of Madoola](https://github.com/nfroggy/openmadoola) | NES | 4.0 | 26 | 2026-12-18 |  | [release](https://github.com/nfroggy/openmadoola/releases/tag/v1.26) |
-| [Ultimate MK3 PC](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) ⚠️ | Arcade | 4.0 | 94 | 2026-12-19 |  |  |
+| [Ultimate MK3 PC](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) ⚠️ | Arcade | 4.0 | 95 | 2026-12-19 |  |  |
 | [Urban Chaos (OpenChaos)](https://github.com/UltimaBeaR/OpenChaos) ⚠️ | PC | 4.0 | 37 | 2026-11-04 |  | [release](https://github.com/UltimaBeaR/OpenChaos/releases/tag/v1.0.2) |
 | [Woody Woodpecker: Escape from Buzz Buzzard Park](https://github.com/jjmhalew/WoodyRE) ⚠️ | PC | 4.0 | 42 | 2026-12-13 |  | [release](https://github.com/jjmhalew/WoodyRE/releases/tag/v1.0.12) |
 | [Zoo Tycoon 1 engine (zt1-engine)](https://github.com/AlexC1991/zt1-engine) | PC | 4.0 | 23 | 2026-12-23 |  | [release](https://github.com/AlexC1991/zt1-engine/releases/tag/v2026.12.20) · [reddit](https://www.reddit.com/r/decomps/comments/1x6gzxk/ "u/Batty25111 · 17 upvotes · 3 comments") |
 | [Ballance (Ballanced)](https://github.com/doyaGu/Ballanced) | PC | 3.9 | 54 | 2026-12-23 |  | [release](https://github.com/doyaGu/Ballanced/releases/tag/v0.3.0) |
-| [Fallout: New Vegas (nv-rs)](https://github.com/slaterain/nv-rs) ⚠️ | PC | 3.9 | 431 | 2026-12-12 |  | [release](https://github.com/slaterain/nv-rs/releases/tag/v1.1) |
-| [GLKeeper](https://github.com/codenamecpp/GLKeeper) | PC | 3.9 | 51 | 2026-10-17 |  |  |
+| [GLKeeper](https://github.com/codenamecpp/GLKeeper) | PC | 3.9 | 52 | 2026-10-17 |  |  |
 | [guac](https://github.com/aabalke/guac) | DS | 3.9 | 238 | 2026-08-13 |  | [release](https://github.com/aabalke/guac/releases/tag/v0.0.4) |
 | [Jackie Chan Stuntmaster (ReChan)](https://github.com/SilverwireGames/ReChan) | PS1 | 3.9 | 86 | 2026-12-12 |  | [release](https://github.com/SilverwireGames/ReChan/releases/tag/v1.0.3) |
-| [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) | Mobile | 3.9 | 90 | 2026-12-22 |  | [release](https://github.com/b3dgs/lionheart-remake/releases/tag/v1.3.0) |
+| [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) | Mobile | 3.9 | 90 | 2026-12-24 |  | [release](https://github.com/b3dgs/lionheart-remake/releases/tag/v1.3.0) |
 | [Street Fighter III: 3rd Strike [3SXW]](https://github.com/guimaraf/3sxw) | PS2 | 3.9 | 76 | 2026-12-07 |  | [release](https://github.com/guimaraf/3sxw/releases/tag/v1.1.2) |
-| [Tekken 3 (OpenKumite)](https://github.com/openkumite/openkumite) | PS1 | 3.9 | 61 | 2026-12-23 |  | [release](https://github.com/openkumite/openkumite/releases/tag/v0.12.0) |
-| [OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) ⚠️ | PC | 3.8 | 899 | 2026-12-23 |  |  |
-| [OpenKeeper](https://github.com/tonihele/OpenKeeper) ⚠️ | PC | 3.8 | 524 | 2026-12-23 |  |  |
+| [OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) ⚠️ | PC | 3.8 | 901 | 2026-12-23 |  |  |
+| [OpenKeeper](https://github.com/tonihele/OpenKeeper) ⚠️ | PC | 3.8 | 525 | 2026-12-23 |  |  |
 | [Skate 3 (Skate 3 Rust Engine)](https://github.com/SK8-ENGINE/skate-3-rust-engine) ⚠️ | Xbox 360 | 3.8 | 823 | 2026-10-09 |  |  |
-| [Atlantis: The Lost Tales (Atlantis Native)](https://github.com/ripleyXLR8/atlantis-native) ⚠️ | PC | 3.8 | 25 | 2026-12-20 |  | [release](https://github.com/ripleyXLR8/atlantis-native/releases/tag/v1.0.5) |
-| [Bak-Again](https://github.com/stellargames/bakagain) ⚠️ | PC | 3.8 | 22 | 2026-12-23 |  |  |
-| [Big Red Racing (Big Red Report)](https://github.com/BigRedReport/bigredreport) ⚠️ | PC | 3.8 | 16 | 2026-12-22 |  | [release](https://github.com/BigRedReport/bigredreport/releases/tag/v1.2.16) |
-| [Castlevania: Remnants of Darkness](https://github.com/GianImpr/Castlevania-Remnants-of-Darkness) | PS2 | 3.8 | 298 | 2026-12-20 |  | [release](https://github.com/GianImpr/Castlevania-Remnants-of-Darkness/releases/tag/v0.1.1-demo) |
-| [Chasm-Reverse](https://github.com/Panzerschrek/Chasm-Reverse) | DOS | 3.8 | 182 | 2025-12-09 |  | [release](https://github.com/Panzerschrek/Chasm-Reverse/releases/tag/0.3) |
+| [Atlantis: The Lost Tales (Atlantis Native)](https://github.com/ripleyXLR8/atlantis-native) ⚠️ | PC | 3.8 | 27 | 2026-12-20 |  | [release](https://github.com/ripleyXLR8/atlantis-native/releases/tag/v1.0.5) |
+| [Bak-Again](https://github.com/stellargames/bakagain) ⚠️ | PC | 3.8 | 22 | 2026-12-24 |  |  |
+| [Big Red Racing (Big Red Report)](https://github.com/BigRedReport/bigredreport) ⚠️ | PC | 3.8 | 17 | 2026-12-24 |  | [release](https://github.com/BigRedReport/bigredreport/releases/tag/v1.5) |
+| [Castlevania: Remnants of Darkness](https://github.com/GianImpr/Castlevania-Remnants-of-Darkness) | PS2 | 3.8 | 298 | 2026-12-23 |  | [release](https://github.com/GianImpr/Castlevania-Remnants-of-Darkness/releases/tag/v0.1.1-demo) |
+| [Chasm-Reverse](https://github.com/Panzerschrek/Chasm-Reverse) | DOS | 3.8 | 183 | 2025-12-09 |  | [release](https://github.com/Panzerschrek/Chasm-Reverse/releases/tag/0.3) |
 | [Crash Team Racing (ctr-rs)](https://github.com/elipp/ctr-rs) ⚠️ | PS1 | 3.8 | 17 | 2026-12-19 |  | [release](https://github.com/elipp/ctr-rs/releases/tag/v0.3.13) |
-| [cyrus](https://github.com/michidk/cyrus) ⚠️ | PC | 3.8 | 21 | 2026-12-22 |  | [release](https://github.com/michidk/cyrus/releases/tag/v1.14.0) |
+| [cyrus](https://github.com/michidk/cyrus) ⚠️ | PC | 3.8 | 21 | 2026-12-24 |  | [release](https://github.com/michidk/cyrus/releases/tag/v1.14.0) |
 | [Dead or Alive Xtreme 3 Scarlet (doax3-scarlet-pc)](https://github.com/negroISO/doax3-scarlet-pc) ⚠️ | PS4 | 3.8 | 24 | 2026-12-05 |  |  |
 | [Digimon World 3 (Digimon World 3: Definitive Edition)](https://github.com/al4xdev/digimon-world-3-definitive-edition) ⚠️ | PS1 | 3.8 | 29 | 2026-12-22 |  | [release](https://github.com/al4xdev/digimon-world-3-definitive-edition/releases/tag/v0.9.6) |
 | [Dragon Ball Z: Burst Limit (Dragon Burst)](https://github.com/dfdx047/Dragon-Burst) ⚠️ | Mobile | 3.8 | 29 | 2026-11-10 |  | [release](https://github.com/dfdx047/Dragon-Burst/releases/tag/v0.2.2) |
-| [ETGold](https://github.com/krazyjakee/etgold) ⚠️ | PC | 3.8 | 4 | 2026-12-22 |  | [release](https://github.com/krazyjakee/etgold/releases/tag/v0.3.7) |
+| [ETGold](https://github.com/krazyjakee/etgold) ⚠️ | PC | 3.8 | 4 | 2026-12-24 |  | [release](https://github.com/krazyjakee/etgold/releases/tag/v0.3.8) |
 | [galaxy-eggbert](https://github.com/openeggbert/galaxy-eggbert) ⚠️ | Mobile | 3.8 | 4 | 2026-11-14 |  | [release](https://github.com/openeggbert/galaxy-eggbert/releases/tag/v0.5.0) |
+| [Geometry Wars: Retro Evolved 2 (geow2)](https://github.com/techknight/geow2) ⚠️ | Xbox 360 | 3.8 | 10 | 2026-10-29 |  | [release](https://github.com/techknight/geow2/releases/tag/v1.2.6) |
 | [Herculan](https://github.com/kevinfoley/Herculan) ⚠️ | PC | 3.8 | 29 | 2026-12-23 |  | [release](https://github.com/kevinfoley/Herculan/releases/tag/v2.0.1) |
 | [Homeworld (Homeworld: Unbound)](https://github.com/bearstonem/Homeworld) | PC | 3.8 | 16 | 2026-08-02 |  | [release](https://github.com/bearstonem/Homeworld/releases/tag/unbound-0.14) |
 | [Jade Cocoon: Story of the Tamamayu (Jade Cocoon on Bevy)](https://github.com/ufodriverr/jade-cocoon-bevy-public-v1) ⚠️ | PS1 | 3.8 | 13 | 2026-10-24 |  | [release](https://github.com/ufodriverr/jade-cocoon-bevy-public-v1/releases/tag/v1.1.2) |
@@ -2812,26 +2812,25 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [Super Mario 64 [Infinite Mario 64 Ever]](https://github.com/Brawmario/infinite-mario-64-ever) | N64 | 3.8 | 16 | 2026-01-18 |  | [release](https://github.com/Brawmario/infinite-mario-64-ever/releases/tag/v0.1.5) |
 | [System Shock (Citadel)](https://github.com/JosiahJack/Citadel) | PC | 3.8 | 174 | 2025-10-05 |  |  |
 | [The Legend of Zelda: Oracle of Ages / Oracle of Seasons (Epoch & Equinox)](https://github.com/ZakyPew/epoch-equinox) ⚠️ | Game Boy Color | 3.8 | 29 | 2026-09-27 |  | [release](https://github.com/ZakyPew/epoch-equinox/releases/tag/v0.7.3) |
-| [The Legend of Zelda: Oracle of Ages / Oracle of Seasons (ooa-godot)](https://github.com/SHOEGAZEssb/ooa-godot) ⚠️ | Game Boy Color | 3.8 | 22 | 2026-12-22 |  | [release](https://github.com/SHOEGAZEssb/ooa-godot/releases/tag/v0.0.8) |
 | [DOOM64-EX-Plus-Enhanced](https://github.com/Styd051/DOOM64-EX-Plus-Enhanced) | N64 | 3.7 | 55 | 2026-08-27 |  | [release](https://github.com/Styd051/DOOM64-EX-Plus-Enhanced/releases/tag/V1.0.0.1) |
 | [Enigma](https://github.com/Enigma-Game/Enigma) | PC | 3.7 | 174 | 2026-09-17 |  | [release](https://github.com/Enigma-Game/Enigma/releases/tag/1.30) |
 | [F-117A Nighthawk Stealth Fighter 2.0 (F-117A Stealth Fighter Enhanced)](https://github.com/kylofon/F117-2Enhanced) ⚠️ | PC | 3.7 | 57 | 2026-11-30 |  | [release](https://github.com/kylofon/F117-2Enhanced/releases/tag/v0.4.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xgoei7/ "u/kkania · 9 upvotes · 0 comments") |
 | [Jedi Knight II: Jedi Outcast (JK XR)](https://github.com/Team-Beef-Studios/JKXR) | PC | 3.7 | 171 | 2026-06-10 |  | [release](https://github.com/Team-Beef-Studios/JKXR/releases/tag/v1.2.0) |
 | [mc2](https://github.com/alariq/mc2) | PC | 3.7 | 171 | 2026-08-30 |  | [release](https://github.com/alariq/mc2/releases/tag/v0.1.3) |
-| [MDK (mdk-sdl)](https://github.com/nautilusbits/mdk-sdl) ⚠️ | PC | 3.7 | 132 | 2026-12-23 |  | [release](https://github.com/nautilusbits/mdk-sdl/releases/tag/v2.0.0) |
+| [MDK (mdk-sdl)](https://github.com/nautilusbits/mdk-sdl) ⚠️ | PC | 3.7 | 134 | 2026-12-23 |  | [release](https://github.com/nautilusbits/mdk-sdl/releases/tag/v2.0.0) |
 | [Mighty Mike](https://github.com/jorio/MightyMike) | PC | 3.7 | 218 | 2025-12-07 |  | [release](https://github.com/jorio/MightyMike/releases/tag/v3.0.2) |
 | [q2tools-220](https://github.com/qbism/q2tools-220) |  | 3.7 | 83 | 2026-06-14 |  | [release](https://github.com/qbism/q2tools-220/releases/tag/v05-30-26) |
 | [Shortline railroad](https://github.com/konovalov-aleks/reSL) | DOS | 3.7 | 46 | 2026-08-08 |  | [release](https://github.com/konovalov-aleks/reSL/releases/tag/release-1.1.3) |
 | [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) ⚠️ | Saturn | 3.7 | 53 | 2026-12-16 |  | [release](https://github.com/jnmartin84/sonic-r/releases/tag/v1.1) |
-| [Stronghold Crusader (OpenSHC)](https://github.com/sourcehold/OpenSHC) ⚠️ | PC | 3.7 | 66 | 2026-12-19 |  | [release](https://github.com/sourcehold/OpenSHC/releases/tag/v0.1.0-alpha) |
+| [Stronghold Crusader (OpenSHC)](https://github.com/sourcehold/OpenSHC) ⚠️ | PC | 3.7 | 67 | 2026-12-19 |  | [release](https://github.com/sourcehold/OpenSHC/releases/tag/v0.1.0-alpha) |
 | [Super Smash Bros. Melee (Desktop Melee)](https://github.com/Mwrnk/desktop-melee) ⚠️ | PC | 3.7 | 49 | 2026-11-08 |  | [release](https://github.com/Mwrnk/desktop-melee/releases/tag/v0.1.3) |
-| [Thirdeye](https://github.com/psi29a/thirdeye) |  | 3.7 | 37 | 2026-08-11 |  | [release](https://github.com/psi29a/thirdeye/releases/tag/thirdeye-0.89.0) |
+| [Thirdeye](https://github.com/psi29a/thirdeye) |  | 3.7 | 38 | 2026-08-11 |  | [release](https://github.com/psi29a/thirdeye/releases/tag/thirdeye-0.89.0) |
 | [1oom](https://github.com/1oom-fork/1oom) | PC | 3.5 | 123 | 2026-12-22 |  | [release](https://github.com/1oom-fork/1oom/releases/tag/v1.11.9) |
-| [Diablo II (Redivivus)](https://github.com/jaenster/redivivus) | PC | 3.5 | 130 | 2026-12-23 |  | [release](https://github.com/jaenster/redivivus/releases/tag/v0.1.0) |
+| [Diablo II (Redivivus)](https://github.com/jaenster/redivivus) | PC | 3.5 | 136 | 2026-12-23 |  | [release](https://github.com/jaenster/redivivus/releases/tag/v0.1.0) |
 | [DreeRally](https://github.com/enriquesomolinos/DreeRally) | PC | 3.5 | 105 | 2026-11-17 |  |  |
 | [ForsakenX](https://github.com/ForsakenX/forsaken) | PC | 3.5 | 185 | 2026-12-04 |  | [release](https://github.com/ForsakenX/forsaken/releases/tag/v.1.18.2547) |
-| [Forza Horizon 2 (Lavender Shift)](https://github.com/arcanite24/lavender-shift) | Xbox 360 | 3.5 | 64 | 2026-11-19 |  | [release](https://github.com/arcanite24/lavender-shift/releases/tag/v0.2.0) |
-| [Grand Theft Auto IV](https://github.com/master4824/gta4-reversed) |  | 3.5 | 33 | 2026-12-17 |  | [release](https://github.com/master4824/gta4-reversed/releases/tag/v0.1.1-alpha) |
+| [Forza Horizon 2 (Lavender Shift)](https://github.com/arcanite24/lavender-shift) | Xbox 360 | 3.5 | 65 | 2026-11-19 |  | [release](https://github.com/arcanite24/lavender-shift/releases/tag/v0.2.0) |
+| [Grand Theft Auto IV](https://github.com/master4824/gta4-reversed) |  | 3.5 | 35 | 2026-12-17 |  | [release](https://github.com/master4824/gta4-reversed/releases/tag/v0.1.1-alpha) |
 | [Hydro Thunder (Hydro Thunder Online)](https://github.com/LANCommander/HydroThunderOnline) | Arcade | 3.5 | 31 | 2026-12-03 |  | [release](https://github.com/LANCommander/HydroThunderOnline/releases/tag/v1.1.0) |
 | [lilium-voyager](https://github.com/clover-moe/lilium-voyager) | PC | 3.5 | 64 | 2026-10-31 |  | [release](https://github.com/clover-moe/lilium-voyager/releases/tag/v1.40) |
 | [Mars - The Ultimate Fighter (Mars3D)](https://github.com/jval1972/Mars3D) | PC | 3.5 | 40 | 2026-11-11 |  | [release](https://github.com/jval1972/Mars3D/releases/tag/1.0.13.755) |
@@ -2840,7 +2839,7 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [q2repro](https://github.com/Paril/q2repro) |  | 3.5 | 71 | 2026-11-18 |  | [release](https://github.com/Paril/q2repro/releases/tag/nightly) |
 | [Radix: Beyond the Void](https://github.com/jval1972/Rad-X) | DOS | 3.5 | 46 | 2026-11-10 |  | [release](https://github.com/jval1972/Rad-X/releases/tag/1.2.21.755) |
 | [Resident Evil 2](https://github.com/OpenBiohazard2/OpenBiohazard2) | PC | 3.5 | 304 | 2026-08-17 |  |  |
-| [Runescape (2003)](https://github.com/2003scape/rsc-c) | PC | 3.5 | 138 | 2026-10-19 |  | [release](https://github.com/2003scape/rsc-c/releases/tag/mudclient177-rev1) |
+| [Runescape (2003)](https://github.com/2003scape/rsc-c) | PC | 3.5 | 139 | 2026-10-19 |  | [release](https://github.com/2003scape/rsc-c/releases/tag/mudclient177-rev1) |
 | [Speed Haste (GLSpeed)](https://github.com/jval1972/Speed) | PC | 3.5 | 35 | 2026-11-10 |  | [release](https://github.com/jval1972/Speed/releases/tag/1.0.4.745) |
 | [The Great Escape in C](https://github.com/dpt/The-Great-Escape-in-C) | PC | 3.5 | 133 | 2026-12-02 |  | [release](https://github.com/dpt/The-Great-Escape-in-C/releases/tag/risc-os-0.95) |
 | [UnderworldGodot](https://github.com/hankmorgan/UnderworldGodot) ⚠️ | DOS | 3.5 | 341 | 2026-12-19 |  |  |
@@ -2859,26 +2858,25 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [Test Drive II Enhanced](https://github.com/kylofon/testdrive2-enhanced) ⚠️ | DOS | 3.5 | 27 | 2026-11-30 |  | [release](https://github.com/kylofon/testdrive2-enhanced/releases/tag/v0.4.0) |
 | [Call of Duty: Black Ops (WebGPU))](https://github.com/SwagSoftware/KisakBlack) | Xbox 360 | 3.4 | 249 | 2026-11-14 |  |  |
 | [Diablo II (D2MOO)](https://github.com/ThePhrozenKeep/D2MOO) | PC | 3.4 | 214 | 2026-12-03 |  |  |
-| [Ryzom Core](https://github.com/ryzom/ryzomcore) |  | 3.4 | 489 | 2026-12-22 |  |  |
-| [Zero-K](https://github.com/ZeroK-RTS/Zero-K) |  | 3.4 | 894 | 2026-12-23 |  |  |
+| [Ryzom Core](https://github.com/ryzom/ryzomcore) |  | 3.4 | 490 | 2026-12-23 |  |  |
+| [Zero-K](https://github.com/ZeroK-RTS/Zero-K) |  | 3.4 | 895 | 2026-12-24 |  |  |
 | [Atomic Bomberman (Atomic Bomberman — Modern)](https://github.com/elraro/atomic-bomberman) ⚠️ | PC | 3.4 | 35 | 2026-12-22 |  | [release](https://github.com/elraro/atomic-bomberman/releases/tag/v1.1) |
 | [Beasts and Bumpkins](https://github.com/JonMagon/BBTools) | PC | 3.4 | 23 | 2026-11-04 |  | [release](https://github.com/JonMagon/BBTools/releases/tag/BBMissionEditor) |
 | [Big Red Racing (OpenRedRacing)](https://github.com/nynjardin/OpenRedRacing) | PC | 3.4 | 17 | 2026-10-22 |  | [release](https://github.com/nynjardin/OpenRedRacing/releases/tag/v0.8) |
-| [Fallout 2 (Fallout 2: Community Engine)](https://github.com/fallout2-ce/fallout2-ce) ⚠️ | PC | 3.4 | 189 | 2026-12-23 |  |  |
-| [Freegish](https://github.com/freegish/freegish) ⚠️ | PC | 3.4 | 93 | 2026-12-05 |  | [release](https://github.com/freegish/freegish/releases/tag/v2.0.0) |
-| [God of War: Chains of Olympus](https://github.com/arnaldolima1/gow-chains-of-olympus-pc) ⚠️ | PSP | 3.4 | 56 | 2026-10-16 |  |  |
+| [Fallout 2 (Fallout 2: Community Engine)](https://github.com/fallout2-ce/fallout2-ce) ⚠️ | PC | 3.4 | 189 | 2026-12-24 |  |  |
+| [Freegish](https://github.com/freegish/freegish) ⚠️ | PC | 3.4 | 94 | 2026-12-05 |  | [release](https://github.com/freegish/freegish/releases/tag/v2.0.0) |
 | [Hazard 1998](https://github.com/EuclidVsGauss/HazardRevenge) |  | 3.4 | 3 | 2026-12-14 |  | [release](https://github.com/EuclidVsGauss/HazardRevenge/releases/tag/v0.95) |
-| [Kirby's Return to Dream Land Deluxe (Kirby Redream)](https://github.com/josiahg2502-glitch/Kirby-Redream) ⚠️ | Switch | 3.4 | 36 | 2026-11-07 |  | [release](https://github.com/josiahg2502-glitch/Kirby-Redream/releases/tag/v1.0.0) |
-| [Minecraft: Java Edition (Horizon Android)](https://github.com/GoyDevv/Horizon-Android) ⚠️ | Mobile | 3.4 | 189 | 2026-12-23 |  | [release](https://github.com/GoyDevv/Horizon-Android/releases/tag/v1.0.1) |
+| [Kirby's Return to Dream Land Deluxe (Kirby Redream)](https://github.com/josiahg2502-glitch/Kirby-Redream) ⚠️ | Switch | 3.4 | 37 | 2026-11-07 |  | [release](https://github.com/josiahg2502-glitch/Kirby-Redream/releases/tag/v1.0.0) |
+| [Minecraft: Java Edition (Horizon Android)](https://github.com/GoyDevv/Horizon-Android) ⚠️ | Mobile | 3.4 | 192 | 2026-12-23 |  | [release](https://github.com/GoyDevv/Horizon-Android/releases/tag/v1.0.1) |
 | [OpenMB](https://github.com/cookgreen/OpenMB) |  | 3.4 | 149 | 2026-07-21 |  | [release](https://github.com/cookgreen/OpenMB/releases/tag/googletransapi-2.2.1) |
 | [The Legend of Zelda: Oracle of Ages / Seasons (oracles-nx)](https://github.com/toniisound/oracles-nx) | Game Boy Color | 3.4 | 17 | 2026-10-10 |  | [release](https://github.com/toniisound/oracles-nx/releases/tag/1.0) |
-| [atomiks](https://github.com/carstene1ns/atomiks) | PC | 3.1 | 2 | 2026-07-17 |  |  |
+| [atomiks](https://github.com/carstene1ns/atomiks) | PC | 3.1 | 3 | 2026-07-17 |  |  |
 | [Billy Frontier](https://github.com/jorio/BillyFrontier) | PC | 3.1 | 42 | 2025-12-07 |  | [release](https://github.com/jorio/BillyFrontier/releases/tag/v1.1.1) |
 | [Cro-Mag Rally](https://github.com/jorio/CroMagRally) | PC | 3.1 | 181 | 2025-08-26 |  | [release](https://github.com/jorio/CroMagRally/releases/tag/3.0.1) |
 | [Doom II RPG (DoomIIRPG-RE)](https://github.com/Erick194/DoomIIRPG-RE) | Mobile | 3.1 | 106 | 2025-07-09 |  | [release](https://github.com/Erick194/DoomIIRPG-RE/releases/tag/v.0.1) |
 | [FreeFT](https://github.com/nadult/FreeFT) | PC | 3.1 | 196 | 2025-11-29 |  | [release](https://github.com/nadult/FreeFT/releases/tag/linux-deps-1) |
 | [Link's Awakening (Switch)](https://github.com/Owen-Splat/las-decomp) | Switch | 3.1 | 14 | 2026-03-21 |  | [release](https://github.com/Owen-Splat/las-decomp/releases/tag/v0.4) |
-| [LovePlus+ (lp-engine)](https://github.com/gage-marshall/lp-engine) ⚠️ | DS | 3.1 | 18 | 2026-10-18 |  | [release](https://github.com/gage-marshall/lp-engine/releases/tag/v0.1.0) |
+| [LovePlus+ (lp-engine)](https://github.com/gage-marshall/lp-engine) ⚠️ | DS | 3.1 | 19 | 2026-10-18 |  | [release](https://github.com/gage-marshall/lp-engine/releases/tag/v0.1.0) |
 | [Nanosaur II: Hatchling (Nanosaur 2)](https://github.com/jorio/Nanosaur2) | PC | 3.1 | 110 | 2025-12-07 |  | [release](https://github.com/jorio/Nanosaur2/releases/tag/v2.1.0) |
 | [Need for Speed: Most Wanted](https://github.com/MagicIbrar/nfsmw-unity) ⚠️ | PC | 3.1 | 26 | 2026-10-25 |  |  |
 | [Street Rod](https://github.com/kylofon/street-rod-sdl3) ⚠️ | DOS | 3.1 | 15 | 2026-11-30 |  | [release](https://github.com/kylofon/street-rod-sdl3/releases/tag/v0.2.0) |
@@ -2886,7 +2884,7 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [Test Drive III](https://github.com/kylofon/test-drive-3-sdl3) ⚠️ | DOS | 3.1 | 19 | 2026-11-30 |  | [release](https://github.com/kylofon/test-drive-3-sdl3/releases/tag/v0.2.0) |
 | [Antares](https://github.com/arescentral/antares) |  | 3.0 | 114 | 2026-11-03 |  |  |
 | [Grand Theft Auto 2](https://github.com/CriminalRETeam/gta2_re) | PC | 3.0 | 179 | 2026-12-08 |  |  |
-| [Panzer Dragoon Saga](https://github.com/yaz0r/Azel) | Saturn | 3.0 | 193 | 2026-12-20 |  |  |
+| [Panzer Dragoon Saga](https://github.com/yaz0r/Azel) | Saturn | 3.0 | 194 | 2026-12-20 |  |  |
 | [Test Drive II](https://github.com/kylofon/test-drive-2-sdl3) ⚠️ | DOS | 3.0 | 10 | 2026-09-18 |  | [release](https://github.com/kylofon/test-drive-2-sdl3/releases/tag/v0.1.0) |
 | [OpenTPW](https://github.com/OpenTPW/OpenTPW) |  | 2.8 | 167 | 2026-09-07 |  |  |
 | [Raiders of the Lost Ark (Raiders2600 (fully co…)](https://github.com/halkuncode/Raiders2600) | Atari 2600 | 2.8 | 178 | 2026-03-03 |  |  |
@@ -2896,10 +2894,10 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [parabellum](https://github.com/andreapavoni/parabellum) |  | 2.6 | 30 | 2026-09-25 |  |  |
 | [qfusion](https://github.com/Warsow/qfusion) |  | 2.6 | 81 | 2026-12-20 |  |  |
 | [quakeforge](https://github.com/quakeforge/quakeforge) |  | 2.6 | 74 | 2026-10-10 |  |  |
-| [Ratchet & Clank (rac1-decomp (OpenRAC))](https://github.com/OpenRAC/rac1-decomp) | PS2 | 2.6 | 90 | 2026-12-23 |  |  |
-| [rebellion2](https://github.com/davidadas/rebellion2) | PC | 2.6 | 82 | 2026-12-22 |  |  |
+| [Ratchet & Clank (rac1-decomp (OpenRAC))](https://github.com/OpenRAC/rac1-decomp) | PS2 | 2.6 | 90 | 2026-12-24 |  |  |
+| [rebellion2](https://github.com/davidadas/rebellion2) | PC | 2.6 | 83 | 2026-12-23 |  |  |
 | [BtBuilder](https://github.com/dulsi/btbuilder) |  | 2.4 | 51 | 2026-06-05 |  |  |
-| [Bully: Scholarship Edition (bully-re)](https://github.com/LiquidSnake0/bully-re) | Xbox 360 | 2.4 | 20 | 2026-12-22 |  |  |
+| [Bully: Scholarship Edition (bully-re)](https://github.com/LiquidSnake0/bully-re) | Xbox 360 | 2.4 | 22 | 2026-12-22 |  |  |
 | [Dungeon Keeper Remake](https://github.com/Themperror/Dungeon-Keeper-Remake) |  | 2.4 | 40 | 2026-03-29 |  |  |
 | [mint-arena](https://github.com/clover-moe/mint-arena) |  | 2.4 | 42 | 2026-04-07 |  |  |
 | [retruxx](https://github.com/mindflower/retruxx) | PC | 2.4 | 18 | 2026-10-15 |  |  |
@@ -2909,7 +2907,7 @@ Clean-room or reverse-engineered reimplementations of a game's engine; usually n
 | [Ms. Pac-Man (mspacman500 (arcade -> 68k transcode))](https://github.com/jotd666/mspacman500) | Arcade | 2.2 | 12 | 2026-08-05 |  |  |
 | [Panzer Dragoon Saga](https://github.com/blythos/pds-tools) | Sega Saturn | 2.2 | 10 | 2026-07-15 |  |  |
 | [SimCity 4 (DeSCAi4)](https://github.com/CadenKalez/DeSCAi4) ⚠️ | PC | 2.2 | 16 | 2026-10-30 |  |  |
-| [Tony Hawk's Underground 2 (thug2-decomp)](https://github.com/CanuckAussieKev/thug2-decomp) ⚠️ | PC | 2.2 | 19 | 2026-12-23 |  |  |
+| [Tony Hawk's Underground 2 (thug2-decomp)](https://github.com/CanuckAussieKev/thug2-decomp) ⚠️ | PC | 2.2 | 19 | 2026-12-24 |  |  |
 | [twin-e](https://github.com/LBALab/twin-e) |  | 2.2 | 93 | 2025-08-31 |  |  |
 | [Final Fantasy IV (3D Remake)](https://github.com/GlitchedDeveloper/Babil-Decompilation-Project) | DS | 2.0 | 9 | 2025-08-10 |  |  |
 | [Hopmon](https://github.com/Teofil98/OpenHopmon) |  | 2.0 | 3 | 2025-11-04 |  |  |
@@ -2922,14 +2920,14 @@ Games that run in a browser tab (WebAssembly / JS ports).
 | Game | Platform | Score | ⭐ | Last commit | Progress | Links |
 |---|---|---|---|---|---|---|
 | [Cricket 07 (Cricket 07 in the browser)](https://github.com/Dhaiwat10/cricket07-browser) | PC | 4.3 | 257 | 2026-11-08 |  |  |
-| [Gran Turismo 2 (Gran Turismo 2 PC, VR & Browser)](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) ⚠️ | PS1 | 4.2 | 262 | 2026-12-20 |  | [play](https://ydubr-gt2.surge.sh/) · [release](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/tag/v1.3.0) |
+| [Gran Turismo 2 (Gran Turismo 2 PC, VR & Browser)](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) ⚠️ | PS1 | 4.2 | 263 | 2026-12-20 |  | [play](https://ydubr-gt2.surge.sh/) · [release](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/tag/v1.3.0) |
 | [Grand Theft Auto IV (gta4-web, WebAssembly)](https://github.com/itzzace/gta4-web) | Xbox 360 | 4.2 | 112 | 2026-12-22 |  | [release](https://github.com/itzzace/gta4-web/releases/tag/v0.1.11) |
-| [Grand Theft Auto: Vice City (reVCDOS)](https://github.com/Lolendor/reVCDOS) | PC | 4.2 | 435 | 2026-05-29 |  | [play](https://dos.zone/revcdos) |
+| [Grand Theft Auto: Vice City (reVCDOS)](https://github.com/Lolendor/reVCDOS) | PC | 4.2 | 436 | 2026-05-29 |  | [play](https://dos.zone/revcdos) |
 | [lba2remake](https://github.com/LBALab/lba2remake) | DOS | 4.2 | 292 | 2026-04-17 |  |  |
-| [LEGO Island (isle.pizza (Emscripten build of isle-portable))](https://github.com/isledecomp/isle.pizza) | PC | 4.2 | 57 | 2026-12-22 |  |  |
-| [OpenMCM2](https://github.com/crspytopgn/openmcm2) | PC | 4.2 | 58 | 2026-12-23 |  | [release](https://github.com/crspytopgn/openmcm2/releases/tag/v0.9.14) |
-| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | Mobile | 4.2 | 70 | 2026-12-23 |  | [release](https://github.com/crspytopgn/opensgolf/releases/tag/v0.9.27) |
-| [Pokémon Emerald (pokeemerald-wasm)](https://github.com/tripplyons/pokeemerald-wasm) | GBA | 4.2 | 327 | 2026-09-20 |  |  |
+| [LEGO Island (isle.pizza (Emscripten build of isle-portable))](https://github.com/isledecomp/isle.pizza) | PC | 4.2 | 57 | 2026-12-24 |  |  |
+| [OpenMCM2](https://github.com/crspytopgn/openmcm2) | PC | 4.2 | 59 | 2026-12-23 |  | [release](https://github.com/crspytopgn/openmcm2/releases/tag/v0.9.17) |
+| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | Mobile | 4.2 | 71 | 2026-12-23 |  | [release](https://github.com/crspytopgn/opensgolf/releases/tag/v0.9.28) |
+| [Pokémon Emerald (pokeemerald-wasm)](https://github.com/tripplyons/pokeemerald-wasm) | GBA | 4.2 | 328 | 2026-09-20 |  |  |
 | [Celeste (celeste-wasm / Webleste)](https://github.com/MercuryWorkshop/celeste-wasm) | PC | 4.1 | 281 | 2026-11-19 |  | [play](https://celeste.r58playz.dev/) · [release](https://github.com/MercuryWorkshop/celeste-wasm/releases/tag/latest) |
 | [Banished (Un-Banished)](https://github.com/tanepiper/unbanished) ⚠️ | PC | 4.0 | 37 | 2026-10-27 |  | [play](https://tanepiper.github.io/unbanished/) · [release](https://github.com/tanepiper/unbanished/releases/tag/v0.5.0) · [reddit](https://www.reddit.com/r/decomps/comments/1x9w77w/ "None · None upvotes · None comments") |
 | [Booym (decomp)](https://oldkid.net/booym) | PC | 4.0 |  |  |  | [play](https://oldkid.net/booym/) · [reddit](https://www.reddit.com/r/decomps/comments/1x96zkd/ "None · None upvotes · None comments") |
@@ -2990,7 +2988,7 @@ Games that run in a browser tab (WebAssembly / JS ports).
 | [Kino der Toten (GoofyAhhBro69420 mirror)](https://goofyahhbro69420.github.io/COD-ZOMBIES) ⚠️ | PC | 3.8 |  |  |  | [play](https://goofyahhbro69420.github.io/COD-ZOMBIES/) |
 | [Weltendämmerung (weltendaemmerung (spec-driven RE + web port))](https://github.com/s-macke/weltendaemmerung) ⚠️ | Commodore 64/8-bit | 3.8 | 22 | 2026-12-19 |  |  |
 | [Cyber Troopers Virtual-On (Virtual-On-Web)](https://github.com/Solid7s/Virtual-On-Web) | Arcade | 3.7 | 1 | 2026-11-05 |  | [play](https://solid7s.github.io/Virtual-On-Web/) · [release](https://github.com/Solid7s/Virtual-On-Web/releases/tag/v0.1.0) · [reddit](https://www.reddit.com/r/decomps/comments/1x9b2mw/ "None · None upvotes · None comments") |
-| [Terraria (terraria-wasm / Terrarium)](https://github.com/MercuryWorkshop/terraria-wasm) | PC | 3.7 | 204 | 2025-06-15 |  | [play](https://terraria.mercurywork.shop/) · [release](https://github.com/MercuryWorkshop/terraria-wasm/releases/tag/1.0) |
+| [Terraria (terraria-wasm / Terrarium)](https://github.com/MercuryWorkshop/terraria-wasm) | PC | 3.7 | 203 | 2025-06-15 |  | [play](https://terraria.mercurywork.shop/) · [release](https://github.com/MercuryWorkshop/terraria-wasm/releases/tag/1.0) |
 | [Battle City (Browser reimplementation)](https://github.com/vgrichina/battlecity) ⚠️ | NES | 3.5 | 17 | 2026-05-07 |  |  |
 
 ## Decompilations
@@ -2999,53 +2997,54 @@ Source-code reconstructions (matching or functional) of the original game binary
 
 | Game | Platform | Score | ⭐ | Last commit | Progress | Links |
 |---|---|---|---|---|---|---|
-| [Sonic the Hedgehog / Sonic the Hedgehog 2 (2013, decompilation)](https://github.com/RSDKModding/RSDKv4-Decompilation) | Mobile | 4.5 | 1.2k | 2026-10-28 |  | [release](https://github.com/RSDKModding/RSDKv4-Decompilation/releases/tag/1.3.3) |
-| [3ds (Azahar)](https://github.com/azahar-emu/azahar) | 3DS | 4.4 | 9.0k | 2026-12-21 |  | [release](https://github.com/azahar-emu/azahar/releases/tag/2127.1.1) |
+| [Sonic the Hedgehog / Sonic the Hedgehog 2 (2013, decompilation)](https://github.com/RSDKModding/RSDKv4-Decompilation) | Mobile | 4.5 | 1.2k | 2026-12-23 |  | [release](https://github.com/RSDKModding/RSDKv4-Decompilation/releases/tag/1.3.3) |
+| [3ds (Azahar)](https://github.com/azahar-emu/azahar) | 3DS | 4.4 | 9.1k | 2026-12-21 |  | [release](https://github.com/azahar-emu/azahar/releases/tag/2127.1.1) |
 | [Cemu](https://github.com/cemu-project/Cemu) | Wii U | 4.4 | 10.4k | 2026-12-22 |  | [release](https://github.com/cemu-project/Cemu/releases/tag/v2.6) |
 | [melonDS](https://github.com/melonDS-emu/melonDS) | DS | 4.4 | 5.3k | 2026-12-10 |  | [release](https://github.com/melonDS-emu/melonDS/releases/tag/1.1) |
 | [Resident Evil - Code: Veronica X](https://github.com/AshfordFamily/recvx-decomp) | PS2 | 4.2 | 315 | 2026-11-06 |  | [release](https://github.com/AshfordFamily/recvx-decomp/releases/tag/dependency) |
-| [Sonic Mania](https://github.com/RSDKModding/Sonic-Mania-Decompilation) | PC | 4.2 | 859 | 2026-12-10 |  | [release](https://github.com/RSDKModding/Sonic-Mania-Decompilation/releases/tag/v1.1.1) · [video](https://www.youtube.com/watch?v=CSPhyjHt79Y) |
-| [Sonic Mania (RSDKv5-Decompilation)](https://github.com/RSDKModding/RSDKv5-Decompilation) | PC | 4.2 | 592 | 2026-10-03 |  | [release](https://github.com/RSDKModding/RSDKv5-Decompilation/releases/tag/v1.1.1) |
+| [Sonic Mania](https://github.com/RSDKModding/Sonic-Mania-Decompilation) | PC | 4.2 | 860 | 2026-12-10 |  | [release](https://github.com/RSDKModding/Sonic-Mania-Decompilation/releases/tag/v1.1.1) · [video](https://www.youtube.com/watch?v=CSPhyjHt79Y) |
+| [Sonic Mania (RSDKv5-Decompilation)](https://github.com/RSDKModding/RSDKv5-Decompilation) | PC | 4.2 | 592 | 2026-12-23 |  | [release](https://github.com/RSDKModding/RSDKv5-Decompilation/releases/tag/v1.1.1) |
 | [Angband](https://github.com/angband/angband) | DS | 4.2 | 1.6k | 2026-12-22 |  | [release](https://github.com/angband/angband/releases/tag/4.2.6) |
 | [BizHawk](https://github.com/TASEmulators/BizHawk) | Arcade | 4.2 | 2.9k | 2026-12-22 |  | [release](https://github.com/TASEmulators/BizHawk/releases/tag/2.11.1) |
-| [Castlevania: Symphony of the Night](https://github.com/Xeeynamo/sotn-decomp) | PS1 | 4.2 | 1.3k | 2026-12-22 |  | [release](https://github.com/Xeeynamo/sotn-decomp/releases/tag/cc1-psx-26) |
-| [Eglantine](https://github.com/Eglantine-Community/Eglantine) ⚠️ | switch2 | 4.2 | 6.9k | 2026-12-20 |  | [release](https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0) |
+| [Castlevania: Symphony of the Night](https://github.com/Xeeynamo/sotn-decomp) | PS1 | 4.2 | 1.3k | 2026-12-24 |  | [release](https://github.com/Xeeynamo/sotn-decomp/releases/tag/cc1-psx-26) |
+| [Eglantine](https://github.com/Eglantine-Community/Eglantine) ⚠️ | switch2 | 4.2 | 6.9k | 2026-12-24 |  | [release](https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0) |
 | [Gopher64](https://github.com/gopher64/gopher64) | N64 | 4.2 | 1.4k | 2026-12-22 |  | [release](https://github.com/gopher64/gopher64/releases/tag/v1.2.6) |
-| [Jak & Daxter](https://github.com/open-goal/jak-project) | PS2 | 4.2 | 3.7k | 2026-12-23 |  | [release](https://github.com/open-goal/jak-project/releases/tag/v0.3.9) · [video](https://youtu.be/K84UUMnkJc4) |
+| [Jak & Daxter](https://github.com/open-goal/jak-project) | PS2 | 4.2 | 3.7k | 2026-12-24 |  | [release](https://github.com/open-goal/jak-project/releases/tag/v0.3.9) · [video](https://youtu.be/K84UUMnkJc4) |
 | [Lemuroid](https://github.com/Swordfish90/Lemuroid) | Mobile | 4.2 | 4.6k | 2026-12-23 |  | [release](https://github.com/Swordfish90/Lemuroid/releases/tag/1.17.0) |
-| [Lichii](https://github.com/zortos293/Lichii) ⚠️ | Switch | 4.2 | 11.0k | 2026-12-23 |  | [release](https://github.com/zortos293/Lichii/releases/tag/build-731) |
-| [Pokémon Gold and Silver (Pokémon Polished Crystal)](https://github.com/Rangi42/polishedcrystal) | Game Boy Color | 4.2 | 1.7k | 2026-12-22 |  | [release](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3) |
+| [Lichii](https://github.com/zortos293/Lichii) ⚠️ | Switch | 4.2 | 11.0k | 2026-12-24 |  | [release](https://github.com/zortos293/Lichii/releases/tag/build-753) |
+| [Pokémon Gold and Silver (Pokémon Polished Crystal)](https://github.com/Rangi42/polishedcrystal) | Game Boy Color | 4.2 | 1.7k | 2026-12-24 |  | [release](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3) |
 | [The Legend of Zelda: Majora's Mask (2 Ship 2 Harkinian)](https://github.com/2ship2harkinian/2ship2harkinian) | N64 | 4.2 | 2.6k | 2026-12-01 |  | [release](https://github.com/2ship2harkinian/2ship2harkinian/releases/tag/5.0.1) |
 | [The Legend of Zelda: Ocarina of Time (Ship of Harkinian)](https://github.com/HarbourMasters/Shipwright) ⚠️ | N64 | 4.2 | 6.3k | 2026-12-20 |  | [release](https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.3) · [video](https://www.youtube.com/watch?v=u-EhRErOpHE) |
 | [The Legend of Zelda: Ocarina of Time](https://github.com/zeldaret/oot) | N64 | 4.0 | 5.8k | 2026-12-09 |  |  |
 | [Command & Conquer: Red Alert 2 (Phobos)](https://github.com/Phobos-developers/Phobos) | PC | 4.0 | 517 | 2026-12-22 |  | [release](https://github.com/Phobos-developers/Phobos/releases/tag/v0.4.0.2) |
-| [Counter-Strike](https://github.com/FWGS/cs16-client) | PC | 4.0 | 554 | 2026-12-16 |  |  |
-| [Counter-Strike (ReGameDLL_CS)](https://github.com/rehlds/ReGameDLL_CS) | PC | 4.0 | 830 | 2026-12-09 |  | [release](https://github.com/rehlds/ReGameDLL_CS/releases/tag/5.30.0.814) |
-| [Crash Team Racing (CTR Native)](https://github.com/CTR-tools/ctr-native) | PS1 | 4.0 | 462 | 2026-12-23 |  |  |
-| [FinalBurn Neo](https://github.com/finalburnneo/FBNeo) ⚠️ | Arcade | 4.0 | 1.6k | 2026-12-23 |  | [release](https://github.com/finalburnneo/FBNeo/releases/tag/latest) |
-| [FreeJ2ME-Plus](https://github.com/TASEmulators/freej2me-plus) | Mobile | 4.0 | 239 | 2026-12-22 |  | [release](https://github.com/TASEmulators/freej2me-plus/releases/tag/nightlies) |
+| [Counter-Strike](https://github.com/FWGS/cs16-client) | PC | 4.0 | 555 | 2026-12-16 |  |  |
+| [Counter-Strike (ReGameDLL_CS)](https://github.com/rehlds/ReGameDLL_CS) | PC | 4.0 | 831 | 2026-12-09 |  | [release](https://github.com/rehlds/ReGameDLL_CS/releases/tag/5.30.0.814) |
+| [Crash Team Racing (CTR Native)](https://github.com/CTR-tools/ctr-native) | PS1 | 4.0 | 461 | 2026-12-24 |  |  |
+| [FinalBurn Neo](https://github.com/finalburnneo/FBNeo) ⚠️ | Arcade | 4.0 | 1.6k | 2026-12-24 |  | [release](https://github.com/finalburnneo/FBNeo/releases/tag/latest) |
+| [FreeJ2ME-Plus](https://github.com/TASEmulators/freej2me-plus) | Mobile | 4.0 | 239 | 2026-12-23 |  | [release](https://github.com/TASEmulators/freej2me-plus/releases/tag/nightlies) |
 | [Gran Turismo 3: A-Spec (GT3 PC Enhanced)](https://github.com/Silentwarior112/GT3-PC-ENHANCED) | PS2 | 4.0 | 317 | 2026-12-13 |  | [release](https://github.com/Silentwarior112/GT3-PC-ENHANCED/releases/tag/1.0.4) |
-| [Half-Life (ReHLDS)](https://github.com/rehlds/ReHLDS) | PC | 4.0 | 893 | 2026-11-16 |  | [release](https://github.com/rehlds/ReHLDS/releases/tag/3.15.0.896) |
-| [jgenesis](https://github.com/jsgroth/jgenesis) | Genesis | 4.0 | 429 | 2026-12-23 |  | [release](https://github.com/jsgroth/jgenesis/releases/tag/v0.15.1) |
-| [KEmulator (KEmulator nnmod)](https://github.com/shinovon/KEmulator) | Mobile | 4.0 | 530 | 2026-12-21 |  | [release](https://github.com/shinovon/KEmulator/releases/tag/v2.22.1) |
-| [Legend of Dragoon](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) | PS1 | 4.0 | 614 | 2026-12-15 |  | [release](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0) |
+| [Half-Life (ReHLDS)](https://github.com/rehlds/ReHLDS) | PC | 4.0 | 894 | 2026-11-16 |  | [release](https://github.com/rehlds/ReHLDS/releases/tag/3.15.0.896) |
+| [jgenesis](https://github.com/jsgroth/jgenesis) | Genesis | 4.0 | 430 | 2026-12-23 |  | [release](https://github.com/jsgroth/jgenesis/releases/tag/v0.15.1) |
+| [KEmulator (KEmulator nnmod)](https://github.com/shinovon/KEmulator) | Mobile | 4.0 | 533 | 2026-12-21 |  | [release](https://github.com/shinovon/KEmulator/releases/tag/v2.22.1) |
+| [Legend of Dragoon](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) | PS1 | 4.0 | 615 | 2026-12-15 |  | [release](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0) |
 | [Lego Island](https://github.com/isledecomp/isle) ⚠️ | PC | 4.0 | 3.5k | 2026-12-19 |  | [release](https://github.com/isledecomp/isle/releases/tag/continuous) |
 | [Mario Kart 64 (mario-kart-64-3ds)](https://github.com/EstebanPdN/mario-kart-64-3ds) | N64 | 4.0 | 269 | 2026-11-25 |  | [release](https://github.com/EstebanPdN/mario-kart-64-3ds/releases/tag/v2.0) |
-| [Mario Party 4](https://github.com/mariopartyrd/marioparty4) | GameCube | 4.0 | 899 | 2026-10-15 |  |  |
-| [Paper Mario 64 (PaperBoat)](https://github.com/HarbourMasters/PaperBoat) | N64 | 4.0 | 604 | 2026-12-16 |  | [release](https://github.com/HarbourMasters/PaperBoat/releases/tag/1.0.3) |
-| [Paper Mario: The Thousand-Year Door (Paper Cut)](https://github.com/LLCOOLT/paper-cut) | GameCube | 4.0 | 212 | 2026-12-21 |  | [release](https://github.com/LLCOOLT/paper-cut/releases/tag/v0.7.0) |
-| [Ratchet & Clank (OpenRAC (umbrella))](https://github.com/OpenRAC/OpenRAC) | PS2 | 4.0 | 314 | 2026-12-23 |  | [release](https://github.com/OpenRAC/OpenRAC/releases/tag/launcher-v1.2.0) |
+| [Mario Party 4](https://github.com/mariopartyrd/marioparty4) | GameCube | 4.0 | 900 | 2026-10-15 |  |  |
+| [Paper Mario 64 (PaperBoat)](https://github.com/HarbourMasters/PaperBoat) | N64 | 4.0 | 606 | 2026-12-16 |  | [release](https://github.com/HarbourMasters/PaperBoat/releases/tag/1.0.3) |
+| [Paper Mario: The Thousand-Year Door (Paper Cut)](https://github.com/LLCOOLT/paper-cut) | GameCube | 4.0 | 214 | 2026-12-21 |  | [release](https://github.com/LLCOOLT/paper-cut/releases/tag/v0.7.0) |
+| [Pokemon Black / Pokemon White (Eidos)](https://github.com/Project-Holon/eidos) | DS | 4.0 | 204 | 2026-12-24 |  | [release](https://github.com/Project-Holon/eidos/releases/tag/v0.3.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xdg4wt/ "u/_Ilias__ · 61 upvotes · 17 comments") |
+| [Ratchet & Clank (OpenRAC (umbrella))](https://github.com/OpenRAC/OpenRAC) | PS2 | 4.0 | 315 | 2026-12-24 |  | [release](https://github.com/OpenRAC/OpenRAC/releases/tag/launcher-v1.2.0) |
 | [Resident Evil (resident-evil-pc-decomp)](https://github.com/ecruells/resident-evil-pc-decomp) | PS1 | 4.0 | 222 | 2026-11-04 |  | [release](https://github.com/ecruells/resident-evil-pc-decomp/releases/tag/residentevil-v1.4.3) |
 | [RuneScape (2006scape)](https://github.com/2006-Scape/2006Scape) | PC | 4.0 | 256 | 2026-12-02 |  | [release](https://github.com/2006-Scape/2006Scape/releases/tag/v1.10) |
 | [SimCity 2000 (sc2kfix)](https://github.com/sc2kfix/sc2kfix) | DOS | 4.0 | 239 | 2026-12-16 |  | [release](https://github.com/sc2kfix/sc2kfix/releases/tag/r11b) |
-| [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | Mobile | 4.0 | 735 | 2026-10-26 |  | [release](https://github.com/RSDKModding/RSDKv3-Decompilation/releases/tag/1.3.3) |
+| [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | Mobile | 4.0 | 736 | 2026-12-23 |  | [release](https://github.com/RSDKModding/RSDKv3-Decompilation/releases/tag/1.3.3) |
 | [Super Mario 64 (HackerSM64)](https://github.com/HackerN64/HackerSM64) | N64 | 4.0 | 548 | 2026-11-11 |  | [release](https://github.com/HackerN64/HackerSM64/releases/tag/v2.4.0) |
 | [Super Mario 64 (sm64coopdx)](https://github.com/coop-deluxe/sm64coopdx) | N64 | 4.0 | 1.6k | 2026-06-01 |  | [release](https://github.com/coop-deluxe/sm64coopdx/releases/tag/v1.5.1) · [video](https://www.youtube.com/watch?v=hmqbLyszoYY) |
 | [The Legend of Zelda: Ocarina of Time (Fritchii)](https://github.com/Frizti/Fritchii) ⚠️ | switch2 | 4.0 | 4.5k | 2026-11-06 |  | [release](https://github.com/Frizti/Fritchii/releases/tag/fritchii-v6.5) |
-| [The Legend of Zelda: The Minish Cap (zelda-tmc-3ds)](https://github.com/EstebanPdN/zelda-tmc-3ds) | GBA | 4.0 | 873 | 2026-11-25 |  | [release](https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2) |
+| [The Legend of Zelda: The Minish Cap (zelda-tmc-3ds)](https://github.com/EstebanPdN/zelda-tmc-3ds) | GBA | 4.0 | 874 | 2026-11-25 |  | [release](https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2) |
 | [Animal Crossing](https://github.com/ACreTeam/ac-decomp) | GameCube | 3.9 | 1.5k | 2026-11-07 |  |  |
 | [Paper Mario](https://github.com/pmret/papermario) | N64 | 3.9 | 1.6k | 2026-12-22 |  |  |
-| [Pokemon Emerald](https://github.com/pret/pokeemerald) | GBA | 3.9 | 3.8k | 2026-12-07 |  |  |
+| [Pokemon Emerald](https://github.com/pret/pokeemerald) | GBA | 3.9 | 3.8k | 2026-12-23 |  |  |
 | [Pokemon FireRed](https://github.com/pret/pokefirered) | GBA | 3.9 | 1.8k | 2026-10-20 |  |  |
 | [Pokemon Ruby](https://github.com/pret/pokeruby) | GBA | 3.9 | 1.0k | 2026-09-29 |  |  |
 | [Super Mario Galaxy 1](https://github.com/SMGCommunity/Petari) | Wii | 3.9 | 1.4k | 2026-12-20 |  |  |
@@ -3053,63 +3052,65 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [The Legend of Zelda: Majora's Mask](https://github.com/zeldaret/mm) | N64 | 3.9 | 1.8k | 2026-11-27 |  |  |
 | [The Legend of Zelda: The Wind Waker](https://github.com/zeldaret/tww) | GameCube | 3.9 | 1.2k | 2026-12-15 |  |  |
 | [The Legend of Zelda: Twilight Princess](https://github.com/zeldaret/tp) | GameCube | 3.9 | 2.2k | 2026-12-20 |  |  |
-| [A Link Between Worlds](https://github.com/spacestate1/albw-native) ⚠️ | 3DS | 3.8 | 394 | 2026-12-23 |  | [release](https://github.com/spacestate1/albw-native/releases/tag/v0.7.0) |
+| [A Link Between Worlds](https://github.com/spacestate1/albw-native) ⚠️ | 3DS | 3.8 | 394 | 2026-12-24 |  | [release](https://github.com/spacestate1/albw-native/releases/tag/v0.7.0) |
 | [Adventure Game Studio (AGS Engine)](https://github.com/adventuregamestudio/ags) ⚠️ | PC | 3.8 | 867 | 2026-12-22 |  | [release](https://github.com/adventuregamestudio/ags/releases/tag/v3.6.3.17) |
-| [Banjo-Kazooie (Lighthouse)](https://github.com/HarbourMasters/Lighthouse) ⚠️ | N64 | 3.8 | 584 | 2026-12-22 |  | [release](https://github.com/HarbourMasters/Lighthouse/releases/tag/1.2.2) |
-| [Colin McRae Rally 2.0 (OpenCMR2)](https://github.com/pablocpas/OpenCMR2) ⚠️ | PS1 | 3.8 | 288 | 2026-12-07 |  | [release](https://github.com/pablocpas/OpenCMR2/releases/tag/v1.9.1) |
+| [Banjo-Kazooie (Lighthouse)](https://github.com/HarbourMasters/Lighthouse) ⚠️ | N64 | 3.8 | 585 | 2026-12-23 |  | [release](https://github.com/HarbourMasters/Lighthouse/releases/tag/1.2.2) |
+| [Colin McRae Rally 2.0 (OpenCMR2)](https://github.com/pablocpas/OpenCMR2) ⚠️ | PS1 | 3.8 | 292 | 2026-12-07 |  | [release](https://github.com/pablocpas/OpenCMR2/releases/tag/v1.9.1) |
 | [Crash Team Racing](https://github.com/CTR-tools/CTR-ModSDK) | PS1 | 3.8 | 458 | 2026-07-05 |  | [release](https://github.com/CTR-tools/CTR-ModSDK/releases/tag/r11) |
-| [Dolphin VR Redux](https://github.com/iChris4/dolphinXR) ⚠️ | GameCube | 3.8 | 209 | 2026-12-22 |  | [release](https://github.com/iChris4/dolphinXR/releases/tag/v0.6.5) |
-| [Downhill Domination (Downhill Revived)](https://github.com/skuza-oss/downhill-revived) ⚠️ | PS2 | 3.8 | 344 | 2026-12-22 |  | [release](https://github.com/skuza-oss/downhill-revived/releases/tag/v0.9.0) |
+| [Diddy Kong Racing (Golden Balloon)](https://github.com/akratch/goldenballoon) ⚠️ | N64 | 3.8 | 200 | 2026-10-13 |  | [play](https://akratch.github.io/golden-balloon/) · [release](https://github.com/akratch/goldenballoon/releases/tag/v1.8.0) |
+| [Dolphin VR Redux](https://github.com/iChris4/dolphinXR) ⚠️ | GameCube | 3.8 | 209 | 2026-12-24 |  | [release](https://github.com/iChris4/dolphinXR/releases/tag/v0.6.5) |
+| [Downhill Domination (Downhill Revived)](https://github.com/skuza-oss/downhill-revived) ⚠️ | PS2 | 3.8 | 346 | 2026-12-22 |  | [release](https://github.com/skuza-oss/downhill-revived/releases/tag/v0.9.0) |
 | [Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp)](https://github.com/z3xox/Tenkaichi3Decomp) ⚠️ | PS2 | 3.8 | 837 | 2026-11-03 |  | [release](https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6) |
 | [Duck Game](https://github.com/TheFlyingFoool/DuckGameRebuilt) ⚠️ | PC | 3.8 | 211 | 2026-12-23 |  | [release](https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/tag/v1.4.8.5) |
-| [F-Zero X (G-Diffuser)](https://github.com/Zorkats/G-Diffuser) ⚠️ | N64 | 3.8 | 350 | 2026-12-06 |  | [release](https://github.com/Zorkats/G-Diffuser/releases/tag/v1.2.3) |
-| [Geargrafx](https://github.com/drhelius/Geargrafx) ⚠️ | Arcade | 3.8 | 273 | 2026-12-20 |  | [release](https://github.com/drhelius/Geargrafx/releases/tag/1.8.11) |
+| [F-Zero X (G-Diffuser)](https://github.com/Zorkats/G-Diffuser) ⚠️ | N64 | 3.8 | 353 | 2026-12-06 |  | [release](https://github.com/Zorkats/G-Diffuser/releases/tag/v1.2.3) |
+| [Geargrafx](https://github.com/drhelius/Geargrafx) ⚠️ | Arcade | 3.8 | 273 | 2026-12-23 |  | [release](https://github.com/drhelius/Geargrafx/releases/tag/1.8.11) |
+| [Halo 2 (halo2-decompiled)](https://github.com/kirklandsig/halo2-decompiled) ⚠️ | Xbox | 3.8 | 211 | 2026-12-24 |  |  |
 | [In the Groove (ITGMania)](https://github.com/itgmania/itgmania) | Arcade | 3.8 | 325 | 2026-07-01 |  | [release](https://github.com/itgmania/itgmania/releases/tag/v1.3.0) |
-| [inFAMOUS Second Son (issn_pc)](https://github.com/Liondarkz/issn_pc) ⚠️ | PS4 | 3.8 | 245 | 2026-11-12 |  | [release](https://github.com/Liondarkz/issn_pc/releases/tag/windows-v0.3.7.4) |
+| [inFAMOUS Second Son (issn_pc)](https://github.com/Liondarkz/issn_pc) ⚠️ | PS4 | 3.8 | 246 | 2026-11-12 |  | [release](https://github.com/Liondarkz/issn_pc/releases/tag/windows-v0.3.7.4) |
 | [Kingdom Hearts: Chain of Memories (KH Melon Mix)](https://github.com/vitor251093/KHMelonMix) ⚠️ | DS | 3.8 | 653 | 2026-12-22 |  | [release](https://github.com/vitor251093/KHMelonMix/releases/tag/v0.9.3) |
-| [Namco 2x Systems (Namco 22 Decompile)](https://github.com/spacestate1/namco22-decompile) ⚠️ | Arcade | 3.8 | 343 | 2026-12-18 |  | [release](https://github.com/spacestate1/namco22-decompile/releases/tag/0.12.1) · [reddit](https://www.reddit.com/r/decomps/comments/1x2eo9v/ "u/soundastound · 43 upvotes · 18 comments") |
-| [namDHC (namDHC (CHD convertor))](https://github.com/umageddon/namDHC) | PC | 3.8 | 681 | 2026-04-05 |  | [release](https://github.com/umageddon/namDHC/releases/tag/v2.0) |
-| [Nestopia](https://github.com/0ldsk00l/nestopia) | NES | 3.8 | 962 | 2026-09-13 |  | [release](https://github.com/0ldsk00l/nestopia/releases/tag/2.0.0) |
-| [Silent Hill (silent-hill-decomp)](https://github.com/SlickAmogus/sh1pc) ⚠️ | PS1 | 3.8 | 983 | 2026-12-21 |  | [release](https://github.com/SlickAmogus/sh1pc/releases/tag/final-beta) |
-| [Supaplex (OpenSupaplex)](https://github.com/sergiou87/open-supaplex) ⚠️ | DOS | 3.8 | 325 | 2026-10-23 |  | [release](https://github.com/sergiou87/open-supaplex/releases/tag/v7.2.2) |
-| [Super Mario Galaxy (Nebula)](https://github.com/keepvaibin/nebula) ⚠️ | Wii | 3.8 | 771 | 2026-12-10 |  | [release](https://github.com/keepvaibin/nebula/releases/tag/v2.0.0-beta.1) |
+| [Namco 2x Systems (Namco 22 Decompile)](https://github.com/spacestate1/namco22-decompile) ⚠️ | Arcade | 3.8 | 344 | 2026-12-18 |  | [release](https://github.com/spacestate1/namco22-decompile/releases/tag/0.12.1) · [reddit](https://www.reddit.com/r/decomps/comments/1x2eo9v/ "u/soundastound · 43 upvotes · 18 comments") |
+| [namDHC (namDHC (CHD convertor))](https://github.com/umageddon/namDHC) | PC | 3.8 | 682 | 2026-04-05 |  | [release](https://github.com/umageddon/namDHC/releases/tag/v2.0) |
+| [Nestopia](https://github.com/0ldsk00l/nestopia) | NES | 3.8 | 963 | 2026-09-13 |  | [release](https://github.com/0ldsk00l/nestopia/releases/tag/2.0.0) |
+| [Silent Hill (silent-hill-decomp)](https://github.com/SlickAmogus/sh1pc) ⚠️ | PS1 | 3.8 | 985 | 2026-12-21 |  | [release](https://github.com/SlickAmogus/sh1pc/releases/tag/final-beta) |
+| [Supaplex (OpenSupaplex)](https://github.com/sergiou87/open-supaplex) ⚠️ | DOS | 3.8 | 327 | 2026-10-23 |  | [release](https://github.com/sergiou87/open-supaplex/releases/tag/v7.2.2) |
+| [Super Mario Galaxy (Nebula)](https://github.com/keepvaibin/nebula) ⚠️ | Wii | 3.8 | 773 | 2026-12-10 |  | [release](https://github.com/keepvaibin/nebula/releases/tag/v2.0.0-beta.1) |
 | [Super Mario Sunshine (SunPad)](https://github.com/chrissotraidis/sunpad) ⚠️ | GameCube | 3.8 | 210 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/sunpad/releases/tag/v0.4.1) |
-| [Super Smash Bros. (BattleShip)](https://github.com/JRickey/BattleShip) ⚠️ | N64 | 3.8 | 558 | 2026-12-22 |  | [release](https://github.com/JRickey/BattleShip/releases/tag/v1.6) |
-| [Test Drive Unlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) ⚠️ | PC | 3.8 | 216 | 2026-12-23 |  | [release](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited/releases/tag/v0.2) |
+| [Super Smash Bros. (BattleShip)](https://github.com/JRickey/BattleShip) ⚠️ | N64 | 3.8 | 557 | 2026-12-23 |  | [release](https://github.com/JRickey/BattleShip/releases/tag/v1.6) |
+| [Test Drive Unlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) ⚠️ | PC | 3.8 | 217 | 2026-12-23 |  | [release](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited/releases/tag/v0.2) |
 | [Touhou PC-98](https://github.com/nmlgc/ReC98) | PC-98 | 3.8 | 893 | 2026-03-16 |  | [release](https://github.com/nmlgc/ReC98/releases/tag/P0335) |
-| [Command & Conquer: Red Alert 2 - Yuri's Revenge (ra2-decomp)](https://github.com/gibbo101/ra2-decomp) | PC | 3.8 | 226 | 2026-12-22 |  | [release](https://github.com/gibbo101/ra2-decomp/releases/tag/names-2026-12-03) |
+| [Command & Conquer: Red Alert 2 - Yuri's Revenge (ra2-decomp)](https://github.com/gibbo101/ra2-decomp) | PC | 3.8 | 230 | 2026-12-23 |  | [release](https://github.com/gibbo101/ra2-decomp/releases/tag/names-2026-12-03) |
 | [Crash Bandicoot](https://github.com/wurlyfox/c1) | PS1 | 3.8 | 290 | 2026-12-19 |  | [release](https://github.com/wurlyfox/c1/releases/tag/v1.3.0) |
 | [Harvest Moon 64](https://github.com/harvestwhisperer/hm64-decomp) | N64 | 3.8 | 225 | 2026-12-22 |  | [release](https://github.com/harvestwhisperer/hm64-decomp/releases/tag/sprite-editor-v0.1.0) |
 | [Roblox (OpenRBX)](https://github.com/OpenRBX-org/OpenRBX) | PC | 3.8 | 203 | 2026-12-18 |  | [release](https://github.com/OpenRBX-org/OpenRBX/releases/tag/continuous) |
-| [Sly Cooper and the Thievius Raccoonus (ProjectCane)](https://github.com/theclub654/ProjectCane) | PS2 | 3.8 | 424 | 2026-10-22 |  | [release](https://github.com/theclub654/ProjectCane/releases/tag/decompilation) |
-| [Marvel vs. Capcom 2: New Age of Heroes (mvc2-naomi-dc)](https://github.com/gibletto/mvc2-naomi-dc) | Arcade | 3.7 | 123 | 2026-12-23 |  | [release](https://github.com/gibletto/mvc2-naomi-dc/releases/tag/0.9.12) |
+| [Sly Cooper and the Thievius Raccoonus (ProjectCane)](https://github.com/theclub654/ProjectCane) | PS2 | 3.8 | 425 | 2026-10-22 |  | [release](https://github.com/theclub654/ProjectCane/releases/tag/decompilation) |
+| [LEGO Racers](https://github.com/isledecomp/racers) | PC | 3.7 | 119 | 2026-12-23 |  | [release](https://github.com/isledecomp/racers/releases/tag/continuous) |
+| [Marvel vs. Capcom 2: New Age of Heroes (mvc2-naomi-dc)](https://github.com/gibletto/mvc2-naomi-dc) | Arcade | 3.7 | 125 | 2026-12-24 |  | [release](https://github.com/gibletto/mvc2-naomi-dc/releases/tag/1.0.1) |
 | [Resident Evil 4](https://github.com/adonis-singh/re4) ⚠️ | GameCube | 3.7 | 422 | 2026-10-02 |  |  |
 | [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | 3.7 | 129 | 2026-12-23 |  | [release](https://github.com/reshaped/sonic-adventure/releases/tag/v0.1.0-rc.1) |
 | [Sonic Adventure 2: Battle](https://github.com/reshaped/sonic-adventure-2) | GameCube | 3.7 | 99 | 2026-12-18 |  | [release](https://github.com/reshaped/sonic-adventure-2/releases/tag/v0.1.0-rc.1) |
-| [Tony Hawk's Pro Skater 2 (THPSource2)](https://github.com/afcurtis/THPSource2) | PS1 | 3.7 | 56 | 2026-12-22 |  | [release](https://github.com/afcurtis/THPSource2/releases/tag/v1.2.1) |
+| [Tony Hawk's Pro Skater 2 (THPSource2)](https://github.com/afcurtis/THPSource2) | PS1 | 3.7 | 57 | 2026-12-22 |  | [release](https://github.com/afcurtis/THPSource2/releases/tag/v1.2.1) |
 | [Mario Kart 64](https://github.com/n64decomp/mk64) | N64 | 3.6 | 1.3k | 2026-08-12 |  |  |
 | [Super Smash Bros. Melee](https://github.com/doldecomp/melee) ⚠️ | GameCube | 3.6 | 2.5k | 2026-12-03 |  |  |
-| [3D Pinball Space Cadet](https://github.com/k4zmu2a/SpaceCadetPinball) 🕰️ | PC | 3.6 | 4.8k | 2024-08-21 |  | [release](https://github.com/k4zmu2a/SpaceCadetPinball/releases/tag/Release_2.1.0) · [video](https://www.youtube.com/watch?v=smiCSU2sje8) |
+| [3D Pinball Space Cadet](https://github.com/k4zmu2a/SpaceCadetPinball) 🕰️ | PC | 3.6 | 4.9k | 2024-08-21 |  | [release](https://github.com/k4zmu2a/SpaceCadetPinball/releases/tag/Release_2.1.0) · [video](https://www.youtube.com/watch?v=smiCSU2sje8) |
 | [Hypseus Singe](https://github.com/DirtBagXon/hypseus-singe) ⚠️ | Arcade | 3.6 | 250 | 2026-08-30 |  | [release](https://github.com/DirtBagXon/hypseus-singe/releases/tag/v3.0.2) |
-| [GoldenEye 007 (Project Midas)](https://github.com/murkantor/Project-Midas) ⚠️ | N64 | 3.5 | 490 | 2026-11-08 |  | [release](https://github.com/murkantor/Project-Midas/releases/tag/1.0.2b) |
-| [Halo 2 (halo2-decompiled)](https://github.com/kirklandsig/halo2-decompiled) ⚠️ | Xbox | 3.5 | 201 | 2026-12-23 |  |  |
-| [Need for Speed: Most Wanted](https://github.com/dbalatoni13/nfsmw) ⚠️ | PC | 3.5 | 279 | 2026-10-10 |  | [release](https://github.com/dbalatoni13/nfsmw/releases/tag/extension_0.1.0) |
+| [GoldenEye 007 (Project Midas)](https://github.com/murkantor/Project-Midas) ⚠️ | N64 | 3.5 | 490 | 2026-12-24 |  | [release](https://github.com/murkantor/Project-Midas/releases/tag/v1.1.0) |
+| [Need for Speed: Most Wanted](https://github.com/dbalatoni13/nfsmw) ⚠️ | PC | 3.5 | 280 | 2026-10-10 |  | [release](https://github.com/dbalatoni13/nfsmw/releases/tag/extension_0.1.0) |
 | [Super Smash Bros.](https://github.com/VetriTheRetri/ssb-decomp-re) ⚠️ | N64 | 3.5 | 279 | 2026-12-03 |  |  |
-| [Capcom vs. SNK 2 (cvs2-naomi-dc)](https://github.com/gibletto/cvs2-naomi-dc) ⚠️ | Arcade | 3.5 | 103 | 2026-12-23 |  | [release](https://github.com/gibletto/cvs2-naomi-dc/releases/tag/0.9.12) |
-| [Jet Set Radio Future (Jet Set Radio Future for PC)](https://github.com/2Jet2Set/Jet2) ⚠️ | og xbox | 3.5 | 167 | 2026-12-23 |  | [release](https://github.com/2Jet2Set/Jet2/releases/tag/v0.9.28) |
+| [Capcom vs. SNK 2 (cvs2-naomi-dc)](https://github.com/gibletto/cvs2-naomi-dc) ⚠️ | Arcade | 3.5 | 104 | 2026-12-24 |  | [release](https://github.com/gibletto/cvs2-naomi-dc/releases/tag/1.0.1) |
+| [Jet Set Radio Future (Jet Set Radio Future for PC)](https://github.com/2Jet2Set/Jet2) ⚠️ | og xbox | 3.5 | 183 | 2026-12-24 |  | [release](https://github.com/2Jet2Set/Jet2/releases/tag/v0.10.3) |
 | [Pokémon Emerald (Pokémon Emerald Voxel (PS Vita))](https://github.com/Arfatnaik0/CLN-Pokemon-emerald-voxel-psvita) | GBA | 3.5 | 28 | 2026-11-27 |  | [release](https://github.com/Arfatnaik0/CLN-Pokemon-emerald-voxel-psvita/releases/tag/v1.03) |
 | [2 Ship 2 Harkinian (2 Ship 2 Harkinian [Android])](https://github.com/linkzenic/2ship2harkinian-Ports) | N64 | 3.5 | 122 | 2026-11-26 |  | [release](https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.8) |
 | [Animal Crossing (OpenCrossing-Xbox)](https://github.com/TechProGabe/OpenCrossing-Xbox) | GameCube | 3.5 | 37 | 2026-10-30 |  | [release](https://github.com/TechProGabe/OpenCrossing-Xbox/releases/tag/v1.2) |
 | [Animal Crossing: City Folk (cf-decomp)](https://github.com/ACreTeam/cf-decomp) | Wii | 3.5 | 41 | 2026-11-16 |  |  |
 | [Baldur's Gate: Enhanced Edition (EEex)](https://github.com/Bubb13/EEex) | PC | 3.5 | 105 | 2026-10-07 |  | [release](https://github.com/Bubb13/EEex/releases/tag/v1.3.1) |
 | [Command & Conquer: Red Alert 2 (redalert2-modern (RA2))](https://github.com/meastes/redalert2-modern) | PC | 3.5 | 102 | 2026-12-23 |  |  |
-| [Cut the Rope (Cut the Rope: DX)](https://github.com/ctrh-org/cuttherope-dx) | Mobile | 3.5 | 162 | 2026-12-13 |  | [release](https://github.com/ctrh-org/cuttherope-dx/releases/tag/v2.50.1) |
+| [Cut the Rope (Cut the Rope: DX)](https://github.com/ctrh-org/cuttherope-dx) | Mobile | 3.5 | 162 | 2026-12-24 |  | [release](https://github.com/ctrh-org/cuttherope-dx/releases/tag/v2.50.1) |
 | [Digger (Digger Remastered (sobomax fork))](https://github.com/sobomax/digger) | DOS | 3.5 | 62 | 2026-12-09 |  | [release](https://github.com/sobomax/digger/releases/tag/v0.5) |
 | [Digimon World 2 (DW2-PC)](https://github.com/Wyrelade/DW2-PC) | PS1 | 3.5 | 44 | 2026-10-15 |  | [release](https://github.com/Wyrelade/DW2-PC/releases/tag/v1.0.0-beta) |
-| [Disney's Aladdin (SNES) (Aladdin (SNES) decompilation)](https://github.com/jeff-strutb/aladdinsvhc) | SNES | 3.5 | 68 | 2026-12-16 |  | [release](https://github.com/jeff-strutb/aladdinsvhc/releases/tag/v1.06) |
+| [Disney's Aladdin (SNES) (Aladdin (SNES) decompilation)](https://github.com/jeff-strutb/aladdinsvhc) | SNES | 3.5 | 69 | 2026-12-16 |  | [release](https://github.com/jeff-strutb/aladdinsvhc/releases/tag/v1.06) |
 | [F-Zero](https://github.com/RetroPortingToolKit/F-ZeroForever) | SNES | 3.5 | 131 | 2026-12-23 |  | [release](https://github.com/RetroPortingToolKit/F-ZeroForever/releases/tag/v2.1.2) |
-| [Final Fantasy IX (ff9-3ds)](https://github.com/maurizi/ff9-3ds) | PS1 | 3.5 | 53 | 2026-12-13 |  | [release](https://github.com/maurizi/ff9-3ds/releases/tag/v0.7.1) |
-| [Halo: Combat Evolved (Chupathingy)](https://github.com/ChupathingyCE/chupathingyce) | Xbox | 3.5 | 175 | 2026-12-23 |  | [release](https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2c) |
+| [Final Fantasy IX (ff9-3ds)](https://github.com/maurizi/ff9-3ds) | PS1 | 3.5 | 54 | 2026-12-13 |  | [release](https://github.com/maurizi/ff9-3ds/releases/tag/v0.7.1) |
+| [Halo: Combat Evolved (Chupathingy)](https://github.com/ChupathingyCE/chupathingyce) | Xbox | 3.5 | 175 | 2026-12-24 |  | [release](https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2c) |
 | [Halo: Combat Evolved (halo-ce-universal, bnunu)](https://github.com/bnunu/halo-ce-universal) | Xbox | 3.5 | 141 | 2026-10-10 |  | [release](https://github.com/bnunu/halo-ce-universal/releases/tag/launcher-v1.8) |
 | [Halo: Combat Evolved (VR)](https://github.com/MeWhenINameMyself/HaloCE-DecompRemix-VR-PC-Android) | Xbox | 3.5 | 79 | 2026-10-23 |  | [release](https://github.com/MeWhenINameMyself/HaloCE-DecompRemix-VR-PC-Android/releases/tag/v1.0.41) |
 | [Halo: Combat Evolved multiplayer on N64 (halo-64)](https://github.com/JackTulli/halo-64) | Xbox | 3.5 | 195 | 2026-12-07 |  | [release](https://github.com/JackTulli/halo-64/releases/tag/v0.8.0) |
@@ -3121,25 +3122,24 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [N64 games for Miyoo Mini (miyoo64)](https://github.com/mr-finster/miyoo64) | N64 | 3.5 | 66 | 2026-12-09 |  | [release](https://github.com/mr-finster/miyoo64/releases/tag/1.6.1) |
 | [Neverwinter Nights: Enhanced Edition (NWNX:EE unified)](https://github.com/nwnxee/unified) | PC | 3.5 | 155 | 2026-12-20 |  | [release](https://github.com/nwnxee/unified/releases/tag/latest) |
 | [Paper Mario](https://github.com/SecondaryLifer/StarHaven) | N64 | 3.5 | 142 | 2026-12-17 |  | [release](https://github.com/SecondaryLifer/StarHaven/releases/tag/v1.4.1) |
-| [Parasite Eve (parasite-eve-pc)](https://github.com/khasinski/parasite-eve-pc) | PS1 | 3.5 | 170 | 2026-12-22 |  | [release](https://github.com/khasinski/parasite-eve-pc/releases/tag/0.17.3) |
+| [Parasite Eve (parasite-eve-pc)](https://github.com/khasinski/parasite-eve-pc) | PS1 | 3.5 | 171 | 2026-12-24 |  | [release](https://github.com/khasinski/parasite-eve-pc/releases/tag/0.18) |
 | [Pizza Tower (Pizza-Tower-EXtracted)](https://github.com/setupwitch/Pizza-Tower-EXtracted) | PC | 3.5 | 30 | 2026-11-14 |  | [release](https://github.com/setupwitch/Pizza-Tower-EXtracted/releases/tag/0.9.8) |
-| [Pokemon Black / Pokemon White (Eidos)](https://github.com/Project-Holon/eidos) | DS | 3.5 | 198 | 2026-12-23 |  | [release](https://github.com/Project-Holon/eidos/releases/tag/v0.3.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xdg4wt/ "u/_Ilias__ · 61 upvotes · 17 comments") |
 | [Pokémon Mystery Dungeon: Explorers of Sky (pmdsky-debug (symbol database))](https://github.com/UsernameFodder/pmdsky-debug) | DS | 3.5 | 58 | 2026-12-12 |  | [release](https://github.com/UsernameFodder/pmdsky-debug/releases/tag/v0.12.1%2Bf26d4835ff) |
 | [Pokémon Platinum and SoulSilver (PSP)](https://github.com/IbrahimIrfan/pspoke) | DS | 3.5 | 37 | 2026-11-18 |  | [release](https://github.com/IbrahimIrfan/pspoke/releases/tag/v0.1.13-beta) |
 | [Silent Hill 2 (sh23ds)](https://github.com/ankushKun/sh23ds) | PS2 | 3.5 | 126 | 2026-12-19 |  | [release](https://github.com/ankushKun/sh23ds/releases/tag/v0.3.0) |
 | [Sonic R (Sonic R Android)](https://github.com/ZinexDa/sonic-r-android) | Saturn | 3.5 | 43 | 2026-11-21 |  | [release](https://github.com/ZinexDa/sonic-r-android/releases/tag/v1.3.2) |
-| [SSX 3 (ssx3-decomp)](https://github.com/andersfischernielsen/ssx3-decomp) | PS2 | 3.5 | 75 | 2026-12-23 |  | [release](https://github.com/andersfischernielsen/ssx3-decomp/releases/tag/v0.1.177) |
+| [SSX 3 (ssx3-decomp)](https://github.com/andersfischernielsen/ssx3-decomp) | PS2 | 3.5 | 77 | 2026-12-24 |  | [release](https://github.com/andersfischernielsen/ssx3-decomp/releases/tag/v0.1.183) |
 | [Street Fighter III: 3rd Strike (sfIII3-cps3-decomp)](https://github.com/gibletto/sfIII3-cps3-decomp) | Arcade | 3.5 | 54 | 2026-11-02 |  |  |
 | [Stronghold Crusader (Unofficial Crusader Patch)](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch) | PC | 3.5 | 87 | 2026-12-04 |  | [release](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch/releases/tag/alpha-v1.0.14) |
-| [Stunt Race FX](https://github.com/jeff-strutb/stuntracefx) | SNES | 3.5 | 103 | 2026-12-19 |  | [release](https://github.com/jeff-strutb/stuntracefx/releases/tag/v1.2) |
+| [Stunt Race FX](https://github.com/jeff-strutb/stuntracefx) | SNES | 3.5 | 104 | 2026-12-19 |  | [release](https://github.com/jeff-strutb/stuntracefx/releases/tag/v1.2) |
 | [Super Mario Strikers (Quest 3 Strikers)](https://github.com/LanceSweatpants/Strikers-Quest-MR) | GameCube | 3.5 | 36 | 2026-11-13 |  | [release](https://github.com/LanceSweatpants/Strikers-Quest-MR/releases/tag/v0.1.20-alpha1) |
-| [Super Metroid (SuperMetroidDecomp)](https://github.com/MrJackSpade/SuperMetroidDecomp) | SNES | 3.5 | 60 | 2026-12-23 |  | [release](https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.1.8) |
+| [Super Metroid (SuperMetroidDecomp)](https://github.com/MrJackSpade/SuperMetroidDecomp) | SNES | 3.5 | 62 | 2026-12-24 |  | [release](https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.1.8) |
 | [The Temple of Elemental Evil (TemplePlus)](https://github.com/GrognardsFromHell/TemplePlus) | PC | 3.5 | 113 | 2026-12-09 |  | [release](https://github.com/GrognardsFromHell/TemplePlus/releases/tag/v1.1.2) |
-| [Time Crisis (Time Crisis VR)](https://github.com/DR-89/time-crisis-vr) | Arcade | 3.5 | 100 | 2026-11-13 |  | [release](https://github.com/DR-89/time-crisis-vr/releases/tag/v0.9.5) |
+| [Time Crisis (Time Crisis VR)](https://github.com/DR-89/time-crisis-vr) | Arcade | 3.5 | 101 | 2026-11-13 |  | [release](https://github.com/DR-89/time-crisis-vr/releases/tag/v0.9.5) |
 | [Way of the Samurai 2 (decomp_wots2)](https://github.com/acklavidian/decomp_wots2) | PS2 | 3.5 | 32 | 2026-10-16 |  | [release](https://github.com/acklavidian/decomp_wots2/releases/tag/v0.3.10) |
 | [Wolfenstein 3D (ECWolf)](https://github.com/ECWolfEngine/ECWolf) | PC | 3.5 | 78 | 2026-11-08 |  | [release](https://github.com/ECWolfEngine/ECWolf/releases/tag/1.4.2) |
 | [3D Maze](https://github.com/x86matthew/Playable3DMaze) | PC | 3.4 | 215 | 2025-02-17 |  | [release](https://github.com/x86matthew/Playable3DMaze/releases/tag/release_v1.0) |
-| [Destruction Derby 64](https://github.com/murkantor/Destruction-Decomp-64) ⚠️ | N64 | 3.3 | 28 | 2026-10-20 |  | [release](https://github.com/murkantor/Destruction-Decomp-64/releases/tag/0.0.2) |
+| [Destruction Derby 64](https://github.com/murkantor/Destruction-Decomp-64) ⚠️ | N64 | 3.3 | 29 | 2026-10-20 |  | [release](https://github.com/murkantor/Destruction-Decomp-64/releases/tag/0.0.2) |
 | [Star Raiders](https://github.com/lwiest/StarRaiders) | Atari 8-bit | 3.3 | 186 | 2025-06-12 |  | [release](https://github.com/lwiest/StarRaiders/releases/tag/latest) |
 | [Animal Crossing ( animalcrossing-visionos)](https://github.com/chrissotraidis/bellpad) ⚠️ | GameCube | 3.2 | 43 | 2026-12-02 |  | [release](https://github.com/chrissotraidis/bellpad/releases/tag/v0.2.5) |
 | [Anka](https://github.com/EddizEge/Anka) ⚠️ | switch2 | 3.2 | 142 | 2026-11-11 |  | [release](https://github.com/EddizEge/Anka/releases/tag/anka-v1.1.2) |
@@ -3147,18 +3147,17 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [BattleTanx](https://github.com/TheGh0stShip/BattleTanx) | N64 | 3.2 | 12 | 2026-10-30 |  |  |
 | [BattleTanx: Global Assault](https://github.com/TheGh0stShip/BattleTanx-Global-Assault) | N64 | 3.2 | 9 | 2026-10-30 |  |  |
 | [BattleTanx: Global Assault (PS1)](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PS1) | PS1 | 3.2 | 6 | 2026-10-21 |  |  |
-| [Boss Rally](https://github.com/jeff-strutb/brally) | N64 | 3.2 | 28 | 2026-12-19 |  | [release](https://github.com/jeff-strutb/brally/releases/tag/v1.04) |
+| [Boss Rally](https://github.com/jeff-strutb/brally) | N64 | 3.2 | 29 | 2026-12-19 |  | [release](https://github.com/jeff-strutb/brally/releases/tag/v1.04) |
 | [Chrono Cross](https://github.com/jdperos/chrono-cross-decomp) | PS1 | 3.2 | 88 | 2026-04-14 |  |  |
-| [Conker's Bad Fur Day (sholdee)](https://github.com/sholdee/conker-decomp) | N64 | 3.2 | 24 | 2026-12-06 |  |  |
+| [Conker's Bad Fur Day (sholdee)](https://github.com/sholdee/conker-decomp) | N64 | 3.2 | 25 | 2026-12-06 |  |  |
 | [Crash Bash (crash_bash_decomp)](https://github.com/jake-r-r-w/crash_bash_decomp) ⚠️ | PS1 | 3.2 | 46 | 2026-12-22 |  | [release](https://github.com/jake-r-r-w/crash_bash_decomp/releases/tag/v1.7.1) |
 | [Crash Twinsanity (Crash Twinsanity for Windows)](https://github.com/GioPixelGH/Crash-Twinsanity-Windows) ⚠️ | PS2 | 3.2 | 157 | 2026-12-04 |  | [release](https://github.com/GioPixelGH/Crash-Twinsanity-Windows/releases/tag/v1.4.1) |
 | [Crazy Taxi](https://github.com/consolesplayingconsoles/crazy-taxi-decomp) | Arcade | 3.2 | 20 | 2026-12-21 |  |  |
 | [Deltarune (deltamodkit)](https://github.com/deltamodders/deltamodkit) | PC | 3.2 | 39 | 2026-09-17 |  |  |
-| [Diddy Kong Racing (Golden Balloon)](https://github.com/akratch/goldenballoon) ⚠️ | N64 | 3.2 | 199 | 2026-10-13 |  | [play](https://akratch.github.io/golden-balloon/) · [release](https://github.com/akratch/goldenballoon/releases/tag/v1.8.0) |
 | [Fallout 2 (F2 Touch (Fallout 2 CE Mobile))](https://github.com/imbaner/fallout2-ce-mobile) ⚠️ | PC | 3.2 | 114 | 2026-11-11 |  | [release](https://github.com/imbaner/fallout2-ce-mobile/releases/tag/v1.3.0-mobile.12) |
 | [Fatal Frame (MikuPan)](https://github.com/Mikompilation/MikuPan) ⚠️ | PS2 | 3.2 | 171 | 2026-12-21 |  | [release](https://github.com/Mikompilation/MikuPan/releases/tag/v1.0.0) |
 | [Goemon’s Great Adventure](https://github.com/PandaPandel/Goemons-Great-Adventure-Decomp) | N64 | 3.2 | 1 | 2026-10-26 |  |  |
-| [Harvest Moon (Harvest Moon Decomp)](https://github.com/RodoLy/HarvestMoonSnesDecomp) ⚠️ | SNES | 3.2 | 51 | 2026-12-11 |  | [release](https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.5.2) |
+| [Harvest Moon (Harvest Moon Decomp)](https://github.com/RodoLy/HarvestMoonSnesDecomp) ⚠️ | SNES | 3.2 | 52 | 2026-12-23 |  | [release](https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.6.0) |
 | [Harvest Moon: Friends of Mineral Town (harvest-moon-fomt-decomp)](https://github.com/Cyphco/harvest-moon-fomt-decomp) | GBA | 3.2 | 13 | 2026-11-22 |  |  |
 | [Jak and Daxter (ottsel)](https://github.com/chrissotraidis/ottsel) | PS2 | 3.2 | 11 | 2026-12-11 |  | [release](https://github.com/chrissotraidis/ottsel/releases/tag/v0.1.7) |
 | [King's Field 2](https://github.com/snzhkhd/King-s-Field-PC) | PC | 3.2 | 4 | 2026-10-14 |  | [release](https://github.com/snzhkhd/King-s-Field-PC/releases/tag/v0.4) |
@@ -3166,15 +3165,15 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Kingdom Hearts Re:coded (kh-recoded-decomp)](https://github.com/kh-recoded-decomp/kh-recoded-decomp) | DS | 3.2 | 26 | 2026-12-01 |  |  |
 | [Kingdom Hearts: Chain of Memories (KH_COM_VITA)](https://github.com/ggdrn/KH_COM_VITA) | GBA | 3.2 | 21 | 2026-12-13 |  | [release](https://github.com/ggdrn/KH_COM_VITA/releases/tag/v1.0) |
 | [Mario Kart 64 (MK64 Portable, PSP)](https://github.com/beckerd/psp_mk64_portable) ⚠️ | N64 | 3.2 | 42 | 2026-09-29 |  | [release](https://github.com/beckerd/psp_mk64_portable/releases/tag/v1.7) |
-| [Mirror's Edge (Glassline)](https://github.com/MoonCellar-Team/Glassline) ⚠️ | PC | 3.2 | 78 | 2026-12-15 |  | [release](https://github.com/MoonCellar-Team/Glassline/releases/tag/v1.6.2) · [reddit](https://www.reddit.com/r/decomps/comments/1xeakor/ "u/alexgrist133 · 75 upvotes · 17 comments") |
+| [Mirror's Edge (Glassline)](https://github.com/MoonCellar-Team/Glassline) ⚠️ | PC | 3.2 | 79 | 2026-12-15 |  | [release](https://github.com/MoonCellar-Team/Glassline/releases/tag/v1.6.2) · [reddit](https://www.reddit.com/r/decomps/comments/1xeakor/ "u/alexgrist133 · 75 upvotes · 17 comments") |
 | [Monster Hunter 4 Ultimate (MH4UltimateDC)](https://github.com/CompaLarios18/MH4UltimateDC) ⚠️ | 3DS | 3.2 | 175 | 2026-11-03 |  | [release](https://github.com/CompaLarios18/MH4UltimateDC/releases/tag/v0.1.7) · [reddit](https://www.reddit.com/r/decomps/comments/1xdgajj/ "u/FarYou3163 · 39 upvotes · 12 comments") |
-| [Nocturne](https://github.com/NearlyTRex/NocturneDecomp) ⚠️ | PC | 3.2 | 56 | 2026-12-20 |  | [release](https://github.com/NearlyTRex/NocturneDecomp/releases/tag/v0.1.15) |
+| [Nocturne](https://github.com/NearlyTRex/NocturneDecomp) ⚠️ | PC | 3.2 | 57 | 2026-12-20 |  | [release](https://github.com/NearlyTRex/NocturneDecomp/releases/tag/v0.1.15) |
 | [Parasite Eve II (parasite-eve-2-decomp)](https://github.com/GabeRealB/parasite-eve-2-decomp) ⚠️ | PS1 | 3.2 | 81 | 2026-10-27 |  |  |
 | [Pilotwings 64 (Birdman64)](https://github.com/NoahVl/Birdman64) ⚠️ | N64 | 3.2 | 60 | 2026-12-05 |  | [release](https://github.com/NoahVl/Birdman64/releases/tag/v1.5.1) |
-| [Pokémon Emerald (pokeemerald-rogue)](https://github.com/Pokabbie/pokeemerald-rogue) | GBA | 3.2 | 154 | 2026-09-08 |  | [release](https://github.com/Pokabbie/pokeemerald-rogue/releases/tag/EX-v2.1) |
-| [Pokémon SoulSilver (pokeheartgold-single-screen)](https://github.com/ClickingMaster/pokeheartgold-single-screen) ⚠️ | DS | 3.2 | 114 | 2026-10-22 |  | [release](https://github.com/ClickingMaster/pokeheartgold-single-screen/releases/tag/v0.1.4) · [reddit](https://www.reddit.com/r/decomps/comments/1xbz193/ "u/Jimbo1230 · 390 upvotes · 49 comments") |
-| [Ratchet & Clank (Quest VR)](https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR) | PS2 | 3.2 | 16 | 2026-11-19 |  | [release](https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR/releases/tag/v0.1.26) |
-| [Resident Evil - Code: Veronica X (RECVX Native)](https://github.com/Patt92/recvx-native) | PS2 | 3.2 | 21 | 2026-11-16 |  | [release](https://github.com/Patt92/recvx-native/releases/tag/release) |
+| [Pokémon Emerald (pokeemerald-rogue)](https://github.com/Pokabbie/pokeemerald-rogue) | GBA | 3.2 | 155 | 2026-09-08 |  | [release](https://github.com/Pokabbie/pokeemerald-rogue/releases/tag/EX-v2.1) |
+| [Pokémon SoulSilver (pokeheartgold-single-screen)](https://github.com/ClickingMaster/pokeheartgold-single-screen) ⚠️ | DS | 3.2 | 115 | 2026-10-22 |  | [release](https://github.com/ClickingMaster/pokeheartgold-single-screen/releases/tag/v0.1.4) · [reddit](https://www.reddit.com/r/decomps/comments/1xbz193/ "u/Jimbo1230 · 390 upvotes · 49 comments") |
+| [Ratchet & Clank (Quest VR)](https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR) | PS2 | 3.2 | 17 | 2026-11-19 |  | [release](https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR/releases/tag/v0.1.26) |
+| [Resident Evil - Code: Veronica X (RECVX Native)](https://github.com/Patt92/recvx-native) | PS2 | 3.2 | 23 | 2026-11-16 |  | [release](https://github.com/Patt92/recvx-native/releases/tag/release) |
 | [Resident Evil 2 (bio2-ds)](https://github.com/MeganGrass/bio2-ds) ⚠️ | PS1 | 3.2 | 33 | 2026-12-16 |  |  |
 | [Road Rash: Jailbreak (toxicUnicorn)](https://github.com/toxicUnicorn/roadrash-jailbreak-decomp) | PS1 | 3.2 | 13 | 2026-12-20 |  | [release](https://github.com/toxicUnicorn/roadrash-jailbreak-decomp/releases/tag/v0.6.1-beta) |
 | [Scott Pilgrim vs. The World: The Game (scott-pilgrim-switch-decomp)](https://github.com/jwfeniello/scott-pilgrim-switch-decomp) | PS3 | 3.2 | 10 | 2026-11-25 |  |  |
@@ -3182,26 +3181,26 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Sly Cooper and the Thievius Raccoonus (OpenThievius sly1-decomp)](https://github.com/OpenThievius/sly1-decomp) | PS2 | 3.2 | 16 | 2026-12-14 |  |  |
 | [Star Fox (starfox-enhanced)](https://github.com/kandowontu2/starfox-enhanced) ⚠️ | SNES | 3.2 | 170 | 2026-11-30 |  | [release](https://github.com/kandowontu2/starfox-enhanced/releases/tag/v0.0.8.8.3) |
 | [Star Wars Episode 1: Racer](https://github.com/tim-tim707/SW_RACER_RE) ⚠️ | PC | 3.2 | 102 | 2026-12-21 |  | [release](https://github.com/tim-tim707/SW_RACER_RE/releases/tag/v0.18.1) |
-| [Starship Troopers: Terran Ascendancy (re-stta)](https://github.com/maluramichael/re-stta) | PC | 3.2 | 11 | 2026-12-23 |  | [release](https://github.com/maluramichael/re-stta/releases/tag/v0.3.4) |
+| [Starship Troopers: Terran Ascendancy (re-stta)](https://github.com/maluramichael/re-stta) | PC | 3.2 | 11 | 2026-12-24 |  | [release](https://github.com/maluramichael/re-stta/releases/tag/v0.3.4) |
 | [Stunt Car Racer (Vesuri stuntcarracer (Framerate Unleashed))](https://github.com/Vesuri/stuntcarracer) | Amiga | 3.2 | 56 | 2026-06-01 |  | [release](https://github.com/Vesuri/stuntcarracer/releases/tag/1.1) |
 | [Super Mario Strikers (BallPad)](https://github.com/chrissotraidis/ballpad) | GameCube | 3.2 | 29 | 2026-12-03 |  | [release](https://github.com/chrissotraidis/ballpad/releases/tag/v1.1.4) |
 | [Super Smash Bros. (BrawlerPad)](https://github.com/chrissotraidis/brawlerpad) | N64 | 3.2 | 19 | 2026-12-02 |  | [release](https://github.com/chrissotraidis/brawlerpad/releases/tag/v0.2.4) |
 | [Sword of the Samurai](https://github.com/ToolAssisted-run/OpenSamurai) | DOS | 3.2 | 2 | 2026-10-03 |  | [release](https://github.com/ToolAssisted-run/OpenSamurai/releases/tag/dev) |
-| [The Legend of Zelda: Oracle of Ages / Seasons (oracles-decomp)](https://github.com/kirby-letsgo/oracles-decomp) ⚠️ | Game Boy Color | 3.2 | 152 | 2026-12-17 |  | [release](https://github.com/kirby-letsgo/oracles-decomp/releases/tag/v1.0.19) · [reddit](https://www.reddit.com/r/decomps/comments/1wzutsd/ "u/Specialist-Onion1998 · 240 upvotes · 109 comments") |
+| [The Legend of Zelda: Oracle of Ages / Seasons (oracles-decomp)](https://github.com/kirby-letsgo/oracles-decomp) ⚠️ | Game Boy Color | 3.2 | 153 | 2026-12-17 |  | [release](https://github.com/kirby-letsgo/oracles-decomp/releases/tag/v1.0.19) · [reddit](https://www.reddit.com/r/decomps/comments/1wzutsd/ "u/Specialist-Onion1998 · 240 upvotes · 109 comments") |
 | [The Legend of Zelda: The Minish Cap](https://github.com/HayatoG/tmc) | GBA | 3.2 | 35 | 2026-06-04 |  | [release](https://github.com/HayatoG/tmc/releases/tag/switch-v0.2.5) |
 | [The Legend of Zelda: Twilight Princess (dusklight (HayatoG Switch fork))](https://github.com/HayatoG/dusklight) | GameCube | 3.2 | 77 | 2026-07-03 |  | [release](https://github.com/HayatoG/dusklight/releases/tag/switch-v1.4.3-20260702) |
 | [The SpongeBob SquarePants Movie (TSSM ports (TSSM Dehydrated))](https://github.com/aidp2/tssm-ports) | GameCube | 3.2 | 28 | 2026-12-12 |  | [release](https://github.com/aidp2/tssm-ports/releases/tag/v0.9.10) |
 | [Theme Park World (tpw-decomp)](https://github.com/ThemeParkWorldDecomp/tpw-decomp) | PC | 3.2 | 10 | 2026-11-28 |  |  |
-| [Tombi!](https://github.com/afsenovilla/Tombi-Decomp) | PS1 | 3.2 | 26 | 2026-12-23 |  | [release](https://github.com/afsenovilla/Tombi-Decomp/releases/tag/v0.9.15) |
+| [Tombi!](https://github.com/afsenovilla/Tombi-Decomp) | PS1 | 3.2 | 26 | 2026-12-24 |  | [release](https://github.com/afsenovilla/Tombi-Decomp/releases/tag/v0.9.15c) |
 | [Tony Hawk's Pro Skater](https://github.com/andrewnakas/thps64) | N64 | 3.2 | 10 | 2026-10-24 |  |  |
-| [Virtua Tennis](https://github.com/consolesplayingconsoles/virtua-tennis-decomp) | Dreamcast | 3.2 | 7 | 2026-12-20 |  |  |
+| [Virtua Tennis](https://github.com/consolesplayingconsoles/virtua-tennis-decomp) | Dreamcast | 3.2 | 7 | 2026-12-23 |  |  |
 | [Wipeout XL (Wipeout XL decomp)](https://github.com/Yash-Singh1/wipeout-xl-decomp) | PS1 | 3.2 | 15 | 2026-10-25 |  |  |
 | [Xenogears (brianblakely)](https://github.com/brianblakely/xenogears-ex-machina) ⚠️ | PS1 | 3.2 | 74 | 2026-12-23 |  | [release](https://github.com/brianblakely/xenogears-ex-machina/releases/tag/v1.27) |
 | [Zombie Revenge](https://github.com/consolesplayingconsoles/zombie-revenge-decomp) | Dreamcast | 3.2 | 7 | 2026-12-20 |  |  |
 | [Ace Combat 3: Electrosphere (ac3-decomp)](https://github.com/vzepec/ac3-decomp) ⚠️ | PS1 | 3.0 | 15 | 2026-10-26 |  |  |
 | [Banjo-Kazooie (banjo-kazooie (banjo.decomp))](https://github.com/n64decomp/banjo-kazooie) | N64 | 3.0 | 663 | 2026-12-20 |  |  |
 | [Bloodborne (Paleblood)](https://github.com/Yharnam-Hunters/Paleblood) | PS4 | 3.0 | 247 | 2026-12-23 |  |  |
-| [Call of Duty: Black Ops (bo1-zombies-decompiled)](https://github.com/MisaDev4/bo1-zombies-decompiled) | Xbox 360 | 3.0 | 378 | 2026-10-04 |  |  |
+| [Call of Duty: Black Ops (bo1-zombies-decompiled)](https://github.com/MisaDev4/bo1-zombies-decompiled) | Xbox 360 | 3.0 | 380 | 2026-10-04 |  |  |
 | [Call of Duty: United Offensive (Multiplayer)](https://github.com/opencoduo/coduomp) ⚠️ | PC | 3.0 | 21 | 2026-12-12 |  | [release](https://github.com/opencoduo/coduomp/releases/tag/8) |
 | [Deus Ex: Human Revolution](https://github.com/rrika/cdcEngineDXHR) | PC | 3.0 | 337 | 2026-10-28 |  |  |
 | [Diddy Kong Racing](https://github.com/DavidSM64/Diddy-Kong-Racing) | N64 | 3.0 | 429 | 2026-10-01 |  |  |
@@ -3209,38 +3208,38 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Doom 64](https://github.com/Erick194/DOOM64-RE) | N64 | 3.0 | 240 | 2026-11-27 |  |  |
 | [Elite (elite-source-code-commodore-64 (Mark Moxon))](https://github.com/markmoxon/elite-source-code-commodore-64) | BBC Micro/Acorn | 3.0 | 482 | 2026-12-16 |  |  |
 | [Elite (elite-source-code-nes)](https://github.com/markmoxon/elite-source-code-nes) | BBC Micro/Acorn | 3.0 | 416 | 2026-11-08 |  |  |
-| [Fallout: New Vegas (FNV decompilation)](https://github.com/momusdigital/fnv_decomp) | PC | 3.0 | 692 | 2026-12-22 |  |  |
-| [Fatal Frame II: Crimson Butterfly (MioPan)](https://github.com/Mikompilation/MioPan) ⚠️ | PS2 | 3.0 | 24 | 2026-12-17 |  | [release](https://github.com/Mikompilation/MioPan/releases/tag/v1.0.0) |
-| [Grand Theft Auto: Vice City (reVC (mrxenginner mirror))](https://github.com/mrxenginner/reVC) | PS2 | 3.0 | 567 | 2026-10-02 |  |  |
-| [Halo: Combat Evolved](https://github.com/punpckhdq/halo) | Xbox | 3.0 | 217 | 2026-11-18 |  |  |
+| [Fallout: New Vegas (FNV decompilation)](https://github.com/momusdigital/fnv_decomp) | PC | 3.0 | 694 | 2026-12-22 |  |  |
+| [Fatal Frame II: Crimson Butterfly (MioPan)](https://github.com/Mikompilation/MioPan) ⚠️ | PS2 | 3.0 | 25 | 2026-12-17 |  | [release](https://github.com/Mikompilation/MioPan/releases/tag/v1.0.0) |
+| [Grand Theft Auto: Vice City (reVC (mrxenginner mirror))](https://github.com/mrxenginner/reVC) | PS2 | 3.0 | 570 | 2026-10-02 |  |  |
+| [Halo: Combat Evolved](https://github.com/punpckhdq/halo) | Xbox | 3.0 | 218 | 2026-11-18 |  |  |
 | [Hot Wheels: Velocity X (HWVX-SDL)](https://github.com/Alaxend0l/HWVX-SDL) ⚠️ | GameCube | 3.0 | 10 | 2026-12-09 |  | [release](https://github.com/Alaxend0l/HWVX-SDL/releases/tag/v0.5) |
 | [Kingdom Hearts 358/2 Days (KHDays 358 Android)](https://github.com/sonofskywalker3/khdays-358-android) ⚠️ | DS | 3.0 | 21 | 2026-12-22 |  |  |
 | [Kirby 64: The Crystal Shards](https://github.com/Kirby64Ret/kirby64) | N64 | 3.0 | 241 | 2026-10-30 |  |  |
 | [Mario Kart: Double Dash!!](https://github.com/doldecomp/mkdd) | GameCube | 3.0 | 227 | 2026-11-15 |  |  |
-| [Metal Gear Solid 1](https://github.com/FoxdieTeam/mgs_reversing) | PS1 | 3.0 | 845 | 2026-12-22 |  |  |
+| [Metal Gear Solid 1](https://github.com/FoxdieTeam/mgs_reversing) | PS1 | 3.0 | 845 | 2026-12-24 |  |  |
 | [Minecraft: Nintendo Switch Edition](https://github.com/GRAnimated/MinecraftLCE) | Switch | 3.0 | 635 | 2026-11-19 |  |  |
 | [Monster Hunter 2 (mh2-decomp)](https://github.com/Batenkaitos-dev/mh2-decomp) ⚠️ | PS2 | 3.0 | 17 | 2026-11-10 |  |  |
 | [Pikmin 1](https://github.com/projectPiki/pikmin) | GameCube | 3.0 | 339 | 2026-10-06 |  |  |
 | [Pikmin 2](https://github.com/projectPiki/pikmin2) | GameCube | 3.0 | 397 | 2026-12-14 |  |  |
 | [Pokemon Diamond](https://github.com/pret/pokediamond) | DS | 3.0 | 563 | 2026-10-11 |  |  |
-| [Pokemon HeartGold](https://github.com/pret/pokeheartgold) | DS | 3.0 | 787 | 2026-12-18 |  |  |
+| [Pokemon HeartGold](https://github.com/pret/pokeheartgold) | DS | 3.0 | 788 | 2026-12-18 |  |  |
 | [Pokemon MD Red](https://github.com/pret/pmd-red) | GBA | 3.0 | 304 | 2026-12-17 |  |  |
-| [Pokemon Platinum](https://github.com/pret/pokeplatinum) | DS | 3.0 | 636 | 2026-12-23 |  |  |
-| [Rayman 2: The Great Escape (rayman2-pc-sdl)](https://github.com/Torisutan/rayman2-pc-sdl) ⚠️ | PC | 3.0 | 24 | 2026-12-21 |  | [release](https://github.com/Torisutan/rayman2-pc-sdl/releases/tag/v0.6.3) |
-| [Silent Hill](https://github.com/shdecompilations/silent-hill-decomp) | PS1 | 3.0 | 989 | 2026-11-26 |  |  |
+| [Pokemon Platinum](https://github.com/pret/pokeplatinum) | DS | 3.0 | 636 | 2026-12-24 |  |  |
+| [Rayman 2: The Great Escape (rayman2-pc-sdl)](https://github.com/Torisutan/rayman2-pc-sdl) ⚠️ | PC | 3.0 | 24 | 2026-12-24 |  | [release](https://github.com/Torisutan/rayman2-pc-sdl/releases/tag/v0.6.3) |
+| [Silent Hill](https://github.com/shdecompilations/silent-hill-decomp) | PS1 | 3.0 | 990 | 2026-11-26 |  |  |
 | [Sonic Advance 2](https://github.com/SAT-R/sa2) | GBA | 3.0 | 718 | 2026-12-18 |  |  |
 | [Star Fox 64](https://github.com/sonicdcer/sf64) | N64 | 3.0 | 364 | 2026-12-20 |  |  |
 | [The Legend of Zelda: Skyward Sword](https://github.com/zeldaret/ss) | Wii | 3.0 | 263 | 2026-12-09 |  |  |
-| [The Legend of Zelda: The Minish Cap](https://github.com/zeldaret/tmc) | GBA | 3.0 | 953 | 2026-11-22 |  |  |
+| [The Legend of Zelda: The Minish Cap](https://github.com/zeldaret/tmc) | GBA | 3.0 | 954 | 2026-11-22 |  |  |
 | [Tomb Raider: The Last Revelation (TombEngine (TEN))](https://github.com/TombEngine/TombEngine) | PC | 3.0 | 357 | 2026-11-08 |  |  |
-| [Touhou 6: The Embodiment of Scarlet Devil (th06)](https://github.com/GensokyoClub/th06) | PC | 3.0 | 643 | 2026-12-22 |  |  |
+| [Touhou 6: The Embodiment of Scarlet Devil (th06)](https://github.com/GensokyoClub/th06) | PC | 3.0 | 643 | 2026-12-24 |  |  |
 | [Ultima IV: Quest of the Avatar (u4remasteredA2)](https://github.com/sean-gugler/u4remasteredA2) | Apple II | 3.0 | 78 | 2025-01-25 |  | [release](https://github.com/sean-gugler/u4remasteredA2/releases/tag/v1.2.12) |
-| [Wii Menu](https://github.com/koopthekoopa/wii-ipl) | Wii | 3.0 | 233 | 2026-12-21 |  |  |
-| [Wii Sports](https://github.com/doldecomp/ogws) | Wii | 3.0 | 200 | 2026-12-19 |  |  |
-| [Xenogears (Xenogears decompilation (Project Exodus))](https://github.com/EtherAura/xenogears) ⚠️ | PS1 | 3.0 | 15 | 2026-12-23 |  | [release](https://github.com/EtherAura/xenogears/releases/tag/v2026.12.21.0) |
+| [Wii Menu](https://github.com/koopthekoopa/wii-ipl) | Wii | 3.0 | 234 | 2026-12-21 |  |  |
+| [Wii Sports](https://github.com/doldecomp/ogws) | Wii | 3.0 | 200 | 2026-12-24 |  |  |
+| [Xenogears (Xenogears decompilation (Project Exodus))](https://github.com/EtherAura/xenogears) ⚠️ | PS1 | 3.0 | 15 | 2026-12-23 |  | [release](https://github.com/EtherAura/xenogears/releases/tag/v2026.12.23.0) |
 | [Animal Crossing (OpenCrossing-Anbernic)](https://github.com/TechProGabe/OpenCrossing-Anbernic) | GameCube | 2.9 | 81 | 2026-10-24 |  | [release](https://github.com/TechProGabe/OpenCrossing-Anbernic/releases/tag/v0.6.0) |
 | [Animal Forest](https://github.com/zeldaret/af) | N64 | 2.9 | 303 | 2026-08-16 |  |  |
-| [Arcanum: Of Steamworks and Magick Obscura (Arcanum Community Edition)](https://github.com/alexbatalov/arcanum-ce) | PC | 2.9 | 204 | 2026-05-13 |  |  |
+| [Arcanum: Of Steamworks and Magick Obscura (Arcanum Community Edition)](https://github.com/alexbatalov/arcanum-ce) | PC | 2.9 | 206 | 2026-05-13 |  |  |
 | [Cave Story](https://github.com/gameblabla/CSE2) | PC | 2.9 | 207 | 2026-03-12 |  |  |
 | [Civilization II](https://github.com/openciv2/openciv2) | PC | 2.9 | 30 | 2026-12-15 |  | [release](https://github.com/openciv2/openciv2/releases/tag/latest) |
 | [Command & Conquer: Tiberian Sun (Vinifera)](https://github.com/Vinifera-Developers/Vinifera) | PC | 2.9 | 98 | 2026-12-13 |  | [release](https://github.com/Vinifera-Developers/Vinifera/releases/tag/v1.1.0.0) |
@@ -3255,24 +3254,23 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Geometry Dash](https://github.com/aloaf812/GD) | Mobile | 2.9 | 45 | 2026-12-20 |  |  |
 | [Golden Sun (alchemy)](https://github.com/PascalPixel/alchemy) | GBA | 2.9 | 197 | 2026-12-19 |  |  |
 | [GoldenEye 007 (007 decomp)](https://github.com/n64decomp/007) | N64 | 2.9 | 820 | 2026-08-17 |  |  |
-| [Haunting Ground (OpenHuey)](https://github.com/ArnautDaniel/OpenHuey) | PS2 | 2.9 | 55 | 2026-11-23 |  |  |
+| [Haunting Ground (OpenHuey)](https://github.com/ArnautDaniel/OpenHuey) | PS2 | 2.9 | 56 | 2026-12-23 |  |  |
 | [Hitman: Codename 47 (ReHitman)](https://github.com/ReGlacier/ReHitman) | PC | 2.9 | 76 | 2026-12-02 |  | [release](https://github.com/ReGlacier/ReHitman/releases/tag/1.0.35) |
 | [Jak and Daxter: The Precursor Legacy](https://github.com/thebardockgames/Precursor) | PS2 | 2.9 | 64 | 2026-10-25 |  | [release](https://github.com/thebardockgames/Precursor/releases/tag/v0.2.1-beta) |
-| [LEGO Racers](https://github.com/isledecomp/racers) | PC | 2.9 | 119 | 2026-12-20 |  | [release](https://github.com/isledecomp/racers/releases/tag/continuous) |
 | [PaRappa the Rapper 2](https://github.com/parappadev/parappa2) | PS2 | 2.9 | 215 | 2026-09-17 |  |  |
-| [Plants vs Zombies GOTY](https://github.com/Patoke/re-plants-vs-zombies) | PC | 2.9 | 266 | 2026-07-11 |  |  |
-| [Pokémon Platinum (Nintendo 3DS)](https://github.com/GabeSud0/pokeplatinum-3ds) | DS | 2.9 | 66 | 2026-12-14 |  |  |
+| [Plants vs Zombies GOTY](https://github.com/Patoke/re-plants-vs-zombies) | PC | 2.9 | 268 | 2026-07-11 |  |  |
+| [Pokémon Platinum (Nintendo 3DS)](https://github.com/GabeSud0/pokeplatinum-3ds) | DS | 2.9 | 67 | 2026-12-14 |  |  |
 | [Roblox (RBXDecomp)](https://github.com/OpenRBX-org/RBXDecomp) | PC | 2.9 | 67 | 2026-12-08 |  | [release](https://github.com/OpenRBX-org/RBXDecomp/releases/tag/continuous) |
 | [Serial Experiments Lain](https://github.com/Y0oshi/lain-psx-decompiled) | PS1 | 2.9 | 196 | 2026-10-03 |  | [release](https://github.com/Y0oshi/lain-psx-decompiled/releases/tag/v0.2.0) |
 | [Sly Cooper and the Thievius Raccoonus](https://github.com/TheOnlyZac/sly1) ⚠️ | PS2 | 2.9 | 289 | 2026-10-26 |  |  |
 | [Snowboard Kids 2](https://github.com/cdlewis/snowboardkids2-decomp) ⚠️ | N64 | 2.9 | 201 | 2026-10-23 |  |  |
 | [Soul Blazer](https://github.com/hellow554/RustyBlazer) | SNES | 2.9 | 5 | 2025-04-01 |  |  |
 | [Splatterhouse (splatterhouse-decomp)](https://github.com/0c0de/splatterhouse-decomp) | Xbox 360 | 2.9 | 113 | 2026-10-20 |  | [release](https://github.com/0c0de/splatterhouse-decomp/releases/tag/v0.3) |
-| [Star Fox (UltraStarFox)](https://github.com/Sunlitspace542/ultrastarfox) | SNES | 2.9 | 68 | 2026-12-08 |  | [release](https://github.com/Sunlitspace542/ultrastarfox/releases/tag/2.2) |
+| [Star Fox (UltraStarFox)](https://github.com/Sunlitspace542/ultrastarfox) | SNES | 2.9 | 69 | 2026-12-08 |  | [release](https://github.com/Sunlitspace542/ultrastarfox/releases/tag/2.2) |
 | [Starflight](https://github.com/s-macke/starflight-reverse) | DOS | 2.9 | 249 | 2026-03-09 |  |  |
 | [Street Fighter III: 3rd Strike](https://github.com/crowded-street/3s-decomp) | Arcade | 2.9 | 294 | 2026-04-03 |  |  |
 | [Super Mario 64 DS (sm64ds-decomp)](https://github.com/tangosdev/sm64ds-decomp) ⚠️ | DS | 2.9 | 296 | 2026-12-22 |  |  |
-| [Super Mario Bros. (SMB-Vanilla)](https://github.com/nukep/SMB-Vanilla) | NES | 2.9 | 77 | 2026-12-01 |  | [release](https://github.com/nukep/SMB-Vanilla/releases/tag/v0.1.0) |
+| [Super Mario Bros. (SMB-Vanilla)](https://github.com/nukep/SMB-Vanilla) | NES | 2.9 | 78 | 2026-12-01 |  | [release](https://github.com/nukep/SMB-Vanilla/releases/tag/v0.1.0) |
 | [Super Mario Odyssey](https://github.com/MonsterDruide1/OdysseyDecomp) ⚠️ | Switch | 2.9 | 525 | 2026-09-29 |  |  |
 | [Super Mario Sunshine](https://github.com/doldecomp/sms) ⚠️ | GameCube | 2.9 | 393 | 2026-12-23 |  |  |
 | [The Legend of Zelda: Ocarina of Time (HackerOoT)](https://github.com/HackerN64/HackerOoT) | N64 | 2.9 | 98 | 2026-11-11 |  | [release](https://github.com/HackerN64/HackerOoT/releases/tag/v2.0.1) |
@@ -3282,36 +3280,38 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Ace Combat 3: Electrosphere (AC3 Native Engine)](https://github.com/sal063/AC3-decomp) | PS1 | 2.6 | 16 | 2026-11-15 |  | [release](https://github.com/sal063/AC3-decomp/releases/tag/V1.0) |
 | [Another Mind (anothermind-decomp)](https://github.com/halkuncode/anothermind-decomp) | PS1 | 2.6 | 14 | 2026-10-18 |  | [release](https://github.com/halkuncode/anothermind-decomp/releases/tag/init) |
 | [Bumpy's Arcade Fantasy](https://github.com/GeReV/bumpy-reverse) | DOS | 2.6 | 3 | 2026-10-07 |  | [release](https://github.com/GeReV/bumpy-reverse/releases/tag/latest) |
-| [Carmageddon 2](https://github.com/Link4Electronics/Carpocalypse2) ⚠️ | PC | 2.6 | 47 | 2026-11-15 |  | [release](https://github.com/Link4Electronics/Carpocalypse2/releases/tag/0.81) |
+| [Carmageddon 2](https://github.com/Link4Electronics/Carpocalypse2) ⚠️ | PC | 2.6 | 48 | 2026-11-15 |  | [release](https://github.com/Link4Electronics/Carpocalypse2/releases/tag/0.81) |
 | [Command & Conquer: Tiberian Sun (ts-patches)](https://github.com/CnCNet/ts-patches) | PC | 2.6 | 51 | 2026-08-20 |  | [release](https://github.com/CnCNet/ts-patches/releases/tag/latest) |
 | [Crash Bandicoot: The Wrath of Cortex (crashwoc-vita)](https://github.com/sebaz07/crashwoc-vita) | PS2 | 2.6 | 15 | 2026-11-06 |  |  |
 | [Day of Defeat (DOD13-Client)](https://github.com/whamemer/dod13-client) | PC | 2.6 | 18 | 2026-12-10 |  | [release](https://github.com/whamemer/dod13-client/releases/tag/v1.0.2) |
-| [Duke Nukem II](https://github.com/lethal-guitar/Duke2Reconstructed) | DOS | 2.6 | 375 | 2025-04-13 |  |  |
+| [Duke Nukem II](https://github.com/lethal-guitar/Duke2Reconstructed) | DOS | 2.6 | 376 | 2025-04-13 |  |  |
 | [Duke Nukem: Zero Hour](https://github.com/Gillou68310/DukeNukemZeroHour) | N64 | 2.6 | 280 | 2025-11-06 |  |  |
 | [God of War: Betrayal (God of War: Betrayal Remastered)](https://github.com/samioan/gow-betrayal-remastered) ⚠️ | Mobile | 2.6 | 75 | 2026-11-12 |  | [release](https://github.com/samioan/gow-betrayal-remastered/releases/tag/gow-v1.0.1) |
 | [Grand Theft Auto 2 (reG2 3DS)](https://github.com/reG2-project/reG2-3DS) | PC | 2.6 | 12 | 2026-11-12 |  | [release](https://github.com/reG2-project/reG2-3DS/releases/tag/v0.1.0) |
 | [Grand Theft Auto IV (LibertyFlux)](https://github.com/monstercameron/LibertyFlux) ⚠️ | Xbox 360 | 2.6 | 47 | 2026-10-12 |  |  |
+| [Grand Theft Auto: San Andreas (gtasa-windows-matching)](https://github.com/Almamu/gtasa-windows-matching) | PS2 | 2.6 | 26 | 2026-12-23 |  | [release](https://github.com/Almamu/gtasa-windows-matching/releases/tag/symbols) |
 | [Half-Life (halflife_dc)](https://github.com/maximqaxd/halflife_dc) | PC | 2.6 | 55 | 2026-09-16 |  | [release](https://github.com/maximqaxd/halflife_dc/releases/tag/HLDC_MP) |
 | [Heroes Lore: Wind of Soltia (heroes_lore_decomp)](https://github.com/Dima353/heroes_lore_decomp) | Mobile | 2.6 | 13 | 2026-11-13 |  | [release](https://github.com/Dima353/heroes_lore_decomp/releases/tag/v0.9.3) |
+| [Heroes of Might and Magic](https://github.com/sushi-shi/homm1-decomp) | PC | 2.6 | 10 | 2026-12-12 |  | [release](https://github.com/sushi-shi/homm1-decomp/releases/tag/toolchain-win95-1.2-v1) |
 | [Heroes of Might and Magic II (homm2-decomp)](https://github.com/sushi-shi/homm2-decomp) | PC | 2.6 | 15 | 2026-12-12 |  | [release](https://github.com/sushi-shi/homm2-decomp/releases/tag/toolchain-vc6-sp5) |
-| [Heroes of Might and Magic III (homm3-decomp)](https://github.com/sushi-shi/homm3-decomp) ⚠️ | PC | 2.6 | 44 | 2026-12-23 |  | [release](https://github.com/sushi-shi/homm3-decomp/releases/tag/toolchain-vc6-sp3) |
+| [Heroes of Might and Magic III (homm3-decomp)](https://github.com/sushi-shi/homm3-decomp) ⚠️ | PC | 2.6 | 62 | 2026-12-23 |  | [release](https://github.com/sushi-shi/homm3-decomp/releases/tag/toolchain-vc6-sp3) |
 | [In The Hunt (In The Hunt Enhanced)](https://github.com/meathax/inthehunt) ⚠️ | Arcade | 2.6 | 32 | 2026-12-16 |  | [release](https://github.com/meathax/inthehunt/releases/tag/v0.9.23) |
-| [King's Field (kf1-enhanced)](https://github.com/Acranon/kf1-enhanced) | PS1 | 2.6 | 17 | 2026-10-01 |  |  |
+| [King's Field (kf1-enhanced)](https://github.com/Acranon/kf1-enhanced) | PS1 | 2.6 | 18 | 2026-10-01 |  |  |
 | [Lemmings (Lemmings For Windows 95)](https://github.com/NitrosGits/Lemmings-For-Windows-95) | Amiga | 2.6 | 13 | 2026-11-09 |  | [release](https://github.com/NitrosGits/Lemmings-For-Windows-95/releases/tag/v1.0-win32) |
 | [M.U.G.E.N 1.1 Beta 1 (mugen-unleashed)](https://github.com/zxmarcos/mugen-unleashed) ⚠️ | PC | 2.6 | 48 | 2026-10-23 |  | [release](https://github.com/zxmarcos/mugen-unleashed/releases/tag/v1.2) |
 | [Mario Kart 64 (mk64-ps3)](https://github.com/stingziz0u/mk64-ps3) | N64 | 2.6 | 21 | 2026-11-16 |  | [release](https://github.com/stingziz0u/mk64-ps3/releases/tag/1.2) |
 | [Mario Kart Wii](https://github.com/snailspeed3/mkw) | Wii | 2.6 | 485 | 2025-09-16 |  |  |
-| [MechCommander Gold (MechCommander Gold Rebuild)](https://github.com/telltaleatheist/mechcommander-re) | PC | 2.6 | 19 | 2026-12-22 |  | [release](https://github.com/telltaleatheist/mechcommander-re/releases/tag/mcg-v1.1.0) |
+| [MechCommander Gold (MechCommander Gold Rebuild)](https://github.com/telltaleatheist/mechcommander-re) | PC | 2.6 | 19 | 2026-12-24 |  | [release](https://github.com/telltaleatheist/mechcommander-re/releases/tag/mcg-v1.1.1) |
 | [MechWarrior 2: 31st Century Combat (demech2)](https://github.com/anpage/demech2) | DOS | 2.6 | 22 | 2026-12-08 |  |  |
 | [Mega Man (DOS) (Mega Man DOS Duo (mmdos-duo))](https://github.com/wootbeer/mmdos-duo) | DOS | 2.6 | 12 | 2026-12-19 |  | [release](https://github.com/wootbeer/mmdos-duo/releases/tag/v0.2.0) |
 | [Nuclear Titbit (Titbit Modern)](https://github.com/offx366/titbit-modern) | PC | 2.6 | 21 | 2026-10-22 |  | [release](https://github.com/offx366/titbit-modern/releases/tag/v0.3.2) |
 | [OutRun 2006: Coast 2 Coast (outrun2-decomp)](https://github.com/r4dius/outrun2-decomp) ⚠️ | PC | 2.6 | 86 | 2026-12-01 |  | [release](https://github.com/r4dius/outrun2-decomp/releases/tag/0.9) |
 | [Perfect Dark (Perfect Dark Android)](https://github.com/Mr4xd3mn/perfect-dark-android) | N64 | 2.6 | 13 | 2026-10-26 |  | [release](https://github.com/Mr4xd3mn/perfect-dark-android/releases/tag/v1.3) |
-| [Perfect Dark (perfect_dark decomp)](https://github.com/n64decomp/perfect_dark) | N64 | 2.6 | 890 | 2025-03-14 |  |  |
+| [Perfect Dark (perfect_dark decomp)](https://github.com/n64decomp/perfect_dark) | N64 | 2.6 | 891 | 2025-03-14 |  |  |
 | [Pokémon Emerald (PlayStation 2)](https://github.com/dnllnoe/pokeemerald-ps2) | GBA | 2.6 | 10 | 2026-10-01 |  |  |
 | [Resident Evil (biohazard-vita)](https://github.com/KiddRwxSsj/biohazard-vita) | PS1 | 2.6 | 19 | 2026-12-22 |  | [release](https://github.com/KiddRwxSsj/biohazard-vita/releases/tag/1.1.1) |
 | [SegaSonic the Hedgehog (segasonic-decomp)](https://github.com/cheviman/segasonic-decomp) | Arcade | 2.6 | 21 | 2026-12-22 |  | [release](https://github.com/cheviman/segasonic-decomp/releases/tag/v1.0.1) · [reddit](https://www.reddit.com/r/decomps/comments/1xf5stq/ "u/chevoz · 118 upvotes · 23 comments") |
-| [Shadow Tower (shadow-tower-pc (working name))](https://github.com/verdite-project/zeptar) | PS1 | 2.6 | 10 | 2026-12-22 |  |  |
+| [Shadow Tower (shadow-tower-pc (working name))](https://github.com/verdite-project/zeptar) | PS1 | 2.6 | 10 | 2026-12-23 |  |  |
 | [Sheep, Dog 'n' Wolf (sdw-decomp)](https://github.com/SDW-Community/sdw-decomp) | PS1 | 2.6 | 26 | 2026-09-27 |  | [release](https://github.com/SDW-Community/sdw-decomp/releases/tag/v0.1) |
 | [Shin Megami Tensei: Persona 3 FES (P3FES Decompilation)](https://github.com/C-GBL/P3FES-Decompilation) ⚠️ | PS2 | 2.6 | 44 | 2026-10-31 |  |  |
 | [SimCity 4 (SimCity4-Decomp)](https://github.com/ploppable-llama/SimCity4-Decomp) | PC | 2.6 | 13 | 2026-12-23 |  |  |
@@ -3324,7 +3324,7 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Super Smash Bros. (ssb64-ps3)](https://github.com/stingziz0u/smashps3) | N64 | 2.6 | 10 | 2026-11-27 |  | [release](https://github.com/stingziz0u/smashps3/releases/tag/1.1) |
 | [Terraria](https://github.com/PPrism/TerrariaOGC) | PC | 2.6 | 81 | 2026-05-27 |  | [release](https://github.com/PPrism/TerrariaOGC/releases/tag/1.03) |
 | [Terraria Xbox 360 Edition (TerrariaXDK)](https://github.com/dptug/TerrariaXDK) | Xbox 360 | 2.6 | 39 | 2026-05-15 |  | [release](https://github.com/dptug/TerrariaXDK/releases/tag/0.6.7) |
-| [Thandor: The Invasion (Open Thandor)](https://github.com/idkFoxes/open-thandor) | PC | 2.6 | 15 | 2026-11-15 |  | [release](https://github.com/idkFoxes/open-thandor/releases/tag/v1.0.8) |
+| [Thandor: The Invasion (Open Thandor)](https://github.com/idkFoxes/open-thandor) | PC | 2.6 | 16 | 2026-11-15 |  | [release](https://github.com/idkFoxes/open-thandor/releases/tag/v1.0.8) |
 | [The House of the Dead 2 (hotd2-vr)](https://github.com/mikermak/hotd2-vr) ⚠️ | Dreamcast | 2.6 | 128 | 2026-10-14 |  |  |
 | [The Legend of Zelda: Twilight Princess](https://github.com/BgbrhrWatchinOVO/dusklight-ps4) | GameCube | 2.6 | 23 | 2026-10-11 |  | [release](https://github.com/BgbrhrWatchinOVO/dusklight-ps4/releases/tag/Release) |
 | [The Operative: No One Lives Forever (nolfsrc)](https://github.com/nolffan/nolfsrc) ⚠️ | PC | 2.6 | 149 | 2026-12-23 |  | [reddit](https://www.reddit.com/r/decomps/comments/1x2ey3u/ "u/nolffan · 72 upvotes · 30 comments") |
@@ -3341,20 +3341,20 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Banjo-Kazooie: Grunty's Revenge](https://github.com/jellees/bkgr) | GBA | 2.6 | 45 | 2026-10-19 |  |  |
 | [Banjo-Tooie](https://github.com/Mr-Wiseguy/banjo-tooie) | N64 | 2.6 | 160 | 2026-12-17 |  |  |
 | [Bounce Tales](https://github.com/HelloOO7/BounceTales) | Mobile | 2.6 | 55 | 2026-12-14 |  |  |
-| [Brave Fencer Musashi](https://github.com/Druthulu/BFM-decomp) | PS1 | 2.6 | 104 | 2026-12-07 |  |  |
-| [Carmageddon II: Carpocalypse Now (rec2)](https://github.com/dethrace-labs/rec2) | PC | 2.6 | 64 | 2026-12-23 |  |  |
+| [Brave Fencer Musashi](https://github.com/Druthulu/BFM-decomp) | PS1 | 2.6 | 104 | 2026-12-24 |  |  |
+| [Carmageddon II: Carpocalypse Now (rec2)](https://github.com/dethrace-labs/rec2) | PC | 2.6 | 64 | 2026-12-24 |  |  |
 | [Colin McRae Rally 2.0 (CMR2Decomp (pablocpas))](https://github.com/pablocpas/CMR2Decomp) | PS1 | 2.6 | 37 | 2026-12-08 |  |  |
 | [Command & Conquer: Red Alert 2 (redalert2-decomp)](https://github.com/meastes/redalert2-decomp) | PC | 2.6 | 62 | 2026-12-20 |  |  |
-| [Conker's Bad Fur Day (DevOldSchool)](https://github.com/DevOldSchool/conkers-bfd-decomp) | N64 | 2.6 | 44 | 2026-12-23 |  |  |
+| [Conker's Bad Fur Day (DevOldSchool)](https://github.com/DevOldSchool/conkers-bfd-decomp) | N64 | 2.6 | 44 | 2026-12-24 |  |  |
 | [Crash Twinsanity (twinsanity-reversed)](https://github.com/Smartkin/twinsanity-reversed) | PS2 | 2.6 | 47 | 2026-10-05 |  |  |
 | [Dance Central 3](https://github.com/rjkiv/dc3-decomp) | Xbox 360 | 2.6 | 50 | 2026-12-18 |  |  |
-| [Dark Cloud](https://github.com/TheMoonPeople/Chronicle) | PS2 | 2.6 | 152 | 2026-10-28 |  |  |
-| [Dark Cloud 2 (Chronicle Two)](https://github.com/TheMoonPeople/ChronicleTwo) | PS2 | 2.6 | 80 | 2026-12-14 |  |  |
+| [Dark Cloud](https://github.com/TheMoonPeople/Chronicle) | PS2 | 2.6 | 153 | 2026-10-28 |  |  |
+| [Dark Cloud 2 (Chronicle Two)](https://github.com/TheMoonPeople/ChronicleTwo) | PS2 | 2.6 | 81 | 2026-12-14 |  |  |
 | [Digimon World (dw_decomp)](https://github.com/jype0/dw_decomp) | PS1 | 2.6 | 91 | 2026-10-19 |  |  |
 | [Dragon Ball Z: Budokai Tenkaichi 3 (BT3-Decompiled)](https://github.com/z3xox/BT3-Decompiled) | PS2 | 2.6 | 37 | 2026-10-25 |  |  |
 | [Dragon Quest IX](https://github.com/DQIX/dqix-decomp) | DS | 2.6 | 72 | 2026-12-14 |  |  |
 | [DS Protect](https://github.com/taxicat1/dsprot) | DS | 2.6 | 31 | 2026-11-19 |  |  |
-| [EarthBound / Mother 2](https://github.com/Herringway/ebsrc) | SNES | 2.6 | 187 | 2026-12-21 |  |  |
+| [EarthBound / Mother 2](https://github.com/Herringway/ebsrc) | SNES | 2.6 | 187 | 2026-12-24 |  |  |
 | [Elite (c64-elite-flicker-free (Mark Moxon))](https://github.com/markmoxon/c64-elite-flicker-free) | BBC Micro/Acorn | 2.6 | 98 | 2026-11-08 |  |  |
 | [Elite (elite-a-source-code-bbc-micro (Mark Moxon))](https://github.com/markmoxon/elite-a-source-code-bbc-micro) | BBC Micro/Acorn | 2.6 | 61 | 2026-11-13 |  |  |
 | [Elite (elite-source-code-6502-second-processor (Mark Moxon))](https://github.com/markmoxon/elite-source-code-6502-second-processor) | BBC Micro/Acorn | 2.6 | 44 | 2026-11-08 |  |  |
@@ -3362,15 +3362,17 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Elite (elite-source-code-apple-ii (Mark Moxon))](https://github.com/markmoxon/elite-source-code-apple-ii) | BBC Micro/Acorn | 2.6 | 44 | 2026-12-15 |  |  |
 | [Elite (elite-source-code-bbc-master (Mark Moxon))](https://github.com/markmoxon/elite-source-code-bbc-master) | BBC Micro/Acorn | 2.6 | 37 | 2026-11-08 |  |  |
 | [Elite (elite-source-code-bbc-micro-disc (Mark Moxon))](https://github.com/markmoxon/elite-source-code-bbc-micro-disc) | BBC Micro/Acorn | 2.6 | 54 | 2026-11-13 |  |  |
-| [F-Zero GX (karamzov123)](https://github.com/karamzov123/fzero-gx-decomp) | GameCube | 2.6 | 35 | 2026-12-23 |  |  |
+| [F-Zero GX (karamzov123)](https://github.com/karamzov123/fzero-gx-decomp) | GameCube | 2.6 | 35 | 2026-12-24 |  |  |
 | [Fallout 3 (Fallout 3 decompilation)](https://github.com/momusdigital/f3_decomp) | PC | 2.6 | 153 | 2026-12-22 |  |  |
+| [Fallout 4 (f4_decomp)](https://github.com/momusdigital/f4_decomp) | PC | 2.6 | 31 | 2026-12-24 |  |  |
 | [Fallout: New Vegas (fnv)](https://github.com/ieee802dot11ac/fnv) | PC | 2.6 | 40 | 2026-12-06 |  |  |
 | [Final Fantasy Tactics (fft_decomp)](https://github.com/adamrt/fft_decomp) | PS1 | 2.6 | 39 | 2026-12-21 |  |  |
 | [Final Fantasy VII (ff7-worldmap)](https://github.com/ergonomy-joe/ff7-worldmap) | PS1 | 2.6 | 31 | 2026-12-08 |  |  |
-| [Final Fantasy VIII (ff8-decomp)](https://github.com/roengstrom/ff8-decomp) | PS1 | 2.6 | 72 | 2026-12-22 |  |  |
+| [Final Fantasy VIII (ff8-decomp)](https://github.com/roengstrom/ff8-decomp) | PS1 | 2.6 | 73 | 2026-12-23 |  |  |
+| [Gauntlet Dark Legacy](https://github.com/sabishii-bit/Gauntlet-Dark-Legacy-Decompilation) | Arcade | 2.6 | 30 | 2026-09-25 |  |  |
 | [God Hand](https://github.com/LucasPicoli/god-hand-decomp) | PS2 | 2.6 | 107 | 2026-12-22 |  |  |
 | [Golden Sun: The Broken Seal](https://github.com/Coaltergeist/goldensun-decomp) | GBA | 2.6 | 36 | 2026-11-08 |  |  |
-| [Gran Turismo 4 (gt4-decomp)](https://github.com/gustavocanepa/gt4-decomp) | PS2 | 2.6 | 154 | 2026-12-21 |  |  |
+| [Gran Turismo 4 (gt4-decomp)](https://github.com/gustavocanepa/gt4-decomp) | PS2 | 2.6 | 155 | 2026-12-21 |  |  |
 | [Gran Turismo 4 (gt4-native)](https://github.com/gustavocanepa/gt4-native) | PS2 | 2.6 | 37 | 2026-10-19 |  |  |
 | [Harvest Moon: Back to Nature (hmbtn-decomp)](https://github.com/coalslav/hmbtn-decomp) | PS1 | 2.6 | 60 | 2026-10-13 |  |  |
 | [Insaniquarium Deluxe (WinFish)](https://github.com/Vindirect/WinFish) | PC | 2.6 | 30 | 2026-10-08 |  |  |
@@ -3380,14 +3382,14 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Kirby & The Amazing Mirror](https://github.com/jiangzhengwenjz/katam) | GBA | 2.6 | 165 | 2026-12-20 |  |  |
 | [Kirby's Epic Yarn](https://github.com/Swiftshine/key) | Wii | 2.6 | 61 | 2026-12-16 |  |  |
 | [Lander (lander-source-code-acorn-archimedes (Mark Moxon))](https://github.com/markmoxon/lander-source-code-acorn-archimedes) | BBC Micro/Acorn | 2.6 | 115 | 2026-11-12 |  |  |
-| [Legacy of Kain: Soul Reaver](https://github.com/fmil95/soul-re) | PS1 | 2.6 | 93 | 2026-12-22 |  |  |
+| [Legacy of Kain: Soul Reaver](https://github.com/fmil95/soul-re) | PS1 | 2.6 | 94 | 2026-12-22 |  |  |
 | [Legend of Mana](https://github.com/celophi/lom-decomp) | PS1 | 2.6 | 55 | 2026-11-20 |  |  |
 | [Lego City Undercover](https://github.com/Nintendocustom/Lego-City-Undercover-Decompilation) | Switch | 2.6 | 32 | 2026-12-22 |  |  |
-| [LEGO Racers (racers-portable)](https://github.com/isledecomp/racers-portable) | PC | 2.6 | 45 | 2026-12-20 |  |  |
+| [LEGO Racers (racers-portable)](https://github.com/isledecomp/racers-portable) | PC | 2.6 | 45 | 2026-12-23 |  |  |
 | [Luigi's Mansion (lm-decomp)](https://github.com/SomeJakeGuy/lm-decomp) | GameCube | 2.6 | 30 | 2026-12-22 |  |  |
-| [Mafia: The City of Lost Heaven](https://github.com/Marvisak/mafia-re) | PC | 2.6 | 94 | 2026-12-21 |  |  |
+| [Mafia: The City of Lost Heaven](https://github.com/Marvisak/mafia-re) | PC | 2.6 | 96 | 2026-12-21 |  |  |
 | [Maniac Mansion](https://github.com/pditincho/mm-explained) | Commodore 64/8-bit | 2.6 | 51 | 2026-12-22 |  |  |
-| [Mario & Luigi: Superstar Saga](https://github.com/jellees/mlss) | GBA | 2.6 | 44 | 2026-12-22 |  |  |
+| [Mario & Luigi: Superstar Saga](https://github.com/jellees/mlss) | GBA | 2.6 | 45 | 2026-12-23 |  |  |
 | [Mario Golf](https://github.com/monde-lointain/mariogolf64) | N64 | 2.6 | 31 | 2026-12-01 |  |  |
 | [Mario Kart 64 (MKart360, Xbox 360)](https://github.com/sirdankz/MKart360) | N64 | 2.6 | 32 | 2026-09-28 |  |  |
 | [Mario Kart Wii (mkw)](https://github.com/doldecomp/mkw) | Wii | 2.6 | 65 | 2026-10-16 |  |  |
@@ -3400,27 +3402,27 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Metroid Fusion](https://github.com/metroidret/mf) | GBA | 2.6 | 86 | 2026-12-22 |  |  |
 | [Metroid: Zero Mission](https://github.com/metroidret/mzm) | GBA | 2.6 | 168 | 2026-12-18 |  |  |
 | [Mischief Makers](https://github.com/Drahsid/mischief-makers) | N64 | 2.6 | 77 | 2026-11-18 |  |  |
-| [Monster Hunter](https://github.com/2Tie/mh1j) | PS2 | 2.6 | 52 | 2026-12-10 |  |  |
+| [Monster Hunter](https://github.com/2Tie/mh1j) | PS2 | 2.6 | 52 | 2026-12-24 |  |  |
 | [Monster Hunter 4 Ultimate (mh4u-decomp)](https://github.com/mhvuze/mh4u-decomp) | 3DS | 2.6 | 36 | 2026-11-14 |  |  |
 | [Monster Hunter Portable 2nd G](https://github.com/tclamb/mhp2g-decomp) | PSP | 2.6 | 42 | 2026-11-17 |  |  |
 | [Mother 1+2 (Japan)](https://github.com/Normmatt/m12) | GBA | 2.6 | 30 | 2026-09-24 |  |  |
 | [Mother 3](https://github.com/Kurausukun/mother3) | GBA | 2.6 | 94 | 2026-11-30 |  |  |
 | [New Super Mario Bros.](https://github.com/NSMB-Decomp/nsmb) | DS | 2.6 | 81 | 2026-11-01 |  |  |
 | [New Super Mario Bros. U](https://github.com/aboood40091/red-pro2) | Wii U | 2.6 | 52 | 2026-10-06 |  |  |
-| [New Super Mario Bros. Wii](https://github.com/NSMBW-Community/NSMBW-Decomp) | Wii | 2.6 | 162 | 2026-12-12 |  |  |
+| [New Super Mario Bros. Wii](https://github.com/NSMBW-Community/NSMBW-Decomp) | Wii | 2.6 | 163 | 2026-12-12 |  |  |
 | [Paper Mario (papermario-dx (engine fork))](https://github.com/bates64/papermario-dx) | N64 | 2.6 | 126 | 2026-12-22 |  |  |
 | [Paper Mario: The Thousand-Year Door](https://github.com/doldecomp/ttyd) | GameCube | 2.6 | 159 | 2026-09-27 |  |  |
 | [Parasite Eve (parasite-eve-decomp)](https://github.com/khasinski/parasite-eve-decomp) | PS1 | 2.6 | 69 | 2026-12-22 |  |  |
 | [Peggle Deluxe (Thunderball)](https://github.com/teampopwork/Thunderball) | PC | 2.6 | 63 | 2026-12-22 |  |  |
-| [Phantasy Star Online Episode I & II Plus](https://github.com/zeroz41/pso-decomp) | GameCube | 2.6 | 84 | 2026-12-23 |  |  |
+| [Phantasy Star Online Episode I & II Plus](https://github.com/zeroz41/pso-decomp) | GameCube | 2.6 | 85 | 2026-12-23 |  |  |
 | [Pilotwings 64 (Pilotwings64Decomp (gcsmith))](https://github.com/n64decomp/pw64) | N64 | 2.6 | 87 | 2026-12-17 |  |  |
-| [Pokemon Battle Revolution](https://github.com/pbr-ret/pbr-decomp) | Wii | 2.6 | 31 | 2026-12-14 |  |  |
+| [Pokemon Battle Revolution](https://github.com/pbr-ret/pbr-decomp) | Wii | 2.6 | 32 | 2026-12-24 |  |  |
 | [Pokemon Black](https://github.com/squiddonaut/pokeblack) | DS | 2.6 | 76 | 2026-10-17 |  |  |
 | [Pokemon MD Sky](https://github.com/pret/pmd-sky) | DS | 2.6 | 157 | 2026-12-05 |  |  |
 | [Pokemon Pinball Ruby & Sapphire](https://github.com/pret/pokepinballrs) | GBA | 2.6 | 162 | 2026-11-29 |  |  |
 | [Pokemon Puzzle League](https://github.com/AngheloAlf/puzzleleague64) | Game Boy Color | 2.6 | 45 | 2026-11-01 |  |  |
-| [Pokémon Black (aletheia decomp)](https://github.com/Project-Holon/aletheia) | DS | 2.6 | 59 | 2026-12-23 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xdg4wt/ "u/_Ilias__ · 61 upvotes · 17 comments") |
-| [Pokémon Black 2 and White 2 (pokebw2)](https://github.com/fuddlesworth/pokebw2) | DS | 2.6 | 122 | 2026-11-30 |  |  |
+| [Pokémon Black (aletheia decomp)](https://github.com/Project-Holon/aletheia) | DS | 2.6 | 60 | 2026-12-23 |  | [reddit](https://www.reddit.com/r/decomps/comments/1xdg4wt/ "u/_Ilias__ · 61 upvotes · 17 comments") |
+| [Pokémon Black 2 and White 2 (pokebw2)](https://github.com/fuddlesworth/pokebw2) | DS | 2.6 | 123 | 2026-11-30 |  |  |
 | [Ratchet & Clank (Lombyte)](https://github.com/lombyte-project/Lombyte) | PS2 | 2.6 | 55 | 2026-11-21 |  |  |
 | [Ratchet & Clank: Going Commando (rac2-gc-decomp (OpenRAC))](https://github.com/OpenRAC/rac2-decomp) | PS2 | 2.6 | 54 | 2026-12-23 |  |  |
 | [Ratchet & Clank: Up Your Arsenal](https://github.com/vetusmagnus/rac3-uya-decomp) | PS2 | 2.6 | 36 | 2026-10-22 |  |  |
@@ -3434,19 +3436,19 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Roblox (2007 client)](https://github.com/RBLXDecomp/RBXGSdecomp) | PC | 2.6 | 114 | 2026-12-19 |  |  |
 | [Rock Band 3](https://github.com/DarkRTA/rb3) | Wii | 2.6 | 131 | 2026-10-28 |  |  |
 | [San Andreas Multiplayer (SA-MP)](https://github.com/dashr9230/SA-MP) | PC | 2.6 | 159 | 2026-10-10 |  |  |
-| [Scarface: The World Is Yours (scarface_decomp)](https://github.com/scarface-decomp/scarface_decomp) | Xbox | 2.6 | 50 | 2026-12-23 |  |  |
-| [Severance: Blade of Darkness (BldMystery)](https://github.com/smartblade/BldMystery) | PC | 2.6 | 61 | 2026-12-22 |  |  |
+| [Scarface: The World Is Yours (scarface_decomp)](https://github.com/scarface-decomp/scarface_decomp) | Xbox | 2.6 | 54 | 2026-12-24 |  |  |
+| [Severance: Blade of Darkness (BldMystery)](https://github.com/smartblade/BldMystery) | PC | 2.6 | 61 | 2026-12-23 |  |  |
 | [Shin Megami Tensei: Digital Devil Saga (dds-decomp)](https://github.com/Megami-Decomps/dds-decomp) | PS2 | 2.6 | 58 | 2026-12-18 |  |  |
 | [Shin Megami Tensei: Persona 4 (Persona4-Decompilation)](https://github.com/Raikaru/Persona4-Decompilation) | PS2 | 2.6 | 77 | 2026-12-13 |  |  |
 | [Sid Meier's Civilization (civd)](https://github.com/sjmelia/civd) | DOS | 2.6 | 38 | 2026-12-03 |  |  |
-| [Silent Hill 3](https://github.com/dreamingmoths/memory-of-alessa) | PS2 | 2.6 | 184 | 2026-12-23 |  |  |
+| [Silent Hill 3](https://github.com/dreamingmoths/memory-of-alessa) | PS2 | 2.6 | 185 | 2026-12-24 |  |  |
 | [Snowboard Kids (snowboardkids-decomp (cdlewis))](https://github.com/cdlewis/snowboardkids-decomp) | N64 | 2.6 | 60 | 2026-12-07 |  |  |
 | [Sonic Advance 3](https://github.com/SAT-R/sa3) | GBA | 2.6 | 100 | 2026-12-22 |  |  |
 | [Sonic Heroes](https://github.com/Jovinull/sonicheroes) | GameCube | 2.6 | 53 | 2026-12-18 |  |  |
 | [Sonic Rush Adventure](https://github.com/RushRE/SonicRushAdventure-Decomp) | DS | 2.6 | 54 | 2026-12-14 |  |  |
 | [Sonic the Hedgehog (2013) (RSDKv4-Script-Decompilation)](https://github.com/RSDKModding/RSDKv4-Script-Decompilation) | Mobile | 2.6 | 144 | 2026-12-14 |  |  |
-| [Space Rangers HD: A War Apart](https://github.com/pakompom/SpaceRangersHD_decomp) | PC | 2.6 | 75 | 2026-12-11 |  |  |
-| [Space Station Silicon Valley](https://github.com/mkst/sssv) | N64 | 2.6 | 73 | 2026-12-21 |  |  |
+| [Space Rangers HD: A War Apart](https://github.com/pakompom/SpaceRangersHD_decomp) | PC | 2.6 | 76 | 2026-12-11 |  |  |
+| [Space Station Silicon Valley](https://github.com/mkst/sssv) | N64 | 2.6 | 74 | 2026-12-21 |  |  |
 | [Spider-Man](https://github.com/krystalgamer/spidey-decomp) | PS1 | 2.6 | 145 | 2026-10-07 |  |  |
 | [SpongeBob SquarePants: Battle for Bikini Bottom](https://github.com/bfbbdecomp/bfbb) | GameCube | 2.6 | 199 | 2026-10-29 |  |  |
 | [Spyro the Dragon](https://github.com/TheMobyCollective/spyro-1) | PS1 | 2.6 | 186 | 2026-11-08 |  |  |
@@ -3457,26 +3459,26 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Super Paper Mario](https://github.com/SeekyCt/spm-decomp) | Wii | 2.6 | 109 | 2026-12-19 |  |  |
 | [Super Smash Bros. Brawl](https://github.com/doldecomp/brawl) | Wii | 2.6 | 126 | 2026-12-23 |  |  |
 | [Teenage Mutant Ninja Turtles (tmntarcade-decomp)](https://github.com/cheviman/tmntarcade-decomp) | Arcade | 2.6 | 30 | 2026-11-24 |  |  |
-| [The Elder Scrolls IV: Oblivion (Oblivion Decompilation Project)](https://github.com/SurDno/tes4decomp-public) | PC | 2.6 | 47 | 2026-11-30 |  |  |
-| [The Incredibles](https://github.com/seilc/incredibles) | GameCube | 2.6 | 31 | 2026-12-23 |  |  |
+| [The Elder Scrolls IV: Oblivion (Oblivion Decompilation Project)](https://github.com/SurDno/tes4decomp-public) | PC | 2.6 | 48 | 2026-11-30 |  |  |
+| [The Incredibles](https://github.com/seilc/incredibles) | GameCube | 2.6 | 31 | 2026-12-24 |  |  |
 | [The Legend of Zelda: Ocarina of Time 3D](https://github.com/zeldaret/oot3d) | 3DS | 2.6 | 100 | 2026-11-20 |  |  |
 | [The Legend of Zelda: Phantom Hourglass](https://github.com/zeldaret/ph) | DS | 2.6 | 126 | 2026-10-09 |  |  |
-| [The Legend of Zelda: Spirit Tracks (st)](https://github.com/zeldaret/st) | DS | 2.6 | 98 | 2026-12-23 |  |  |
+| [The Legend of Zelda: Spirit Tracks (st)](https://github.com/zeldaret/st) | DS | 2.6 | 100 | 2026-12-23 |  |  |
 | [The Sentinel (the-sentinel-source-code-bbc-micro (Mark Moxon))](https://github.com/markmoxon/the-sentinel-source-code-bbc-micro) | BBC Micro/Acorn | 2.6 | 63 | 2026-12-22 |  |  |
-| [Tokyo Bus Guide](https://github.com/lhsazevedo/tbg-decomp) | Dreamcast | 2.6 | 41 | 2026-12-03 |  |  |
+| [Tokyo Bus Guide](https://github.com/lhsazevedo/tbg-decomp) | Dreamcast | 2.6 | 42 | 2026-12-03 |  |  |
 | [Tomba!](https://github.com/hansbonini/psx_tomba) | PS1 | 2.6 | 30 | 2026-11-23 |  |  |
-| [Total Annihilation (TA: Byte Tactics)](https://github.com/HectorBailey/byte-tactics) | PC | 2.6 | 61 | 2026-12-17 |  |  |
+| [Total Annihilation (TA: Byte Tactics)](https://github.com/HectorBailey/byte-tactics) | PC | 2.6 | 61 | 2026-12-23 |  |  |
 | [Touhou 08: Imperishable Night](https://github.com/GensokyoClub/th08) | PC | 2.6 | 40 | 2026-11-24 |  |  |
 | [Touhou 7: Perfect Cherry Blossom (th07)](https://github.com/some100/th07) | PC | 2.6 | 67 | 2026-12-03 |  |  |
 | [Ty the Tasmanian Tiger](https://github.com/1superchip/ty-decomp) | GameCube | 2.6 | 37 | 2026-12-21 |  |  |
 | [Ultima Online (OUO)](https://github.com/draxinar/ouo) | PC | 2.6 | 178 | 2026-12-22 |  |  |
-| [Vagrant Story (rood-boi)](https://github.com/noprompt/rood-boi) | PS1 | 2.6 | 50 | 2026-12-23 |  |  |
+| [Vagrant Story (rood-boi)](https://github.com/noprompt/rood-boi) | PS1 | 2.6 | 50 | 2026-12-24 |  |  |
 | [Vampire: The Masquerade – Bloodlines (vampire-decomp)](https://github.com/otonomy/vampire-decomp) | PC | 2.6 | 46 | 2026-12-10 |  |  |
 | [Virtual Pro Wrestling 2: Ōdō Keishō](https://github.com/AKI-Club/vpw2) | N64 | 2.6 | 31 | 2026-11-18 |  |  |
 | [Wave Race 64](https://github.com/LLONSIT/Wave-Race-64) | N64 | 2.6 | 113 | 2026-12-01 |  |  |
 | [XD: Gale of Darkness](https://github.com/TeamOrre/xd-decomp) | GameCube | 2.6 | 51 | 2026-11-24 |  |  |
 | [Xenosaga Episode I: Der Wille zur Macht (xsg-i-decomp)](https://github.com/OpokXeno/xsg-i-decomp) | PS2 | 2.6 | 65 | 2026-11-25 |  |  |
-| [Xenosaga Episode II: Jenseits von Gut und Böse (xsg-ii-decomp)](https://github.com/OpokXeno/xsg-ii-decomp) | PS2 | 2.6 | 40 | 2026-11-25 |  |  |
+| [Xenosaga Episode II: Jenseits von Gut und Böse (xsg-ii-decomp)](https://github.com/OpokXeno/xsg-ii-decomp) | PS2 | 2.6 | 39 | 2026-11-25 |  |  |
 | [Duke Nukem (Techbot)](https://github.com/PaulloDEC/techbot) ⚠️ | DOS | 2.5 | 16 | 2026-12-22 |  | [release](https://github.com/PaulloDEC/techbot/releases/tag/v1.0.2) |
 | [Evo's Space Adventures](https://github.com/mkst/esa) | PS1 | 2.5 | 14 | 2026-05-10 |  | [release](https://github.com/mkst/esa/releases/tag/psyq-binaries) |
 | [Fallout Tactics: Brotherhood of Steel (FTSE)](https://github.com/melindil/FTSE) | PC | 2.5 | 20 | 2026-03-27 |  | [release](https://github.com/melindil/FTSE/releases/tag/0.60a) |
@@ -3497,28 +3499,29 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [A2 Racer II](https://github.com/NL-Retro-Decomps/a2racer2-re) | PC | 2.4 | 12 | 2026-12-16 |  |  |
 | [AeroGauge](https://github.com/LLONSIT/AeroGauge) | N64 | 2.4 | 33 | 2026-01-23 |  |  |
 | [Alice in Wonderland](https://github.com/Alice-2010/Decomp) | Wii | 2.4 | 13 | 2026-10-22 |  |  |
-| [Animal Crossing: New Leaf - Welcome amiibo (acnl-decomp)](https://github.com/RedShyGuy/acnl-decomp) | 3DS | 2.4 | 23 | 2026-12-21 |  |  |
+| [Animal Crossing: New Leaf - Welcome amiibo (acnl-decomp)](https://github.com/RedShyGuy/acnl-decomp) | 3DS | 2.4 | 23 | 2026-12-23 |  |  |
 | [Animal Crossing: Wild World (acww-decomp)](https://github.com/banatic/acww-decomp) | DS | 2.4 | 15 | 2026-11-11 |  |  |
-| [Ape Escape 3 (ae3-decomp)](https://github.com/Open-Ape/ae3-decomp) | PS2 | 2.4 | 12 | 2026-12-23 |  |  |
+| [Ape Escape 3 (ae3-decomp)](https://github.com/Open-Ape/ae3-decomp) | PS2 | 2.4 | 15 | 2026-12-23 |  |  |
 | [Armored Core (Armored-Core-Decomp)](https://github.com/Wyrelade/Armored-Core-Decomp) | PS1 | 2.4 | 13 | 2026-12-01 |  |  |
 | [Azure Dreams](https://github.com/forestbelton/azure) | PS1 | 2.4 | 10 | 2026-12-11 |  |  |
 | [Beetle Adventure Racing!](https://github.com/synamaxmusic/bar-decomp) | N64 | 2.4 | 20 | 2026-12-23 |  |  |
 | [Beyblade VForce: Ultimate Blader Jam](https://github.com/marijnvdwerf/gba-beyblade-vforce) | GBA | 2.4 | 9 | 2026-09-24 |  |  |
-| [Black and White](https://github.com/openblack/bw1-decomp) ⚠️ | PC | 2.4 | 146 | 2026-12-23 |  |  |
+| [Black and White](https://github.com/openblack/bw1-decomp) ⚠️ | PC | 2.4 | 147 | 2026-12-24 |  |  |
 | [Blast Corps](https://github.com/SlaveOfIDO/blastcorps) | N64 | 2.4 | 23 | 2026-10-22 |  |  |
 | [Body Harvest](https://github.com/jaytheham/body-harvest-decompilation) ⚠️ | N64 | 2.4 | 49 | 2026-12-22 |  |  |
 | [Bomberman](https://github.com/emu-russia/bomberman-nes) | NES | 2.4 | 33 | 2026-08-29 |  |  |
 | [Bomberman 64](https://github.com/Bomberhackers/bm64) | N64 | 2.4 | 36 | 2026-03-08 |  |  |
 | [Bomberman Hero](https://github.com/Bomberhackers/bmhero) | N64 | 2.4 | 65 | 2026-04-24 |  |  |
 | [Bomberman Land Touch 2](https://github.com/gamemasterplc/bltouch2) | DS | 2.4 | 7 | 2026-12-11 |  |  |
+| [Breath of Fire III](https://github.com/raulcorreia7/bof3-decomp) | PS1 | 2.4 | 11 | 2026-12-24 |  |  |
 | [Burnout Paradise (b5-decomp)](https://github.com/BurnoutDecomp/b5-decomp) ⚠️ | PC | 2.4 | 31 | 2026-12-03 |  | [reddit](https://www.reddit.com/r/recomps/comments/1wl9zis/ "u/Wise-Difficulty8221 · 86 upvotes · 43 comments") |
 | [Carmageddon (dethrace-ported-to-web)](https://github.com/Carter54git/dethrace-ported-to-web) | DOS | 2.4 | 40 | 2026-07-05 |  |  |
 | [Castlevania: Aria of Sorrow](https://github.com/testyourmine/cvaos) | GBA | 2.4 | 34 | 2026-08-02 |  |  |
-| [Castlevania: Rondo of Blood (Rondo of Blood bit-exact decompilation)](https://github.com/jeff-strutb/rondoofblood) | Other | 2.4 | 15 | 2026-12-15 |  |  |
+| [Castlevania: Rondo of Blood (Rondo of Blood bit-exact decompilation)](https://github.com/jeff-strutb/rondoofblood) | Other | 2.4 | 16 | 2026-12-15 |  |  |
 | [Chameleon Twist](https://github.com/chameleonTwistRet/chameleonTwistv1.0-JP) | N64 | 2.4 | 13 | 2026-09-26 |  |  |
 | [Chrono Trigger (ChronoRET)](https://github.com/ThisIsAkill/ChronoRET) | SNES | 2.4 | 14 | 2026-11-27 |  |  |
 | [Chulip](https://github.com/aaaaaaaaaaway/chulip-decomp) | PS2 | 2.4 | 3 | 2026-09-29 |  |  |
-| [Conker's Bad Fur Day (64CBFD)](https://github.com/gipson-dev/64CBFD) | N64 | 2.4 | 14 | 2026-12-23 |  |  |
+| [Conker's Bad Fur Day (64CBFD)](https://github.com/gipson-dev/64CBFD) | N64 | 2.4 | 14 | 2026-12-24 |  |  |
 | [Costume Quest](https://github.com/Costume-Quest-Modding/CostumeQuest-Decomp) |  | 2.4 | 3 | 2026-10-19 |  |  |
 | [Crackdown 2 (Crackdown 2 decompilation)](https://github.com/matty45/Crackdown2-Decomp) | Xbox 360 | 2.4 | 13 | 2026-12-14 |  |  |
 | [Crash Bandicoot: The Wrath of Cortex (PS2)](https://github.com/denzi-gh/crashwoc-decomp-ps2) | PS2 | 2.4 | 29 | 2026-11-03 |  |  |
@@ -3532,7 +3535,7 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Diamond Rush](https://github.com/palaceswitcher/Diamond-Rush-Decomp) | Mobile | 2.4 | 18 | 2026-11-16 |  |  |
 | [Digimon World 2](https://github.com/Wyrelade/Digimon-World-2-Decomp) | PS1 | 2.4 | 16 | 2026-10-08 |  |  |
 | [Digimon World 3](https://github.com/markisha64/ddw3) | PS1 | 2.4 | 48 | 2026-04-06 |  |  |
-| [Digimon World 3 (Digimon World 3 decompilation)](https://github.com/ReGame-Labs/dw3_decomp) | PS1 | 2.4 | 23 | 2026-10-16 |  |  |
+| [Digimon World 3 (Digimon World 3 decompilation)](https://github.com/ReGame-Labs/dw3_decomp) | PS1 | 2.4 | 25 | 2026-10-16 |  |  |
 | [Digimon World 4](https://github.com/ivanno4317/dw4-gc) | GameCube | 2.4 | 12 | 2026-11-12 |  |  |
 | [Digimon: Digital Card Battle](https://github.com/ReGame-Labs/dcb_decomp) | PS1 | 2.4 | 10 | 2026-10-11 |  |  |
 | [Disney Piglet's Big Game](https://github.com/tgsm/pbg) | GameCube | 2.4 | 19 | 2026-12-18 |  |  |
@@ -3542,40 +3545,38 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Dr. Mario 64](https://github.com/AngheloAlf/drmario64) | N64 | 2.4 | 82 | 2026-08-13 |  |  |
 | [Dragon Age: Origins (DAODecomp)](https://github.com/Whocares66-Dev/DAODecomp) | PC | 2.4 | 25 | 2026-12-19 |  |  |
 | [Dragon Quest IV](https://github.com/GoldieLeGenie/DQIV-DECOMP) | DS | 2.4 | 19 | 2026-10-18 |  |  |
-| [DX-Ball (dx-ball (REA showcase))](https://github.com/N0zoM1z0/dx-ball) ⚠️ | PC | 2.4 | 124 | 2026-11-25 |  |  |
+| [DX-Ball (dx-ball (REA showcase))](https://github.com/N0zoM1z0/dx-ball) ⚠️ | PC | 2.4 | 125 | 2026-11-25 |  |  |
 | [Eternal Darkness: Sanity's Requiem](https://github.com/PattyTrish/unending-occlusion) | GameCube | 2.4 | 11 | 2026-10-16 |  |  |
 | [Eternal Darkness: Sanity's Requiem (Eternal-Darkness---Decompile)](https://github.com/psdwizzard/Eternal-Darkness---Decompile) | GameCube | 2.4 | 26 | 2026-11-04 |  |  |
-| [Excite Truck](https://github.com/orangedude27/excite-truck) | Wii | 2.4 | 6 | 2026-12-23 |  |  |
+| [Excite Truck](https://github.com/orangedude27/excite-truck) | Wii | 2.4 | 6 | 2026-12-24 |  |  |
 | [F-Zero X](https://github.com/inspectredc/fzerox) | N64 | 2.4 | 110 | 2026-09-17 |  |  |
 | [F-Zero X Expansion Kit](https://github.com/inspectredc/fzerox-expansion-kit) | N64 | 2.4 | 31 | 2026-01-06 |  |  |
 | [Fable: The Lost Chapters (FableDecomp)](https://github.com/BuffJesus/FableDecomp) | PC | 2.4 | 26 | 2026-10-24 |  |  |
-| [Fallout 3 (f3_decomp_exe)](https://github.com/momusdigital/f3_decomp_exe) | PC | 2.4 | 15 | 2026-11-20 |  |  |
+| [Fallout 3 (f3_decomp_exe)](https://github.com/momusdigital/f3_decomp_exe) | PC | 2.4 | 16 | 2026-11-20 |  |  |
 | [Fallout: New Vegas (fnv_decomp_exe)](https://github.com/momusdigital/fnv_decomp_exe) | PC | 2.4 | 21 | 2026-11-14 |  |  |
-| [Fate/Extra CCC (ccc-decomp)](https://github.com/KurigohantoKamehameha/ccc-decomp) | PSP | 2.4 | 13 | 2026-12-23 |  |  |
-| [Final Fantasy Crystal Chronicles](https://github.com/zcanann/FFCC-Decomp) ⚠️ | GameCube | 2.4 | 55 | 2026-11-26 |  |  |
+| [Fate/Extra CCC (ccc-decomp)](https://github.com/KurigohantoKamehameha/ccc-decomp) | PSP | 2.4 | 13 | 2026-12-24 |  |  |
+| [Final Fantasy Crystal Chronicles](https://github.com/zcanann/FFCC-Decomp) ⚠️ | GameCube | 2.4 | 56 | 2026-11-26 |  |  |
 | [Final Fantasy IX (ff9-decomp)](https://github.com/maurizi/ff9-decomp) | PS1 | 2.4 | 16 | 2026-12-09 |  |  |
 | [Final Fantasy VII (ff7-coaster)](https://github.com/ergonomy-joe/ff7-coaster) | PS1 | 2.4 | 13 | 2026-12-08 |  |  |
-| [Final Fantasy X (Final Fantasy X decompilation)](https://github.com/khasinski/final-fantasy-x-decomp) | PS2 | 2.4 | 12 | 2026-12-23 |  |  |
+| [Final Fantasy X (Final Fantasy X decompilation)](https://github.com/khasinski/final-fantasy-x-decomp) | PS2 | 2.4 | 12 | 2026-12-24 |  |  |
 | [Fire Emblem: Shadow Dragon](https://github.com/Eebit/fe11-us) | DS | 2.4 | 18 | 2026-12-15 |  |  |
 | [Fire Emblem: The Binding Blade](https://github.com/StanHash/fe6) | GBA | 2.4 | 49 | 2026-07-11 |  |  |
 | [Fire Emblem: The Blazing Blade](https://github.com/MokhaLeee/FireEmblem7J) ⚠️ | GBA | 2.4 | 40 | 2026-12-22 |  |  |
 | [Freelancer](https://github.com/HaydnTrigg/Freelancer) | PC | 2.4 | 11 | 2026-10-03 |  |  |
 | [FUEL](https://github.com/widberg/FUELDecompilation) | PC | 2.4 | 35 | 2026-03-14 |  |  |
-| [Gauntlet Dark Legacy](https://github.com/sabishii-bit/Gauntlet-Dark-Legacy-Decompilation) | Arcade | 2.4 | 29 | 2026-09-25 |  |  |
 | [Gauntlet Legends](https://github.com/Drahsid/gauntlet-legends) | Arcade | 2.4 | 33 | 2026-04-30 |  |  |
 | [Gran Turismo 3: A-Spec](https://github.com/Silentwarior112/gt3-decomp) | PS2 | 2.4 | 14 | 2026-12-12 |  |  |
 | [Gran Turismo 3: A-Spec (gt3-decomp)](https://github.com/gustavocanepa/gt3-decomp) | PS2 | 2.4 | 22 | 2026-11-16 |  |  |
 | [Grand Prix 4](https://github.com/leighrobertabbott/decomp-grandprix4) | PC | 2.4 | 12 | 2026-10-23 |  |  |
 | [Grand Theft Auto V (decompiled scripts)](https://github.com/calamity-inc/GTA-V-Decompiled-Scripts) | PC | 2.4 | 96 | 2026-07-14 |  |  |
-| [Grand Theft Auto: San Andreas (gtasa-windows-matching)](https://github.com/Almamu/gtasa-windows-matching) | PS2 | 2.4 | 25 | 2026-12-21 |  |  |
 | [Half-Life (half-life1_win32_722)](https://github.com/ScriptedSnark/half-life1_win32_722) | PC | 2.4 | 71 | 2026-08-02 |  |  |
-| [Halo 2 (Halo-2-Decompiled)](https://github.com/TheRunaway5/Halo-2-Decompiled) | Xbox | 2.4 | 14 | 2026-12-13 |  |  |
-| [Halo Reach](https://github.com/ChimpsAtSea/Reach) | Xbox 360 | 2.4 | 78 | 2026-07-31 |  |  |
+| [Halo 2 (Halo-2-Decompiled)](https://github.com/TheRunaway5/Halo-2-Decompiled) | Xbox | 2.4 | 14 | 2026-12-23 |  |  |
+| [Halo Reach](https://github.com/ChimpsAtSea/Reach) | Xbox 360 | 2.4 | 79 | 2026-07-31 |  |  |
 | [Halo: Combat Evolved Anniversary](https://github.com/surreptitiousresearch/halocea) | Xbox 360 | 2.4 | 35 | 2026-08-20 |  |  |
 | [Halo: Combat Evolved for PS Vita (halo-ce-vita)](https://github.com/BirchWoodGod/halo-ce-vita) | Xbox | 2.4 | 0 | 2026-11-03 |  |  |
 | [Harvest Moon: Friends Of Mineral Town](https://github.com/StanHash/fomt) | GBA | 2.4 | 55 | 2026-02-08 |  |  |
 | [HOVER!](https://github.com/Link4Electronics/FlyingDodgem) | PC | 2.4 | 5 | 2026-10-20 |  |  |
-| [Icewind Dale II (iwd2r (Icewind Dale 2 Resurrected))](https://github.com/thierbig/iwd2r) ⚠️ | PC | 2.4 | 62 | 2026-12-23 |  |  |
+| [Icewind Dale II (iwd2r (Icewind Dale 2 Resurrected))](https://github.com/thierbig/iwd2r) ⚠️ | PC | 2.4 | 65 | 2026-12-24 |  |  |
 | [Ico](https://github.com/RossyDoubleUnderscore/ICO-decomp) | PS2 | 2.4 | 35 | 2026-01-08 |  |  |
 | [Ikachan (Ikachan3)](https://github.com/hax0kartik/ikachan) | PC | 2.4 | 12 | 2026-10-24 |  |  |
 | [Inazuma Eleven 3 - Sekai e no Chousen: The Ogre!!](https://github.com/CacaBueno64/ie3ogres) | DS | 2.4 | 23 | 2026-12-15 |  |  |
@@ -3591,23 +3592,24 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Kuon (Mulberry)](https://github.com/weirdbeardgame/Mulberry) | PS2 | 2.4 | 4 | 2026-10-26 |  |  |
 | [Lands of Lore: The Throne of Chaos (lands-of-lore-1-re)](https://github.com/KForestland/lands-of-lore-1-re) | DOS | 2.4 | 14 | 2026-11-22 |  |  |
 | [Legends of Future Past (lofp)](https://github.com/metavert-io/lofp) ⚠️ | Other | 2.4 | 188 | 2026-10-17 |  |  |
-| [LEGO Star Wars: The Video Game (lsw1-decomp)](https://github.com/ellierocks767/lsw1-decomp) | GameCube | 2.4 | 17 | 2026-12-23 |  |  |
+| [LEGO Star Wars: The Video Game (lsw1-decomp)](https://github.com/ellierocks767/lsw1-decomp) | GameCube | 2.4 | 17 | 2026-12-24 |  |  |
 | [LEGOLAND](https://github.com/marijnvdwerf/legoland) | PC | 2.4 | 10 | 2026-09-26 |  |  |
 | [Little Fighter 2 (LF2-decomp)](https://github.com/0xd34db8/LF2-decomp) | PC | 2.4 | 21 | 2026-12-22 |  |  |
-| [Lode Runner (lode_runner_reveng (literate programming))](https://github.com/XekriRedmane/lode_runner_reveng) | Apple II | 2.4 | 98 | 2026-07-09 |  |  |
+| [Lode Runner (lode_runner_reveng (literate programming))](https://github.com/XekriRedmane/lode_runner_reveng) | Apple II | 2.4 | 99 | 2026-07-09 |  |  |
 | [LSD: Dream Emulator](https://github.com/brian-oblivion/lsddecomp) | PS1 | 2.4 | 19 | 2026-10-17 |  |  |
 | [Magic: The Gathering (shandalar-decomp)](https://github.com/rlerrr/shandalar-decomp) | PC | 2.4 | 10 | 2026-10-04 |  |  |
 | [Manhunt 2 (Manhunt 2 PC Decompilation)](https://github.com/MaryNCRT/MANHUNT-2-DECOMPILED) | PC | 2.4 | 11 | 2026-12-05 |  |  |
 | [Mario & Luigi - Partners in Time](https://github.com/Rainchus/PartnersInTime-Decomp) | DS | 2.4 | 18 | 2026-09-29 |  |  |
+| [Mario & Luigi: Bowser's Inside Story (bowsers-inside-story-decomp)](https://github.com/istornz/bowsers-inside-story-decomp) | DS | 2.4 | 10 | 2026-10-26 |  |  |
 | [Mario Kart 64 (mk64-dc)](https://github.com/jnmartin84/mk64-dc) | N64 | 2.4 | 76 | 2026-08-24 |  |  |
 | [Mario Party 1](https://github.com/mariopartyrd/marioparty) | N64 | 2.4 | 83 | 2026-06-28 |  |  |
 | [Mario Party 2](https://github.com/mariopartyrd/marioparty2) | N64 | 2.4 | 56 | 2026-04-26 |  |  |
 | [Mario Party 6](https://github.com/mariopartyrd/marioparty6) | GameCube | 2.4 | 28 | 2026-10-14 |  |  |
 | [Mario Party 6](https://github.com/iirg4x/marioparty6) | GameCube | 2.4 | 10 | 2026-11-30 |  |  |
 | [Mario Party 7](https://github.com/mariopartyrd/marioparty7) | GameCube | 2.4 | 34 | 2026-06-03 |  |  |
-| [Mario Party DS](https://github.com/mariopartyrd/mariopartyDS) | DS | 2.4 | 27 | 2026-12-22 |  |  |
+| [Mario Party DS](https://github.com/mariopartyrd/mariopartyDS) | DS | 2.4 | 27 | 2026-12-23 |  |  |
 | [Medal of Honor: Frontline (moh-frontline-decomp)](https://github.com/kyleckroeger/moh-frontline-decomp) | PS2 | 2.4 | 10 | 2026-12-21 |  |  |
-| [Medal of Honor: Rising Sun (moh-rising-sun)](https://github.com/lifewillbeokay/moh-rising-sun) | GameCube | 2.4 | 12 | 2026-12-23 |  |  |
+| [Medal of Honor: Rising Sun (moh-rising-sun)](https://github.com/lifewillbeokay/moh-rising-sun) | GameCube | 2.4 | 12 | 2026-12-24 |  |  |
 | [MediEvil](https://github.com/MediEvilDecompilation/medievil-decomp) | PS1 | 2.4 | 75 | 2026-02-23 |  |  |
 | [Mega Man Legends (Mega Man Legends Decompilation)](https://github.com/rickdgray/MegaManLegendsDecomp) | PS1 | 2.4 | 27 | 2026-12-15 |  |  |
 | [Mega Man X4 (Mega Man X4 N64)](https://github.com/FLLOKO/Mega-Man-X4-N64) | PS1 | 2.4 | 13 | 2026-12-03 |  |  |
@@ -3640,40 +3642,40 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Pro Evolution Soccer 6 (pes6decomp)](https://github.com/Subarasheese/pes6decomp) | PS2 | 2.4 | 25 | 2026-12-04 |  |  |
 | [Project I.G.I.: I'm Going In](https://github.com/neonixmoddingteam/IGI-RE) | PC | 2.4 | 28 | 2026-10-26 |  |  |
 | [Prototype (prototype-decomp)](https://github.com/pablopenna/prototype-decomp) | PC | 2.4 | 14 | 2026-10-18 |  |  |
-| [Psychonauts (psychonauts-decomp)](https://github.com/DrDecki/psychonauts-decomp) | PC | 2.4 | 27 | 2026-11-17 |  | [reddit](https://www.reddit.com/r/decomps/comments/1x2ronl/ "u/RelativeCycle5287 · 79 upvotes · 33 comments") |
-| [Rage Racer](https://github.com/khasinski/rage-racer-decomp) | PS1 | 2.4 | 4 | 2026-10-25 |  |  |
-| [Ratatouille (January 2006 prototype)](https://github.com/seilc/rat) | GameCube | 2.4 | 17 | 2026-12-21 |  |  |
-| [Ratchet & Clank: Size Matters (rac5-sm-decomp)](https://github.com/OpenRAC/rac5-sm-decomp) | PSP | 2.4 | 13 | 2026-12-23 |  |  |
+| [Psychonauts (psychonauts-decomp)](https://github.com/DrDecki/psychonauts-decomp) | PC | 2.4 | 27 | 2026-12-24 |  | [reddit](https://www.reddit.com/r/decomps/comments/1x2ronl/ "u/RelativeCycle5287 · 79 upvotes · 33 comments") |
+| [Rage Racer](https://github.com/khasinski/rage-racer-decomp) | PS1 | 2.4 | 4 | 2026-12-23 |  |  |
+| [Ratatouille (January 2006 prototype)](https://github.com/seilc/rat) | GameCube | 2.4 | 17 | 2026-12-24 |  |  |
+| [Ratchet & Clank: Size Matters (rac5-sm-decomp)](https://github.com/OpenRAC/rac5-sm-decomp) | PSP | 2.4 | 13 | 2026-12-24 |  |  |
 | [Ratchet & Clank: Up Your Arsenal (rac3-decomp)](https://github.com/OpenRAC/rac3-decomp) | PS2 | 2.4 | 28 | 2026-12-23 |  |  |
-| [Rayman 2: The Great Escape (rayman2-pc-decomp)](https://github.com/Torisutan/rayman2-pc-decomp) | PC | 2.4 | 13 | 2026-12-23 |  |  |
+| [Rayman 2: The Great Escape (rayman2-pc-decomp)](https://github.com/Torisutan/rayman2-pc-decomp) | PC | 2.4 | 13 | 2026-12-24 |  |  |
 | [Resident Evil Outbreak File #2 (REOF2)](https://github.com/caprado/REOF2) | PS2 | 2.4 | 37 | 2026-05-26 |  |  |
-| [Rockstar Games Presents Table Tennis (tt-decomp)](https://github.com/OZORDI/tt-decomp) | Xbox 360 | 2.4 | 14 | 2026-12-23 |  |  |
+| [Rockstar Games Presents Table Tennis (tt-decomp)](https://github.com/OZORDI/tt-decomp) | Xbox 360 | 2.4 | 14 | 2026-12-24 |  |  |
 | [Rogue Galaxy](https://github.com/Dorgengoa/RGDecomp) | PS2 | 2.4 | 14 | 2026-10-15 |  |  |
 | [Rugrats: Scavenger Hunt](https://github.com/TheGh0stShip/Rugrats-Scavenger-Hunt) | N64 | 2.4 | 10 | 2026-10-26 |  |  |
-| [San Andreas Multiplayer 0.3.7](https://github.com/Dryxio/samp-source) | PC | 2.4 | 54 | 2026-09-06 |  |  |
+| [San Andreas Multiplayer 0.3.7](https://github.com/Dryxio/samp-source) | PC | 2.4 | 55 | 2026-09-06 |  |  |
 | [Shadow of the Colossus](https://github.com/Fantaskink/SOTC) | PS2 | 2.4 | 165 | 2026-02-15 |  |  |
-| [Shadow of the Colossus (sotc-decomp)](https://github.com/TheRealestNwah/sotc-decomp) ⚠️ | PS2 | 2.4 | 69 | 2026-12-23 |  |  |
+| [Shadow of the Colossus (sotc-decomp)](https://github.com/TheRealestNwah/sotc-decomp) ⚠️ | PS2 | 2.4 | 69 | 2026-12-24 |  |  |
 | [Shaun Palmer's Pro Snowboarder](https://github.com/Daniel-McCarthy/SPPS) | PS2 | 2.4 | 9 | 2026-10-12 |  |  |
 | [Shin Megami Tensei III: Nocturne](https://github.com/Megami-Decomps/smt3-decomp) | PS2 | 2.4 | 11 | 2026-12-16 |  |  |
 | [Shin Megami Tensei: Persona 3 FES (p3fes-decomp)](https://github.com/Megami-Decomps/p3fes-decomp) | PS2 | 2.4 | 14 | 2026-12-16 |  |  |
 | [Shin Megami Tensei: Persona 3 FES (Persona3-FES-Decompilation)](https://github.com/snaku/Persona3-FES-Decompilation) | PS2 | 2.4 | 79 | 2026-09-04 |  |  |
 | [Sierra SCI games (decompiled scripts)](https://github.com/sluicebox/sci-scripts) | PC | 2.4 | 160 | 2026-06-30 |  |  |
-| [Silent Hill 2 (mirror of alessa (SH2 engine))](https://github.com/dreamingmoths/mirror-of-alessa) | PS2 | 2.4 | 17 | 2026-12-23 |  |  |
+| [Silent Hill 2 (mirror of alessa (SH2 engine))](https://github.com/dreamingmoths/mirror-of-alessa) | PS2 | 2.4 | 17 | 2026-12-24 |  |  |
 | [Silent Storm (Silent Storm source reconstruction)](https://github.com/met-nikita/Silent-Storm-Reconstruction) | PC | 2.4 | 17 | 2026-12-16 |  |  |
 | [Sonic Adventure 2: Battle](https://github.com/roeming/SA2B) | GameCube | 2.4 | 19 | 2026-10-07 |  |  |
 | [Sonic CD (RSDKv3-Script-Decompilation)](https://github.com/RSDKModding/RSDKv3-Script-Decompilation) | PC | 2.4 | 142 | 2026-08-13 |  |  |
 | [Sonic Dream Team (Project Lucid)](https://github.com/dev-camo/project-lucid) | Mobile | 2.4 | 28 | 2026-10-29 |  |  |
 | [Sonic Rush (Sonic Rush Decomp)](https://github.com/Wangblows2000/Sonic-Rush-Decomp) | DS | 2.4 | 27 | 2026-11-23 |  |  |
 | [Sonic the Hedgehog (2006)](https://github.com/rjkiv/sonic06) | Xbox 360 | 2.4 | 16 | 2026-10-31 |  |  |
-| [Space Rangers (SpaceRangers1_decomp)](https://github.com/pakompom/SpaceRangers1_decomp) | PC | 2.4 | 21 | 2026-12-11 |  |  |
+| [Space Rangers (SpaceRangers1_decomp)](https://github.com/pakompom/SpaceRangers1_decomp) | PC | 2.4 | 22 | 2026-12-11 |  |  |
 | [Splashdown](https://github.com/CoastRedWood/splashdown) | PS2 | 2.4 | 15 | 2026-11-03 |  |  |
 | [Spyro 2: Ripto's Rage!](https://github.com/TheMobyCollective/spyro-2) | PS1 | 2.4 | 14 | 2026-12-18 |  |  |
-| [Spyro the Dragon (open-spyro)](https://github.com/theMagicalKarp/open-spyro) | PS1 | 2.4 | 14 | 2026-12-10 |  |  |
+| [Spyro the Dragon (open-spyro)](https://github.com/theMagicalKarp/open-spyro) | PS1 | 2.4 | 14 | 2026-12-23 |  |  |
 | [SSX](https://github.com/ssxdecomp/ssx) | PS2 | 2.4 | 25 | 2026-10-06 |  |  |
 | [SSX Tricky](https://github.com/ssxdecomp/ssxtricky) | PS2 | 2.4 | 13 | 2026-10-27 |  |  |
 | [Star Fox 64 (sf64-dc)](https://github.com/jnmartin84/sf64-dc) | N64 | 2.4 | 53 | 2026-08-24 |  |  |
 | [Star Fox Adventures (Debug)](https://github.com/RenaKunisaki/sfadebug) | GameCube | 2.4 | 27 | 2026-11-23 |  |  |
-| [Star Fox Adventures (Retail)](https://github.com/zcanann/SFA-Decomp) ⚠️ | GameCube | 2.4 | 89 | 2026-12-19 |  |  |
+| [Star Fox Adventures (Retail)](https://github.com/zcanann/SFA-Decomp) ⚠️ | GameCube | 2.4 | 90 | 2026-12-19 |  |  |
 | [Star Wars: Battlefront II (2005) (swbf2decomp (Gametoast))](https://github.com/Gametoast/swbf2decomp) | PC | 2.4 | 28 | 2026-11-08 |  |  |
 | [Star Wars: Battlefront II (2005) (swbf2decomp)](https://github.com/OpenSWBF2/swbf2decomp) | PC | 2.4 | 17 | 2026-10-28 |  |  |
 | [Star Wars: Rogue Squadron](https://github.com/Tmcg2/rogue_squadron64) | N64 | 2.4 | 25 | 2026-11-29 |  |  |
@@ -3683,8 +3685,8 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Super Mario Galaxy (MacioGalaxy)](https://github.com/classicrob/MacioGalaxy) | Wii | 2.4 | 12 | 2026-10-23 |  |  |
 | [Super Mario Strikers](https://github.com/yannicksuter/smstrikers-decomp) | GameCube | 2.4 | 111 | 2026-09-17 |  |  |
 | [Syphon Filter: The Omega Strain (syphon-filter-omega-strain-decomp)](https://github.com/zm2283145/syphon-filter-omega-strain-decomp) | PS2 | 2.4 | 10 | 2026-12-22 |  |  |
-| [The Elder Scrolls V: Skyrim Special Edition (Skyrim SE Decompilation)](https://github.com/Mudcrab-Team/skyrim_decomp) ⚠️ | PC | 2.4 | 97 | 2026-12-23 |  |  |
-| [The Last Guardian (tlg)](https://github.com/nathanialf/tlg) | PS4 | 2.4 | 11 | 2026-12-23 |  |  |
+| [The Elder Scrolls V: Skyrim Special Edition (Skyrim SE Decompilation)](https://github.com/Mudcrab-Team/skyrim_decomp) ⚠️ | PC | 2.4 | 103 | 2026-12-24 |  |  |
+| [The Last Guardian (tlg)](https://github.com/nathanialf/tlg) | PS4 | 2.4 | 11 | 2026-12-24 |  |  |
 | [The Legend of Zelda: A Link Between Worlds (albw-decomp-ai)](https://github.com/7akeem0/albw-decomp-ai) ⚠️ | 3DS | 2.4 | 37 | 2026-12-12 |  |  |
 | [The Legend of Zelda: Four Swords Adventures (fsa-decomp)](https://github.com/sh1ftmaker/fsa) | GameCube | 2.4 | 21 | 2026-12-12 |  |  |
 | [The Legend of Zelda: Ocarina of Time (oot-dc)](https://github.com/jnmartin84/oot-dc) | N64 | 2.4 | 35 | 2026-09-11 |  |  |
@@ -3694,7 +3696,7 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [The SpongeBob SquarePants Movie](https://github.com/bfbbdecomp/tssm) | GameCube | 2.4 | 26 | 2026-10-26 |  |  |
 | [The World Ends with You](https://github.com/Yotona/twewy) ⚠️ | DS | 2.4 | 39 | 2026-12-18 |  |  |
 | [Tiger Woods PGA Tour 2004](https://github.com/mitsevox/tw2004) | GameCube | 2.4 | 20 | 2026-10-28 |  |  |
-| [Tony Hawk's Pro Skater 2 Demo](https://github.com/emoluvjd2/thps2-demo-decomp) | PS1 | 2.4 | 7 | 2026-12-19 |  |  |
+| [Tony Hawk's Pro Skater 2 Demo](https://github.com/emoluvjd2/thps2-demo-decomp) | PS1 | 2.4 | 7 | 2026-12-24 |  |  |
 | [Tourist Trophy (tt-decomp)](https://github.com/gustavocanepa/tt-decomp) | PS2 | 2.4 | 11 | 2026-10-14 |  |  |
 | [Toy Story 2](https://github.com/woodys-workshop/toy2-pc-decomp) | PS1 | 2.4 | 8 | 2026-12-13 |  |  |
 | [Turok 2: Seeds of Evil (turok2-decomp (mgrz18))](https://github.com/mgrz18/turok2-decomp) | N64 | 2.4 | 19 | 2026-11-25 |  |  |
@@ -3706,9 +3708,9 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Wii Play (Rhae)](https://github.com/akiramusic000/Rhae) | Wii | 2.4 | 19 | 2026-10-03 |  |  |
 | [Wild 9](https://github.com/plinkr/Wild9-Decompilation) | PS1 | 2.4 | 8 | 2026-12-20 |  |  |
 | [Xenoblade](https://github.com/xbret/xenoblade) | Wii | 2.4 | 156 | 2026-06-28 |  |  |
-| [Xenoblade Chronicles 2](https://github.com/KevinBonnoron/xc2-decomp) | Switch | 2.4 | 15 | 2026-12-23 |  |  |
+| [Xenoblade Chronicles 2](https://github.com/KevinBonnoron/xc2-decomp) | Switch | 2.4 | 15 | 2026-12-24 |  |  |
 | [Xenogears (non-matching)](https://github.com/yaz0r/Noah) | PS1 | 2.4 | 84 | 2026-04-22 |  |  |
-| [Xenosaga Episode III: Also sprach Zarathustra (xsg-iii-decomp)](https://github.com/OpokXeno/xsg-iii-decomp) | PS2 | 2.4 | 21 | 2026-12-07 |  |  |
+| [Xenosaga Episode III: Also sprach Zarathustra (xsg-iii-decomp)](https://github.com/OpokXeno/xsg-iii-decomp) | PS2 | 2.4 | 20 | 2026-12-07 |  |  |
 | [Yakuza](https://github.com/Hamzaxx370/Ogre-Decomp) | PS2 | 2.4 | 33 | 2026-07-15 |  |  |
 | [Yoshi's Story](https://github.com/decompals/yoshis-story) | N64 | 2.4 | 84 | 2026-04-19 |  |  |
 | [Yu-Gi-Oh! Forbidden Memories (memories-decomp)](https://github.com/krystalgamer/memories-decomp) | PS1 | 2.4 | 17 | 2026-11-21 |  |  |
@@ -3731,11 +3733,11 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Buckshot Roulette](https://github.com/uncreativeCultist/buckshot-decomp-public) | PC | 2.2 | 52 | 2025-05-12 |  |  |
 | [Call of Duty 2: Big Red One (Call of Duty 2: Big Red One - decompilation)](https://github.com/SmokeDoggy044/CoD2-BRO-Decomp) ⚠️ | Xbox | 2.2 | 14 | 2026-11-16 |  |  |
 | [Castlevania 64](https://github.com/k64ret/cv64) | N64 | 2.2 | 69 | 2025-09-08 |  |  |
-| [Castlevania: Aria of Sorrow (cvaos-decomp)](https://github.com/LoadsOfBytes/cvaos-decomp) ⚠️ | GBA | 2.2 | 12 | 2026-12-23 |  |  |
+| [Castlevania: Aria of Sorrow (cvaos-decomp)](https://github.com/LoadsOfBytes/cvaos-decomp) ⚠️ | GBA | 2.2 | 12 | 2026-12-24 |  |  |
 | [Castlevania: Order of Ecclesia](https://github.com/LagoLunatic/ooe) | DS | 2.2 | 37 | 2025-05-04 |  |  |
 | [Chameleon Twist 2](https://github.com/chameleonTwistRet/chameleonTwist2v1.0-JP) | N64 | 2.2 | 7 | 2026-09-13 |  |  |
 | [Chibi-Robo!](https://github.com/eavpsp/cbr_decomp) | GameCube | 2.2 | 5 | 2026-08-12 |  |  |
-| [Civilization V (civ5-decomp)](https://github.com/JahsiasWhite/civ5-decomp) ⚠️ | PC | 2.2 | 14 | 2026-12-23 |  |  |
+| [Civilization V (civ5-decomp)](https://github.com/JahsiasWhite/civ5-decomp) ⚠️ | PC | 2.2 | 14 | 2026-12-24 |  |  |
 | [Crash Bandicoot: The Wrath of Cortex (crashwoc-decomp-gc)](https://github.com/denzi-gh/crashwoc-decomp-gc) ⚠️ | PS2 | 2.2 | 18 | 2026-10-27 |  |  |
 | [Deltarune](https://github.com/TeamBlossomDevs/DeltaruneDecomp_beta) | PC | 2.2 | 30 | 2025-10-17 |  |  |
 | [Deltarune](https://github.com/TeamBlossomDevs/DeltaruneDecomp) | PC | 2.2 | 25 | 2026-04-18 |  |  |
@@ -3745,7 +3747,7 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [F-Zero GX (rayanht)](https://github.com/rayanht/fzgx) | GameCube | 2.2 | 9 | 2026-09-16 |  |  |
 | [Final Doom (PSXFINALDOOM-RE)](https://github.com/Erick194/PSXFINALDOOM-RE) | DOS | 2.2 | 42 | 2025-05-30 |  |  |
 | [Final Fantasy VII (q-gears_reverse)](https://github.com/Akari1982/q-gears_reverse) | PS1 | 2.2 | 27 | 2026-07-24 |  |  |
-| [FlatOut 2](https://github.com/ZackWilde27/FlatOut-2-decomp) | PC | 2.2 | 50 | 2025-10-16 |  |  |
+| [FlatOut 2](https://github.com/ZackWilde27/FlatOut-2-decomp) | PC | 2.2 | 51 | 2025-10-16 |  |  |
 | [Ford Racing](https://github.com/dashr9230/Gt2) | PS2 | 2.2 | 3 | 2026-07-30 |  |  |
 | [Fortnite (Fortnite 2.5 (Win64) decompilation)](https://github.com/ApfelTeeSaft/FortniteGame) ⚠️ | PC | 2.2 | 12 | 2026-12-14 |  |  |
 | [Fortnite (OT6-Reconstruction)](https://github.com/ApfelTeeSaft/OT6-Reconstruction) | PC | 2.2 | 28 | 2026-01-08 |  |  |
@@ -3763,14 +3765,14 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Kirby Air Ride](https://github.com/doldecomp/kar) | GameCube | 2.2 | 93 | 2025-02-26 |  |  |
 | [Kirby's Return to Dream Land](https://github.com/AP-NJA/KRTDL-Decomp) | Wii | 2.2 | 14 | 2026-03-16 |  |  |
 | [Klonoa 2: Lunatea's Veil](https://github.com/entriphy/kl2_lv_decomp) | PS2 | 2.2 | 46 | 2025-03-07 |  |  |
-| [LEGO Batman: The Videogame](https://github.com/wasdhjklxyz/lb1) ⚠️ | PC | 2.2 | 13 | 2026-12-23 |  |  |
+| [LEGO Batman: The Videogame](https://github.com/wasdhjklxyz/lb1) ⚠️ | PC | 2.2 | 16 | 2026-12-24 |  |  |
 | [Lego Creator Knights Kingdom](https://github.com/DavidGrice/knightskingdom) | PC | 2.2 | 9 | 2026-07-05 |  |  |
 | [LEGO Rock Raiders](https://github.com/ProjectReversio/LegoRockRaiders) | PC | 2.2 | 18 | 2026-02-23 |  |  |
-| [LEGO Stunt Rally (OpenLSR)](https://github.com/OpenLSR/OpenLSR) | PC | 2.2 | 14 | 2026-05-10 |  |  |
+| [LEGO Stunt Rally (OpenLSR)](https://github.com/OpenLSR/OpenLSR) | PC | 2.2 | 15 | 2026-05-10 |  |  |
 | [Lemmings Paintball](https://github.com/vonhoff/lemball-decomp) ⚠️ | PC | 2.2 | 10 | 2026-10-20 |  |  |
 | [Magic: The Gathering (microprose-shandalar-source)](https://github.com/benprew/microprose-shandalar-source) | PC | 2.2 | 23 | 2026-09-01 |  |  |
 | [MapleStory (shroom95-decomp)](https://github.com/jon-zu/shroom95-decomp) | PC | 2.2 | 41 | 2025-07-11 |  |  |
-| [Mario & Luigi: Dream Team (MILLI4C)](https://github.com/Mario-and-Luigi-3Ds-R-D/MILLI4C) | 3DS | 2.2 | 15 | 2026-08-12 |  |  |
+| [Mario & Luigi: Dream Team (MILLI4C)](https://github.com/Mario-and-Luigi-3Ds-R-D/MILLI4C) | 3DS | 2.2 | 16 | 2026-08-12 |  |  |
 | [Mario Artist: Paint Studio](https://github.com/LuigiBlood/paintstudio_decomp) | N64 | 2.2 | 14 | 2026-06-27 |  |  |
 | [Mario Kart DS](https://github.com/XorTroll/mkds-re) | DS | 2.2 | 68 | 2025-01-24 |  |  |
 | [Mario Kart DS (mkds (RonyxDumb))](https://github.com/RonyxDumb/mkds) ⚠️ | DS | 2.2 | 19 | 2026-11-20 |  |  |
@@ -3797,7 +3799,7 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Robot Poncots (Robopon) Sun / Star](https://github.com/PikalaxALT/robopon) | Game Boy Color | 2.2 | 14 | 2026-03-01 |  |  |
 | [Rumble](https://github.com/KooShnoo/pokemon-rumble) | Wii | 2.2 | 15 | 2026-04-24 |  |  |
 | [Sheep Dog n' Wolf / Sheep Raider](https://github.com/lace22l/sheep-dog-n-wolf-decomp) | PS1 | 2.2 | 15 | 2026-05-21 |  |  |
-| [Sierra SCI games (archive)](https://github.com/EricOakford/SCI-Decompilation-Archive) | PC | 2.2 | 43 | 2025-02-17 |  |  |
+| [Sierra SCI games (archive)](https://github.com/EricOakford/SCI-Decompilation-Archive) | PC | 2.2 | 44 | 2025-02-17 |  |  |
 | [Sinistar](https://github.com/synamaxmusic/sinistar) | Arcade | 2.2 | 48 | 2025-11-16 |  |  |
 | [SkyRoads (SkyRoads-Codex)](https://github.com/ammaarreshi/SkyRoads-Codex) ⚠️ | DOS | 2.2 | 199 | 2026-03-08 |  |  |
 | [Sonic Battle](https://github.com/cypressru/SonicBattleDecomp) | GBA | 2.2 | 12 | 2026-09-16 |  |  |
@@ -3819,7 +3821,7 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Virtua Cop 2 (re-virtua-cop-2)](https://github.com/jevarg/re-virtua-cop-2) | Arcade | 2.2 | 17 | 2026-05-19 |  |  |
 | [Virtua Fighter 2 (vf2-decomp)](https://github.com/celsowm/vf2-decomp) ⚠️ | Arcade | 2.2 | 15 | 2026-12-12 |  |  |
 | [Wario Land 4](https://github.com/lilDavid/warioland4) | GBA | 2.2 | 13 | 2026-07-17 |  |  |
-| [WarioWare, Inc.: Mega Microgames!](https://github.com/ShaffySwitcher/wariowareinc) ⚠️ | GBA | 2.2 | 14 | 2026-10-30 |  |  |
+| [WarioWare, Inc.: Mega Microgames!](https://github.com/ShaffySwitcher/wariowareinc) ⚠️ | GBA | 2.2 | 15 | 2026-10-30 |  |  |
 | [Wonder Project J2: Josette of the Corlo Forest](https://github.com/LLONSIT-glitch/wonder) | N64 | 2.2 | 9 | 2026-09-03 |  |  |
 | [Yu-Gi-Oh! 5D's Tag Force 5 (ygo-tf-5-decomp)](https://github.com/angelof-exe/ygo-tf-5-decomp) | PSP | 2.2 | 15 | 2026-08-16 |  |  |
 | [Zone of the Enders 1](https://github.com/GirianSeed/zoe1) | PS2 | 2.2 | 10 | 2026-05-13 |  |  |
@@ -3851,7 +3853,7 @@ Source-code reconstructions (matching or functional) of the original game binary
 | [Five Nights At Freddy's](https://github.com/fr3dsp/FNaF-Decomp) | PC | 2.0 | 3 | 2025-10-28 |  |  |
 | [Five Nights At Freddy's 2](https://github.com/fr3dsp/FNaF-2-Decomp) | PC | 2.0 | 2 | 2025-10-28 |  |  |
 | [Flappy Bird](https://github.com/fr3dsp/FlappyBird-Decomp) | Mobile | 2.0 | 5 | 2025-10-28 |  |  |
-| [FlatOut: Ultimate Carnage](https://github.com/ZackWilde27/FlatOut-UC-Decomp) | PC | 2.0 | 16 | 2025-10-22 |  |  |
+| [FlatOut: Ultimate Carnage](https://github.com/ZackWilde27/FlatOut-UC-Decomp) | PC | 2.0 | 17 | 2025-10-22 |  |  |
 | [Fortune Street](https://github.com/FortuneStreetModding/boom-street-decomp) | Wii | 2.0 | 5 | 2025-09-17 |  |  |
 | [Freedom Fighters](https://github.com/andresj-sanchez/frfi-decomp) |  | 2.0 | 4 | 2025-11-12 |  |  |
 | [Green Beret (Paul Hughes ZXSpectrumGreenBeret)](https://github.com/Paulie68000/ZXSpectrumGreenBeret) | Arcade | 2.0 | 12 | 2025-01-03 |  |  |
@@ -3934,39 +3936,39 @@ Annotated assembly that rebuilds the original ROM, mostly 8/16-bit games.
 | [Pokemon Stadium 1](https://github.com/pret/pokestadium) | N64 | 3.4 | 220 | 2026-10-03 |  |  |
 | [Pokemon TCG 1](https://github.com/pret/poketcg) | Game Boy Color | 3.4 | 337 | 2026-10-30 |  |  |
 | [Pokemon Yellow](https://github.com/pret/pokeyellow) | Game Boy | 3.4 | 912 | 2026-11-01 |  |  |
-| [Sonic & Knuckles](https://github.com/sonicretro/skdisasm) | Genesis | 3.4 | 272 | 2026-12-22 |  |  |
-| [Sonic the Hedgehog (s1disasm)](https://github.com/sonicretro/s1disasm) | Genesis | 3.4 | 468 | 2026-12-04 |  | [release](https://github.com/sonicretro/s1disasm/releases/tag/v26.08) |
+| [Sonic & Knuckles](https://github.com/sonicretro/skdisasm) | Genesis | 3.4 | 272 | 2026-12-23 |  |  |
+| [Sonic the Hedgehog (s1disasm)](https://github.com/sonicretro/s1disasm) | Genesis | 3.4 | 469 | 2026-12-04 |  | [release](https://github.com/sonicretro/s1disasm/releases/tag/v26.08) |
 | [Sonic the Hedgehog 2 (s2disasm)](https://github.com/sonicretro/s2disasm) | Genesis | 3.4 | 325 | 2026-12-10 |  |  |
 | [The Legend of Zelda Links Awakening DX](https://github.com/zladx/LADX-Disassembly) | Game Boy Color | 3.4 | 923 | 2026-09-25 |  |  |
 | [The Legend of Zelda Oracle of Ages & Seasons](https://github.com/Stewmath/oracles-disasm) | Game Boy Color | 3.4 | 226 | 2026-10-02 |  |  |
 | [Gran Turismo](https://github.com/virtualonno/turismo) | PS1 | 3.2 | 16 | 2026-12-21 |  |  |
 | [Medarot](https://github.com/Medabots/medarot1) | Game Boy | 3.2 | 50 | 2026-03-18 |  | [release](https://github.com/Medabots/medarot1/releases/tag/tr_EN%2Bnightly.20241104) |
-| [Barnyard](https://github.com/InfiniteC0re/OpenBarnyard) | PC | 3.2 | 115 | 2026-12-15 |  | [release](https://github.com/InfiniteC0re/OpenBarnyard/releases/tag/speedrunhelper) |
-| [Battle City](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Battle%20City) | NES | 3.2 | 325 | 2026-08-12 |  |  |
+| [Barnyard](https://github.com/InfiniteC0re/OpenBarnyard) | PC | 3.2 | 115 | 2026-12-24 |  | [release](https://github.com/InfiniteC0re/OpenBarnyard/releases/tag/speedrunhelper) |
+| [Battle City](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Battle%20City) | NES | 3.2 | 326 | 2026-08-12 |  |  |
 | [Contra](https://github.com/vermiceli/nes-contra-us) | Arcade | 3.2 | 254 | 2026-06-07 |  |  |
-| [Danny Sullivan's Indy heat](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Danny%20Sullivan's%20Indy%20Heat) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Double Dragon II: The Revenge](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Double%20Dragon%20II) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [ExciteBike](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Excitebike) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Ice Climber](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Ice%20Climber) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Kunio-kun no Nekketsu Soccer League](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Kunio-kun%20no%20Nekketsu%20Soccer%20League) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Mappy](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Mappy) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Nuts & Milk](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Nuts%20%26%20Milk) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Pac Man](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Pac-Man) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Solstice: The Quest for the Staff of Demnos](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Solstice) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [SonSon](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Son%20Son) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Tecmo World Cup Soccer](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Tecmo%20World%20Cup%20Soccer) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Tennis (NES)](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Tennis) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [The Bugs Bunny Crazy Castle](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Bugs%20Bunny%20Crazy%20Castle) | NES | 3.2 | 325 | 2026-08-12 |  |  |
-| [Yie Ar Kung Fu](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Yie%20Ar%20Kung-Fu) | NES | 3.2 | 325 | 2026-08-12 |  |  |
+| [Danny Sullivan's Indy heat](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Danny%20Sullivan's%20Indy%20Heat) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Double Dragon II: The Revenge](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Double%20Dragon%20II) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [ExciteBike](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Excitebike) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Ice Climber](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Ice%20Climber) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Kunio-kun no Nekketsu Soccer League](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Kunio-kun%20no%20Nekketsu%20Soccer%20League) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Mappy](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Mappy) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Nuts & Milk](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Nuts%20%26%20Milk) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Pac Man](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Pac-Man) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Solstice: The Quest for the Staff of Demnos](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Solstice) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [SonSon](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Son%20Son) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Tecmo World Cup Soccer](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Tecmo%20World%20Cup%20Soccer) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Tennis (NES)](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Tennis) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [The Bugs Bunny Crazy Castle](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Bugs%20Bunny%20Crazy%20Castle) | NES | 3.2 | 326 | 2026-08-12 |  |  |
+| [Yie Ar Kung Fu](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Yie%20Ar%20Kung-Fu) | NES | 3.2 | 326 | 2026-08-12 |  |  |
 | [Aerobiz Supersonic (aerobiz-disasm)](https://github.com/matiaszanolli/aerobiz-disasm) | Genesis | 3.0 | 10 | 2026-02-28 |  |  |
 | [Keitai Denjuu Telefang](https://github.com/telefang/telefang) | Game Boy Color | 3.0 | 103 | 2025-10-19 |  | [release](https://github.com/telefang/telefang/releases/tag/patch-v162) |
 | [Landstalker](https://github.com/lordmir/landstalker_disasm) | Genesis | 3.0 | 11 | 2026-12-22 |  | [release](https://github.com/lordmir/landstalker_disasm/releases/tag/v1) |
 | [Star Fox (SPC sound driver)](https://github.com/phonymike/starfox_spc_driver) | SNES | 3.0 | 10 | 2026-10-01 |  | [release](https://github.com/phonymike/starfox_spc_driver/releases/tag/v1.1) |
 | [Super Bomberman](https://github.com/LIJI32/superbomberman) | SNES | 3.0 | 112 | 2026-07-05 |  | [release](https://github.com/LIJI32/superbomberman/releases/tag/shbm_build1) |
 | [Super Mario Bros. 3](https://github.com/captainsouthbird/smb3) | NES | 3.0 | 262 | 2025-05-01 |  |  |
-| [Uridium](https://github.com/mwenge/UridiumFraktion) | Commodore 64 | 3.0 | 10 | 2026-12-22 |  | [release](https://github.com/mwenge/UridiumFraktion/releases/tag/v0.01) |
+| [Uridium](https://github.com/mwenge/UridiumFraktion) | Commodore 64 | 3.0 | 10 | 2026-12-23 |  | [release](https://github.com/mwenge/UridiumFraktion/releases/tag/v0.01) |
 | [Virtua Racing](https://github.com/matiaszanolli/sega-vr-disasm) | Sega CD/32X | 3.0 | 195 | 2026-06-15 |  |  |
-| [Final Fantasy VI](https://github.com/everything8215/ff6) | SNES | 3.0 | 98 | 2026-12-12 |  |  |
+| [Final Fantasy VI](https://github.com/everything8215/ff6) | SNES | 3.0 | 98 | 2026-12-24 |  |  |
 | [Kid Chameleon](https://github.com/sonicretro/kid-chameleon-disasm) | Genesis | 3.0 | 45 | 2026-10-28 |  |  |
 | [Megaman Zero 3](https://github.com/mmzret/rmz3) | GBA | 3.0 | 51 | 2026-12-11 |  |  |
 | [Pokemon Puzzle Challenge](https://github.com/pret/pokepuzzle) | Game Boy Color | 3.0 | 83 | 2026-10-31 |  |  |
@@ -4002,7 +4004,7 @@ Annotated assembly that rebuilds the original ROM, mostly 8/16-bit games.
 | [Pokémon Red and Blue (Pokered-Pro)](https://github.com/Kamy41/Pokered-Pro) | Game Boy | 2.8 | 15 | 2026-12-02 |  |  |
 | [Pokéwalker (firmware/minigames) (pw)](https://github.com/lumirth/pw) | Other | 2.8 | 46 | 2026-09-14 |  |  |
 | [Shin Megami Tensei (smt1dasm)](https://github.com/spannerisms/smt1dasm) | SNES | 2.8 | 27 | 2026-12-05 |  |  |
-| [Sonic the Hedgehog (prototype)](https://github.com/Filter011/s1-proto-disasm) | Genesis | 2.8 | 14 | 2026-12-06 |  |  |
+| [Sonic the Hedgehog (prototype)](https://github.com/Filter011/s1-proto-disasm) | Genesis | 2.8 | 14 | 2026-12-23 |  |  |
 | [Super C](https://github.com/vermiceli/nes-super-c) | NES | 2.8 | 31 | 2026-07-04 |  |  |
 | [Super Ghouls ‘n Ghosts](https://github.com/FredYeye/Super-Ghouls-n-Ghosts-Disassembly) | SNES | 2.8 | 17 | 2026-11-20 |  |  |
 | [Super Mario Land 3: Wario Land](https://github.com/Kak2X/wl) | Game Boy | 2.8 | 49 | 2026-07-19 |  |  |
@@ -4054,29 +4056,26 @@ Recompilers, launchers and helpers around these projects.
 
 | Game | Platform | Score | ⭐ | Last commit | Progress | Links |
 |---|---|---|---|---|---|---|
-| [Godot Engine](https://github.com/godotengine/godot) | PC | 3.4 | 122.8k | 2026-12-22 |  | [release](https://github.com/godotengine/godot/releases/tag/4.8-stable) |
-| [nxnative](https://github.com/seedds/nxnative) | Switch | 3.4 | 18.1k | 2026-12-23 |  | [release](https://github.com/seedds/nxnative/releases/tag/gui-v1.0.202612231013) · [reddit](https://www.reddit.com/r/NativePortsOniOS/comments/1xck57y/ "u/jadonokoh86 · 19 upvotes · 7 comments") |
-| [PlayStation 1 (DuckStation)](https://github.com/stenzek/duckstation) | PS1 | 3.4 | 11.2k | 2026-12-23 |  | [release](https://github.com/stenzek/duckstation/releases/tag/latest) |
+| [Godot Engine](https://github.com/godotengine/godot) | PC | 3.4 | 122.7k | 2026-12-22 |  | [release](https://github.com/godotengine/godot/releases/tag/4.8-stable) |
+| [nxnative](https://github.com/seedds/nxnative) | Switch | 3.4 | 18.1k | 2026-12-24 |  | [release](https://github.com/seedds/nxnative/releases/tag/gui-v1.0.202612240955) · [reddit](https://www.reddit.com/r/NativePortsOniOS/comments/1xck57y/ "u/jadonokoh86 · 19 upvotes · 7 comments") |
+| [PlayStation 1 (DuckStation)](https://github.com/stenzek/duckstation) | PS1 | 3.4 | 11.2k | 2026-12-24 |  | [release](https://github.com/stenzek/duckstation/releases/tag/latest) |
 | [PS2Recomp](https://github.com/ran-j/PS2Recomp) | PS2 | 3.1 | 4.0k | 2026-12-22 |  | [reddit](https://www.reddit.com/r/decomps/comments/1x37frv/ "u/TrashCollector1337 · 2 upvotes · 0 comments") |
-| [PS5 (AnyPS5)](https://github.com/boykopovar/AnyPS5) ⚠️ | PS5 | 3.1 | 64.0k | 2026-12-23 |  | [release](https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6) · [reddit](https://www.reddit.com/r/decomps/comments/1x9ykwg/ "u/Startup_BG · 64 upvotes · 14 comments") |
-| [Quiver Launcher](https://github.com/QuiverLauncher/quiver-launcher) | PC | 3.1 | 5.0k | 2026-12-23 |  | [release](https://github.com/QuiverLauncher/quiver-launcher/releases/tag/v4.3.0) |
+| [PS5 (AnyPS5)](https://github.com/boykopovar/AnyPS5) ⚠️ | PS5 | 3.1 | 64.0k | 2026-12-24 |  | [release](https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6) · [reddit](https://www.reddit.com/r/decomps/comments/1x9ykwg/ "u/Startup_BG · 64 upvotes · 14 comments") |
+| [Quiver Launcher](https://github.com/QuiverLauncher/quiver-launcher) | PC | 3.1 | 5.0k | 2026-12-24 |  | [release](https://github.com/QuiverLauncher/quiver-launcher/releases/tag/v4.4.0) |
 | [7th Heaven](https://github.com/tsunamods-codes/7th-Heaven) | PC | 3.0 | 304 | 2026-12-21 |  | [release](https://github.com/tsunamods-codes/7th-Heaven/releases/tag/4.7.4) |
-| [Americas Launcher](https://github.com/isaac-btw/AmericasLauncher) ⚠️ | xsx | 3.0 | 3.7k | 2026-12-22 |  | [release](https://github.com/isaac-btw/AmericasLauncher/releases/tag/v3.5.7) |
-| [Nyrna](https://github.com/Merrit/nyrna) | PC | 3.0 | 1.3k | 2026-05-26 |  | [release](https://github.com/Merrit/nyrna/releases/tag/v2.27.2) |
-| [Oblivion Remastered Performance Fix](https://github.com/LTSharpe/OblivionRemasteredPerformanceFix) | PC | 3.0 | 738 | 2026-12-18 |  | [release](https://github.com/LTSharpe/OblivionRemasteredPerformanceFix/releases/tag/v2.0.2) |
-| [xrevive](https://github.com/Teraflopping/xrevive) | Xbox | 3.0 | 652 | 2026-11-16 |  | [release](https://github.com/Teraflopping/xrevive/releases/tag/v0.4.12) |
+| [Americas Launcher](https://github.com/isaac-btw/AmericasLauncher) ⚠️ | xsx | 3.0 | 3.7k | 2026-12-24 |  | [release](https://github.com/isaac-btw/AmericasLauncher/releases/tag/v3.5.8) |
+| [xrevive](https://github.com/Teraflopping/xrevive) | Xbox | 3.0 | 653 | 2026-11-16 |  | [release](https://github.com/Teraflopping/xrevive/releases/tag/v0.4.12) |
 | [9Launcher](https://github.com/wearrrrr/9Launcher) | PC | 2.8 | 161 | 2026-11-15 |  | [release](https://github.com/wearrrrr/9Launcher/releases/tag/v0.0.3) |
 | [Catapult](https://github.com/qrrk/Catapult) ⚠️ | PC | 2.8 | 519 | 2026-12-15 |  | [release](https://github.com/qrrk/Catapult/releases/tag/26.12a) |
-| [Crash Bandicoot (Matteo842 Recomp)](https://github.com/Matteo842/CrashBandicoot-Launcher) ⚠️ | PS1 | 2.8 | 378 | 2026-12-12 |  | [release](https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/2.9) |
+| [Crash Bandicoot (Matteo842 Recomp)](https://github.com/Matteo842/CrashBandicoot-Launcher) ⚠️ | PS1 | 2.8 | 378 | 2026-12-24 |  | [release](https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/2.9) |
 | [DoomRunner](https://github.com/Youda008/DoomRunner) | PC | 2.8 | 433 | 2026-06-11 |  | [release](https://github.com/Youda008/DoomRunner/releases/tag/v1.9.2) |
-| [MGSHDFix](https://github.com/ShizCalev/MGSHDFix) ⚠️ | PC | 2.8 | 921 | 2026-11-28 |  | [release](https://github.com/ShizCalev/MGSHDFix/releases/tag/5.0.4) |
+| [MGSHDFix](https://github.com/ShizCalev/MGSHDFix) ⚠️ | PC | 2.8 | 922 | 2026-11-28 |  | [release](https://github.com/ShizCalev/MGSHDFix/releases/tag/5.0.4) |
 | [MGSPatriotFix](https://github.com/ShizCalev/MGSPatriotFix) | PC | 2.8 | 199 | 2026-12-14 |  | [release](https://github.com/ShizCalev/MGSPatriotFix/releases/tag/PW-0.2.6) |
 | [xboxrecomp](https://github.com/sp00nznet/xboxrecomp) ⚠️ | Xbox | 2.8 | 479 | 2026-12-07 |  | [release](https://github.com/sp00nznet/xboxrecomp/releases/tag/v0.19.0) · [reddit](https://www.reddit.com/r/recomps/comments/1wynho8/ "u/DiscordFul · 102 upvotes · 4 comments") |
-| [Army of One](https://github.com/KarpTheMagikarp/ArmyOfOne) | PC | 2.7 | 232 | 2026-12-21 |  | [release](https://github.com/KarpTheMagikarp/ArmyOfOne/releases/tag/v1.1.2) |
+| [Army of One](https://github.com/KarpTheMagikarp/ArmyOfOne) | PC | 2.7 | 246 | 2026-12-21 |  | [release](https://github.com/KarpTheMagikarp/ArmyOfOne/releases/tag/v1.1.2) |
 | [RecompOne](https://github.com/BlackLabelHQ/RecompOne) | PS1 | 2.7 | 648 | 2026-12-07 |  | [reddit](https://www.reddit.com/r/recomps/comments/1x1g9ae/ "u/voicedrew · 16 upvotes · 4 comments") |
 | [Final Fantasy XV (Flagrum)](https://github.com/Kizari/Flagrum) | xone | 2.5 | 147 | 2026-11-27 |  | [release](https://github.com/Kizari/Flagrum/releases/tag/v1.6.5) |
 | [libsm64](https://github.com/libsm64/libsm64) | N64 | 2.5 | 977 | 2026-02-13 |  |  |
-| [Olympus - Cross-platform Celeste Mod Manager](https://github.com/EverestAPI/Olympus) | PC | 2.5 | 187 | 2026-12-22 |  | [release](https://github.com/EverestAPI/Olympus/releases/tag/v21.01.11.07) |
 | [Ports Launcher](https://github.com/Nyaldee/Ports-Launcher) | PC | 2.5 | 115 | 2026-12-11 |  | [release](https://github.com/Nyaldee/Ports-Launcher/releases/tag/12/17/26) · [reddit](https://www.reddit.com/r/decomps/comments/1wed854/ "u/Nyaldi · 371 upvotes · 81 comments") |
 | [3dsrecomp](https://github.com/fearkov/3dsrecomp) | 3DS | 2.2 | 126 | 2026-11-24 |  | [reddit](https://www.reddit.com/r/decomps/comments/1wvclpc/ "u/fearkov_ · 324 upvotes · 77 comments") |
 
@@ -4124,11 +4123,11 @@ Recompilers, launchers and helpers around these projects.
 
 | Mod | Runs in | Brings in | ⭐ | Last commit | Links |
 |---|---|---|---|---|---|
-| [The Legend of Zelda: Majora's Mask 3D (DekUI)](https://github.com/tgacquin/mm3d-dekui) ⚠️<br><sub>Single screen and frame interpolation for Majora's Mask 3D</sub> | Majora's Mask 3D (emulated) | DekUI | 403 | 2026-12-23 | [release](https://github.com/tgacquin/mm3d-dekui/releases/tag/v2.1.0) |
+| [The Legend of Zelda: Majora's Mask 3D (DekUI)](https://github.com/tgacquin/mm3d-dekui) ⚠️<br><sub>Single screen and frame interpolation for Majora's Mask 3D</sub> | Majora's Mask 3D (emulated) | DekUI | 405 | 2026-12-23 | [release](https://github.com/tgacquin/mm3d-dekui/releases/tag/v2.1.0) |
 
 ## Inactive / unmaintained
 
-464 projects that are archived or have had no commits since 2024-12-22 (2 years). They may still work, but don't expect fixes. Browser-playable games and hand-picked top picks stay in the main lists, marked 🕰️.
+463 projects that are archived or have had no commits since 2024-12-23 (2 years). They may still work, but don't expect fixes. Browser-playable games and hand-picked top picks stay in the main lists, marked 🕰️.
 
 <details><summary><b>Static recompilations</b> (25)</summary>
 
@@ -4137,11 +4136,11 @@ Recompilers, launchers and helpers around these projects.
 | [LEGO Dimensions (DimensionsRecomp)](https://github.com/NeverCookFirst/DimensionsRecomp) ⚠️ 🗄️ | Xbox 360 | 3.4 | 265 | 2026-11-16 |  | [release](https://github.com/NeverCookFirst/DimensionsRecomp/releases/tag/v0.2.0) |
 | [Mass Effect (masseffect-nx)](https://github.com/nebadasSwifty/masseffect-nx) 🗄️ | Xbox 360 | 3.4 | 56 | 2026-12-10 |  | [release](https://github.com/nebadasSwifty/masseffect-nx/releases/tag/v0.3.0) |
 | [Bloodborne (Bloodborne Android Rebuild Tool)](https://github.com/ducvd89/Bloodborne-android-rebuild-tool) 🗄️ | PS4 | 3.1 | 20 | 2026-10-29 |  | [release](https://github.com/ducvd89/Bloodborne-android-rebuild-tool/releases/tag/v1.3.0) |
-| [Crash of the Titans (CrashRecomp: Crash of the Titans, Definitive Edition (PC))](https://github.com/VitoMiguelF/crashott-pc) ⚠️ 🗄️ | Xbox 360 | 3.1 | 179 | 2026-10-31 |  | [release](https://github.com/VitoMiguelF/crashott-pc/releases/tag/v1.07) · [reddit](https://www.reddit.com/r/decomps/comments/1xcrmq9/ "u/VitoMigs98 · 58 upvotes · 5 comments") |
-| [inFAMOUS 2 (bhuiyah)](https://github.com/bhuiyah/infamous2-recomp) ⚠️ 🗄️ | PS3 | 3.1 | 103 | 2026-12-10 |  | [release](https://github.com/bhuiyah/infamous2-recomp/releases/tag/v0.1.48) |
+| [Crash of the Titans (CrashRecomp: Crash of the Titans, Definitive Edition (PC))](https://github.com/VitoMiguelF/crashott-pc) ⚠️ 🗄️ | Xbox 360 | 3.1 | 178 | 2026-10-31 |  | [release](https://github.com/VitoMiguelF/crashott-pc/releases/tag/v1.07) · [reddit](https://www.reddit.com/r/decomps/comments/1xcrmq9/ "u/VitoMigs98 · 58 upvotes · 5 comments") |
+| [inFAMOUS 2 (bhuiyah)](https://github.com/bhuiyah/infamous2-recomp) ⚠️ 🗄️ | PS3 | 3.1 | 102 | 2026-12-10 |  | [release](https://github.com/bhuiyah/infamous2-recomp/releases/tag/v0.1.48) |
 | [Killzone (KillzoneRecomp)](https://github.com/drakolordx7/KillzoneRecomp) ⚠️ 🗄️ | PS2 | 3.1 | 188 | 2026-11-16 |  |  |
 | [Metroid Prime Remastered (drakolordx7)](https://github.com/drakolordx7/MetroidPrimeRemasteredRecomp) 🗄️ | Switch | 3.1 | 20 | 2026-11-18 |  | [release](https://github.com/drakolordx7/MetroidPrimeRemasteredRecomp/releases/tag/v0.1.5) |
-| [Midnight Club 3: DUB Edition (mcdub3-nx)](https://github.com/laureladastra/mcdub3-nx) ⚠️ 🗄️ | Xbox | 3.1 | 128 | 2026-11-06 |  | [release](https://github.com/laureladastra/mcdub3-nx/releases/tag/v1.1.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xcj55g/ "u/laurekamalandua · 76 upvotes · 14 comments") |
+| [Midnight Club 3: DUB Edition (mcdub3-nx)](https://github.com/laureladastra/mcdub3-nx) ⚠️ 🗄️ | Xbox | 3.1 | 129 | 2026-11-06 |  | [release](https://github.com/laureladastra/mcdub3-nx/releases/tag/v1.1.0) · [reddit](https://www.reddit.com/r/decomps/comments/1xcj55g/ "u/laurekamalandua · 76 upvotes · 14 comments") |
 | [Pokémon Stadium](https://github.com/mstan/PokemonStadiumRecomp) ⚠️ 🗄️ | N64 | 3.1 | 118 | 2026-08-15 |  | [release](https://github.com/mstan/PokemonStadiumRecomp/releases/tag/v0.4.7-beta) |
 | [Xenogears (OpokXeno)](https://github.com/OpokXeno/xenogears-recomp) ⚠️ 🗄️ | PS1 | 3.1 | 88 | 2026-11-24 |  |  |
 | [Prototype / Prototype 2 (Nintendo Switch)](https://github.com/fungalspores/prototype-switch) 🗄️ | Xbox 360 | 3.1 | 46 | 2026-12-20 |  | [release](https://github.com/fungalspores/prototype-switch/releases/tag/v1.5.0) |
@@ -4162,7 +4161,7 @@ Recompilers, launchers and helpers around these projects.
 
 </details>
 
-<details><summary><b>Source ports</b> (50)</summary>
+<details><summary><b>Source ports</b> (49)</summary>
 
 | Game | Platform | Score | ⭐ | Last commit | Progress | Links |
 |---|---|---|---|---|---|---|
@@ -4194,7 +4193,6 @@ Recompilers, launchers and helpers around these projects.
 | [Doom (Calico (Jaguar Doom backport))](https://github.com/team-eternity/calico-doom) | DOS | 3.0 | 57 | 2024-01-10 |  | [release](https://github.com/team-eternity/calico-doom/releases/tag/v2.0) |
 | [The Legend of Zelda: Ocarina of Time (Open Ocarina - The Master Port (ooot))](https://github.com/blawar/ooot) | N64 | 2.8 | 704 | 2023-04-22 |  |  |
 | [Abuse (Abuse_1996)](https://github.com/antrad/Abuse_1996) | PC | 2.8 | 160 | 2016-05-08 |  | [release](https://github.com/antrad/Abuse_1996/releases/tag/0.9) |
-| [Blood (NotBlood)](https://github.com/clipmove/NotBlood) 🗄️ | PC | 2.8 | 148 | 2026-11-23 |  | [release](https://github.com/clipmove/NotBlood/releases/tag/latest) |
 | [In Pursuit of Greed (xGreed)](https://github.com/jval1972/xGreed) | DOS | 2.8 | 39 | 2022-03-19 |  | [release](https://github.com/jval1972/xGreed/releases/tag/1.1.12.55) |
 | [Rise of the Triad (rottexpr)](https://github.com/LTCHIPS/rottexpr) | DOS | 2.8 | 113 | 2021-01-04 |  | [release](https://github.com/LTCHIPS/rottexpr/releases/tag/v0.01) |
 | [Gish (gish (blinry fork))](https://github.com/blinry/gish) | PC | 2.6 | 360 | 2017-01-12 |  |  |
@@ -4219,7 +4217,7 @@ Recompilers, launchers and helpers around these projects.
 
 </details>
 
-<details><summary><b>Engine remakes & reimplementations</b> (44)</summary>
+<details><summary><b>Engine remakes & reimplementations</b> (43)</summary>
 
 | Game | Platform | Score | ⭐ | Last commit | Progress | Links |
 |---|---|---|---|---|---|---|
@@ -4237,7 +4235,7 @@ Recompilers, launchers and helpers around these projects.
 | [Tomb Raider: Chronicles](https://github.com/TOMB5/TOMB5) | PC | 3.5 | 524 | 2021-03-07 |  |  |
 | [Chu Chu Rocket (Duck Marines)](https://github.com/SimonLarsen/duckmarines) | PC | 3.4 | 122 | 2016-05-10 |  | [release](https://github.com/SimonLarsen/duckmarines/releases/tag/v1.0c) |
 | [Evolution-RTS](https://github.com/EvolutionRTS/Evolution-RTS) |  | 3.4 | 152 | 2022-03-07 |  | [release](https://github.com/EvolutionRTS/Evolution-RTS/releases/tag/v17.07) |
-| [Monster Hunter Frontier (Erupe)](https://github.com/Mezeporta/Erupe) ⚠️ 🗄️ | PC | 3.4 | 281 | 2026-07-15 |  | [release](https://github.com/Mezeporta/Erupe/releases/tag/v9.4.1) |
+| [Monster Hunter Frontier (Erupe)](https://github.com/Mezeporta/Erupe) ⚠️ 🗄️ | PC | 3.4 | 282 | 2026-07-15 |  | [release](https://github.com/Mezeporta/Erupe/releases/tag/v9.4.1) |
 | [Prince of Persia (MININIM)](https://github.com/oitofelix/mininim) | PC | 3.4 | 142 | 2017-04-01 |  | [release](https://github.com/oitofelix/mininim/releases/tag/v201701122309) |
 | [The Settlers 3 (JSettlers)](https://github.com/paulwedeck/settlers-remake) 🗄️ | PC | 3.4 | 145 | 2025-12-02 |  | [release](https://github.com/paulwedeck/settlers-remake/releases/tag/v0.6.0.9-alpha) |
 | [Doom RPG (DoomRPG-RE)](https://github.com/Erick194/DoomRPG-RE) | Mobile | 3.3 | 171 | 2024-04-23 |  | [release](https://github.com/Erick194/DoomRPG-RE/releases/tag/v.0.2.2) |
@@ -4245,14 +4243,13 @@ Recompilers, launchers and helpers around these projects.
 | [Open Kick-Off](https://github.com/ssenegas/kickoff) |  | 3.3 | 65 | 2024-08-01 |  |  |
 | [Zelda Classic](https://github.com/ArmageddonGames/ZeldaClassic) |  | 3.3 | 50 | 2024-11-15 |  | [release](https://github.com/ArmageddonGames/ZeldaClassic/releases/tag/2.53.1) |
 | [Command & Conquer: Generals / Zero Hour (Thyme)](https://github.com/TheAssemblyArmada/Thyme) 🗄️ | PC | 3.2 | 698 | 2024-10-31 |  |  |
-| [Falltergeist](https://github.com/falltergeist/falltergeist) | PC | 3.2 | 885 | 2022-07-15 |  | [release](https://github.com/falltergeist/falltergeist/releases/tag/0.4.0) |
-| [dRally](https://github.com/urxp/dRally) | PC | 3.0 | 81 | 2023-07-26 |  | [release](https://github.com/urxp/dRally/releases/tag/v0.2) |
+| [dRally](https://github.com/urxp/dRally) | PC | 3.0 | 82 | 2023-07-26 |  | [release](https://github.com/urxp/dRally/releases/tag/v0.2) |
 | [Fatal Frame II: Crimson Butterfly (Mikompilation (FF2 engine))](https://github.com/Mikompilation/Mikompilation) | PS2 | 3.0 | 61 | 2024-02-06 |  | [release](https://github.com/Mikompilation/Mikompilation/releases/tag/v0.0.1) |
 | [Midnight Club II (OpenMC2)](https://github.com/OpenMC2/OpenMC2) | PS2 | 3.0 | 179 | 2023-06-16 |  | [release](https://github.com/OpenMC2/OpenMC2/releases/tag/v0.0.2) |
 | [Reburn 3](https://github.com/reburndev/reburn3) |  | 3.0 | 194 | 2023-12-07 |  | [release](https://github.com/reburndev/reburn3/releases/tag/proof-of-concept) |
 | [Abyss Engine](https://github.com/AbyssEngine/AbyssEngine) |  | 2.8 | 344 | 2024-04-20 |  |  |
 | [Sourcehold](https://github.com/sourcehold/Sourcehold) |  | 2.8 | 284 | 2024-07-08 |  |  |
-| [Super Metroid (sm)](https://github.com/snesrev/sm) | SNES | 2.8 | 565 | 2023-04-17 |  |  |
+| [Super Metroid (sm)](https://github.com/snesrev/sm) | SNES | 2.8 | 566 | 2023-04-17 |  |  |
 | [CivOne](https://github.com/Solen1985/CivOne) |  | 2.6 | 262 | 2020-03-14 |  |  |
 | [donut](https://github.com/plowteam/donut) | PC | 2.6 | 490 | 2021-05-11 |  |  |
 | [KaM Remake](https://github.com/Kromster80/kam_remake) 🗄️ |  | 2.6 | 378 | 2022-06-01 |  |  |
@@ -4297,7 +4294,7 @@ Recompilers, launchers and helpers around these projects.
 | [Tomb Raider III (tomb3)](https://github.com/Trxyebeep/tomb3) | PC | 2.9 | 121 | 2023-09-03 |  | [release](https://github.com/Trxyebeep/tomb3/releases/tag/V2.0.2) |
 | [Tomb Raider: The Last Revelation (TOMB4)](https://github.com/Trxyebeep/TOMB4) | PC | 2.9 | 100 | 2023-09-03 |  | [release](https://github.com/Trxyebeep/TOMB4/releases/tag/V2.2.1) |
 | [GoldenEye 007 (mgb64)](https://github.com/akratch/mgb64) 🗄️ | N64 | 2.5 | 29 | 2026-08-18 |  | [release](https://github.com/akratch/mgb64/releases/tag/v0.3.2) |
-| [Halo: Combat Evolved](https://github.com/halo-re/halo) | Xbox | 2.5 | 461 | 2023-07-07 |  |  |
+| [Halo: Combat Evolved](https://github.com/halo-re/halo) | Xbox | 2.5 | 460 | 2023-07-07 |  |  |
 | [Lunar 2: Eternal Blue](https://github.com/Zackmon/lunar2-psx-decomp) | PS1 | 2.5 | 15 | 2022-04-14 |  |  |
 | [Sonic Runners](https://github.com/itsmattkc/RunnersDecomp) | Mobile | 2.5 | 244 | 2023-09-06 |  |  |
 | [3D Pinball Space Cadet (Dreamcast)](https://github.com/headshot2017/3dpinball-dc) | PC | 2.2 | 37 | 2024-07-16 |  | [release](https://github.com/headshot2017/3dpinball-dc/releases/tag/v0.2) |
@@ -4305,7 +4302,7 @@ Recompilers, launchers and helpers around these projects.
 | [Angry Birds](https://github.com/jooapa/Angry_Birds_Decompilation) | Mobile | 2.2 | 59 | 2024-07-05 |  | [release](https://github.com/jooapa/Angry_Birds_Decompilation/releases/tag/1.0.2) |
 | [Buckshot Roulette](https://github.com/uncreativeCultist/buckshot-decomp-private) | PC | 2.2 | 31 | 2024-05-08 |  | [release](https://github.com/uncreativeCultist/buckshot-decomp-private/releases/tag/v1.2-Steam) |
 | [Conker's Bad Fur Day](https://github.com/mkst/conker) 🗄️ | N64 | 2.2 | 239 | 2026-05-10 |  |  |
-| [Grand Theft Auto V (Grand-V)](https://github.com/SebasKitten/Grand-V) 🗄️ | PC | 2.2 | 567 | 2026-12-17 |  | [release](https://github.com/SebasKitten/Grand-V/releases/tag/launcher-2026.10.18) |
+| [Grand Theft Auto V (Grand-V)](https://github.com/SebasKitten/Grand-V) 🗄️ | PC | 2.2 | 566 | 2026-12-17 |  | [release](https://github.com/SebasKitten/Grand-V/releases/tag/launcher-2026.10.18) |
 | [The Legend of Zelda: Ocarina of Time Master Quest (debug)](https://github.com/n64decomp/oot) 🗄️ | N64 | 2.2 | 287 | 2020-04-23 |  |  |
 | [Age of Wonders (aow-patch)](https://github.com/int19h/aow-patch) | PC | 2.0 | 47 | 2022-12-14 |  | [release](https://github.com/int19h/aow-patch/releases/tag/v3) |
 | [BookStory](https://github.com/xraymemory/bookstory-en) | PC | 2.0 | 62 | 2021-05-31 |  |  |
@@ -4314,7 +4311,7 @@ Recompilers, launchers and helpers around these projects.
 | [Lotus Esprit Turbo Challenge (lotus-ste)](https://github.com/jonathanopalise/lotus-ste) | Atari ST | 2.0 | 44 | 2021-04-10 |  | [release](https://github.com/jonathanopalise/lotus-ste/releases/tag/v1.0) |
 | [Skylanders Cloud Patrol](https://github.com/spyrosadventure/cloud-patrol-decomp) | Mobile | 2.0 | 5 | 2024-07-22 |  |  |
 | [Sonic Advance (Sonic GBA (sonicgba))](https://github.com/ImmutableOctet/sonicgba) | GBA | 2.0 | 19 | 2023-04-01 |  |  |
-| [Choplifter (ChoplifterReverse (Blondihacks))](https://github.com/blondie7575/ChoplifterReverse) | Apple II | 2.0 | 102 | 2024-10-24 |  |  |
+| [Choplifter (ChoplifterReverse (Blondihacks))](https://github.com/blondie7575/ChoplifterReverse) | Apple II | 2.0 | 103 | 2024-10-24 |  |  |
 | [Cobra (Paul Hughes ZXSpectrumCobra)](https://github.com/Paulie68000/ZXSpectrumCobra) | ZX Spectrum | 2.0 | 50 | 2024-11-17 |  |  |
 | [Cosmo's Cosmic Adventure](https://github.com/smitelli/cosmore) | DOS | 2.0 | 148 | 2024-10-23 |  |  |
 | [Croc: Legend of the Gobbos](https://github.com/Xeeynamo/croc) | PS1 | 2.0 | 40 | 2024-03-31 |  |  |
@@ -4388,7 +4385,7 @@ Recompilers, launchers and helpers around these projects.
 | [Lock's Quest](https://github.com/redraincatching/locksmith) | DS | 1.8 | 0 | 2024-08-07 |  |  |
 | [LSD Dream Emulator](https://github.com/FirecatFG/lsddecomp) | PS1 | 1.8 | 15 | 2024-09-13 |  |  |
 | [Luigi's Mansion](https://github.com/ThePlayerRolo/lm-decomp) 🗄️ | GameCube | 1.8 | 36 | 2026-10-06 |  |  |
-| [Magic: The Gathering – Shandalar (Shandalar (patched))](https://github.com/ShandalarMagic/Shandalar) | PC | 1.8 | 111 | 2021-09-03 |  |  |
+| [Magic: The Gathering – Shandalar (Shandalar (patched))](https://github.com/ShandalarMagic/Shandalar) | PC | 1.8 | 112 | 2021-09-03 |  |  |
 | [Mario Kart: Super Circuit (mksc-decompilation)](https://github.com/XOlifreX/mksc-decompilation) | GBA | 1.8 | 33 | 2021-12-28 |  |  |
 | [Mario Party 3](https://github.com/PartyPlanner64/mp3) 🗄️ | N64 | 1.8 | 45 | 2026-06-04 |  |  |
 | [Mario Tennis](https://github.com/DellM-79/MarioTennisN64) | N64 | 1.8 | 12 | 2024-04-05 |  |  |
@@ -4516,7 +4513,7 @@ Recompilers, launchers and helpers around these projects.
 | [EarthBound (EarthBound-Disassembly)](https://github.com/Yoshifanatic1/EarthBound-Disassembly) | SNES | 2.2 | 13 | 2021-01-11 |  | [release](https://github.com/Yoshifanatic1/EarthBound-Disassembly/releases/tag/V0.1) |
 | [Jurassic Park (Jurassic-Park-1-SNES-disassembly)](https://github.com/Yoshifanatic1/Jurassic-Park-1-SNES-disassembly) | SNES | 2.2 | 11 | 2021-04-25 |  | [release](https://github.com/Yoshifanatic1/Jurassic-Park-1-SNES-disassembly/releases/tag/V1.1) |
 | [Mario Paint (Mario-Paint-Disassembly)](https://github.com/Yoshifanatic1/Mario-Paint-Disassembly) | SNES | 2.2 | 10 | 2021-01-10 |  | [release](https://github.com/Yoshifanatic1/Mario-Paint-Disassembly/releases/tag/V1.0) |
-| [Mega Man 7 (Mega-Man-7-Disassembly)](https://github.com/Yoshifanatic1/Mega-Man-7-Disassembly) | SNES | 2.2 | 14 | 2021-01-29 |  | [release](https://github.com/Yoshifanatic1/Mega-Man-7-Disassembly/releases/tag/V1.0) |
+| [Mega Man 7 (Mega-Man-7-Disassembly)](https://github.com/Yoshifanatic1/Mega-Man-7-Disassembly) | SNES | 2.2 | 15 | 2021-01-29 |  | [release](https://github.com/Yoshifanatic1/Mega-Man-7-Disassembly/releases/tag/V1.0) |
 | [Super Mario Kart (Super-Mario-Kart-Disassembly)](https://github.com/Yoshifanatic1/Super-Mario-Kart-Disassembly) | SNES | 2.2 | 16 | 2021-01-11 |  | [release](https://github.com/Yoshifanatic1/Super-Mario-Kart-Disassembly/releases/tag/V1.0) |
 | [Super Mario World 2: Yoshi's Island (Yoshi-s-Island-Disassembly)](https://github.com/Yoshifanatic1/Yoshi-s-Island-Disassembly) | SNES | 2.2 | 14 | 2021-06-21 |  | [release](https://github.com/Yoshifanatic1/Yoshi-s-Island-Disassembly/releases/tag/V1.1) |
 | [Asteroids (asteroids-disassembly)](https://github.com/nmikstas/asteroids-disassembly) | Arcade | 2.1 | 56 | 2019-12-16 |  |  |
@@ -4553,7 +4550,7 @@ Recompilers, launchers and helpers around these projects.
 | [Sonic 3D Blast](https://github.com/sonicretro/s3ddisasm) | Genesis | 2.1 | 35 | 2013-12-02 |  |  |
 | [Sonic Pinball](https://github.com/sonicretro/spindisasm) | Genesis | 2.1 | 43 | 2019-11-28 |  |  |
 | [Sonic Riders](https://github.com/doldecomp/sonicriders) | GameCube | 2.1 | 40 | 2022-02-06 |  |  |
-| [Sonic the Hedgehog 2 (8-bit) (s2smsdisasm)](https://github.com/sonicretro/s2smsdisasm) | Master System/Game Gear | 2.1 | 59 | 2013-12-02 |  |  |
+| [Sonic the Hedgehog 2 (8-bit) (s2smsdisasm)](https://github.com/sonicretro/s2smsdisasm) | Master System/Game Gear | 2.1 | 60 | 2013-12-02 |  |  |
 | [Super Mario Bros. (smb-disassembly)](https://github.com/threecreepio/smb-disassembly) | NES | 2.1 | 30 | 2021-05-16 |  |  |
 | [Super Mario Bros. (smb1 disassembly)](https://github.com/Xkeeper0/smb1) | NES | 2.1 | 44 | 2022-04-10 |  |  |
 | [Super Mario Land](https://github.com/kaspermeerts/supermarioland) | Game Boy | 2.1 | 74 | 2022-09-29 |  |  |
@@ -4633,6 +4630,14 @@ Recompilers, launchers and helpers around these projects.
 | [Wario land 3](https://github.com/froggestspirit/wland3) 🗄️ | Game Boy Color | 1.9 | 21 | 2020-08-20 |  |  |
 | [X (X-disasm)](https://github.com/2Tie/X-disasm) | Game Boy | 1.9 | 10 | 2022-01-18 |  |  |
 | [ZZT (ZZT Disassembly Project)](https://github.com/cknave/zztasm) | DOS | 1.9 | 15 | 2016-11-15 |  |  |
+
+</details>
+
+<details><summary><b>Tools & launchers</b> (1)</summary>
+
+| Game | Platform | Score | ⭐ | Last commit | Progress | Links |
+|---|---|---|---|---|---|---|
+| [Fluffy Mod Manager](https://github.com/fluffy-mods/ModManager) | PC | 1.9 | 105 | 2022-09-18 |  | [release](https://github.com/fluffy-mods/ModManager/releases/tag/v4.7.1117) |
 
 </details>
 
